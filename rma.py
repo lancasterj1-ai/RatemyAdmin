@@ -193,8 +193,11 @@ def candidate_links(html, base, limit=6):
     links = []
     for a in soup.find_all("a", href=True):
         txt = " ".join(a.get_text(" ").split())
-        href = urllib.parse.urljoin(base, a["href"]).split("#")[0]
-        if not href.startswith("http") or site_key(urllib.parse.urlparse(href).netloc) != site:
+        try:   # one broken link (e.g. "http://[bad") must not stop the crawl
+            href = urllib.parse.urljoin(base, a["href"]).split("#")[0]
+            if not href.startswith("http") or site_key(urllib.parse.urlparse(href).netloc) != site:
+                continue
+        except ValueError:
             continue
         score = (2 if STAFF_LINK.search(txt) else 0) + (1 if STAFF_HREF.search(href) else 0)
         if score:
@@ -290,6 +293,15 @@ class Crawler:
         return None, None
 
     async def org(self, oid, url):
+        try:
+            return await self._org(oid, url)
+        except Exception as e:   # a bad site is recorded and skipped, never fatal
+            print(f"  skipped org {oid}: {type(e).__name__}: {str(e)[:120]}", flush=True)
+            self.con.execute("update orgs set crawled_at=?, status='error' where id=?", (time.time(), oid))
+            self.con.commit()
+            return 0
+
+    async def _org(self, oid, url):
         async with self.sem:
             found = 0
             home, base = await self.home(url, oid)

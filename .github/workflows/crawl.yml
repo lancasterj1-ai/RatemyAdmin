@@ -16,8 +16,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - name: crawl
@@ -29,25 +29,24 @@ jobs:
           else
             python rma.py crawl --states "$STATES" --retry --browser --limit 100000 --max-minutes 280
           fi
-      - name: load official county directories
-        run: |
-          while IFS=, read -r state county url file; do
-            [ "$state" = state ] && continue
-            python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
-          done < sources/county_directories.csv
       - name: load hand-downloaded state directories (local files, no network)
+        if: ${{ !cancelled() }}
         run: pip install openpyxl xlrd && python states/adapters.py NC,WV,CO,MN,OH,NY,FL
       - name: load official county directories
+        if: ${{ !cancelled() }}
         run: |
           sudo apt-get install -y poppler-utils
           while IFS=, read -r state county url file; do
             [ "$state" = state ] && continue
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
-      - run: python rma.py export --out out && python rma.py stats
+      - if: ${{ !cancelled() }}
+        run: python rma.py export --out out && python rma.py stats
       - name: build the map's per-state data
+        if: ${{ !cancelled() }}
         run: pip install zipcodes && python build_site_data.py out/admins.json site/data
       - name: save results
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "rma-crawler"
           git config user.email "actions@users.noreply.github.com"
