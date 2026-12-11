@@ -1,8 +1,9 @@
 <meta charset="utf-8">
-<title>Rate My Admin Map</title>
+<title>Rate My School Admin</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z' fill='%2312463a'/%3E%3Cpath transform='translate(12.4 8.6) scale(.97)' d='M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z' fill='%23f2b705'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;500;600&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE work, a public directory: calm, exact, trustworthy
    IDEA a school-district wall map you can walk into: nation, state, county, school
@@ -11,7 +12,7 @@
    TYPE Inter Tight 800 display + Inter text
    LAYOUT search first, map band, then the people at what you picked, then the results grid
    DATA one small index, then each state loaded only when opened */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#15171c,#eef0f4);--mute:light-dark(#5d6370,#9aa1ad);--line:light-dark(#e4e6eb,#262a31);--soft:light-dark(#f4f5f8,#181b20);--land:light-dark(#eceef2,#1d2127);--landon:light-dark(#ffffff,#262b33);--edge:light-dark(#c9cdd6,#3a404a);--blue:light-dark(#1f3bd6,#7f95ff);--onblue:light-dark(#fff,#0b0d12);--hl:light-dark(#ff5a1f,#ff8a5c);--state:light-dark(#0b7a4b,#5fd39c);--star:light-dark(#b87900,#f2c14e);--bad:light-dark(#b3261e,#ff8a80)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#15171c,#eef0f4);--mute:light-dark(#5d6370,#9aa1ad);--line:light-dark(#e4e6eb,#262a31);--soft:light-dark(#f7f3e8,#181b20);--land:light-dark(#eceef2,#1d2127);--landon:light-dark(#ffffff,#262b33);--edge:light-dark(#c9cdd6,#3a404a);--blue:light-dark(#12463a,#7fd1b3);--onblue:light-dark(#fff,#0b1512);--gold:#f2b705;--hl:light-dark(#ff5a1f,#ff8a5c);--state:light-dark(#0b7a4b,#5fd39c);--star:light-dark(#b87900,#f2c14e);--bad:light-dark(#b3261e,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -19,7 +20,7 @@ h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-h
 .wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
-.logo{font:800 20px "Inter Tight",sans-serif;letter-spacing:-.02em}.logo b{color:var(--blue)}
+.logo{display:inline-flex;align-items:center;gap:9px;font:500 21px Outfit,"Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}.logo b{font-weight:800;color:var(--blue)}.logo svg{flex:none}
 .stats{font-size:13px;color:var(--mute)}
 .panel{display:flex;flex-direction:column;gap:12px;padding-block:22px 12px}
 .panel h1{font-size:clamp(28px,4vw,40px)}
@@ -200,7 +201,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .cando .yes li::before{content:"✓";position:absolute;left:2px;color:var(--state);font-weight:700}
 .cando .no li::before{content:"✕";position:absolute;left:2px;color:var(--mute);font-weight:700}
 .fair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-@media(max-width:560px){header .logo{font-size:17px}#navSearch{display:none}.topnav a{font-size:14px}}
+@media(max-width:560px){header .logo{font-size:17px;gap:7px}header .logo svg{width:24px;height:24px}#navSearch{display:none}.topnav a{font-size:14px}}
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:600;cursor:pointer}details p{margin-top:8px}
 a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)}a.btn.pri{color:var(--onblue)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -268,7 +269,7 @@ a.rsum{text-decoration:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-<header><div class="wrap"><a class="logo" href="#">Rate My <b>School Admin</b></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review additions</button><a href="#" id="navSearch">Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review additions</button><a href="#" id="navSearch">Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
 
 <main id="vHome">
 <section class="hero" aria-label="Search">
