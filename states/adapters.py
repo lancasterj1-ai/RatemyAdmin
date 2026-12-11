@@ -23,20 +23,49 @@ BLANK = re.compile(r"^(no data|n/?a|none|tbd|vacant|open|-+|0)$", re.I)
 
 # ---------- shared helpers ----------
 class Ids:
-    """NCES ids, plus lookups from each state's own ids (digits only) to NCES ids."""
+    """NCES ids, plus lookups from each state's own ids (digits only) and from names, to NCES ids.
+    A key that points at two different schools is dropped rather than guessed."""
+    AMBIG = "?"
+
     def __init__(self):
-        self.nces, self.by_state = set(), {}
+        self.nces, self.by_state, self.by_name = set(), {}, {}
         with gzip.open(ROOT / "sources/ccd_ids.csv.gz", "rt") as f:
             for r in csv.DictReader(f):
                 k = "L" if r["kind"] == "district" else "S"
-                self.nces.add(k + r["nces_id"])
+                org = k + r["nces_id"]
+                self.nces.add(org)
                 parts = r["state_id"].split("-")[1:]          # "TX-054901-054901001" -> ["054901","054901001"]
-                for key in {"-".join(parts), parts[-1], "".join(parts)}:
-                    self.by_state.setdefault((r["ST"], k, re.sub(r"\D", "", key)), k + r["nces_id"])
+                keys = {"-".join(parts), parts[-1], "".join(parts)}
+                if len(parts) > 1:
+                    keys.add(parts[0] + parts[-1][-4:])       # district + 4-digit building code
+                for key in keys:
+                    d = re.sub(r"\D", "", key)
+                    for v in {d, d.lstrip("0")}:
+                        self._put(self.by_state, (r["ST"], k, v), org)
+                self._put(self.by_name, (r["ST"], k, self.norm(r["name"])), org)
+                self._put(self.by_name, (r["ST"], k, self.norm(r["name"]), (r["city"] or "").lower()), org)
+                self._put(self.by_name, (r["ST"], k, self.norm(r["name"]), r["leaid"]), org)
+
+    def _put(self, d, key, org):
+        if d.get(key, org) != org:
+            d[key] = self.AMBIG
+        else:
+            d[key] = org
+
+    @staticmethod
+    def norm(n):
+        n = (n or "").lower()
+        n = re.sub(r"\b(elementary|elem|el)\b", "e", n)
+        n = re.sub(r"\b(high school|h s|hs|high)\b", "h", n)
+        n = re.sub(r"\b(middle school|middle|ms|jr high|junior high)\b", "m", n)
+        n = re.sub(r"\b(school district|public schools|school|schools|district|sd|isd|usd|the|of|and)\b", "", n)
+        return re.sub(r"[^a-z0-9]", "", n)
 
     def org(self, nces):
         """'1730990' -> 'L1730990'; '173099003226' -> 'S173099003226' (if NCES knows it)."""
         n = re.sub(r"\D", "", str(nces or ""))
+        if len(n) in (6, 11):
+            n = "0" + n                                   # leading zero lost in a spreadsheet
         k = "L" + n if len(n) == 7 else "S" + n if len(n) == 12 else None
         return k if k in self.nces else None
 
@@ -46,7 +75,17 @@ class Ids:
             return None
         for v in (d, d.lstrip("0"), d.zfill(6), d.zfill(9)):
             o = self.by_state.get((st, kind, v))
-            if o:
+            if o and o != self.AMBIG:
+                return o
+        return None
+
+    def named(self, st, kind, name, city=None, leaid=None):
+        n = self.norm(name)
+        if not n:
+            return None
+        for key in ((st, kind, n, leaid) if leaid else None, (st, kind, n, (city or "").lower()) if city else None, (st, kind, n)):
+            o = self.by_name.get(key) if key else None
+            if o and o != self.AMBIG:
                 return o
         return None
 
@@ -230,19 +269,20 @@ def load(states, db=ROOT / "rma.sqlite"):
     con = sqlite3.connect(db, timeout=120)
     ids = Ids()
     report = {}
-    for st in states:
-        fn = ADAPTERS[st]
+    for key in states:
+        fn, st = ADAPTERS[key], key[:2]
         t0, seen, c = time.time(), set(), Counter()
         try:
-            rows = list(fn(ids))
+            rows = [r if len(r) == 5 else (*r, None) for r in fn(ids)]
         except Exception as e:
-            print(f"{st}: FAILED to read the state file: {type(e).__name__}: {e}")
+            print(f"{key}: FAILED to read the state file: {type(e).__name__}: {e}")
             traceback.print_exc(limit=2)
-            report[st] = "failed"
+            report[key] = "failed"
             continue
-        url = fn.url
-        con.execute("delete from admins where source='state' and org_id in (select id from orgs where state=?) and source_url=?", (st, url))
-        for org, name, title, role in rows:
+        for u in {r[4] or fn.url for r in rows}:
+            con.execute("delete from admins where source='state' and source_url=? and org_id in (select id from orgs where state=?)", (u, st))
+        for org, name, title, role, url in rows:
+            url = url or fn.url
             c["rows"] += 1
             if not role:
                 c["no admin role"] += 1; continue
@@ -257,11 +297,23 @@ def load(states, db=ROOT / "rma.sqlite"):
                            values(?,?,?,?,?,?,?,?)""", (org, name, title, role, "", url, time.time(), "state"))
             c[role] += 1
         con.commit()
-        report[st] = dict(c)
-        print(f"{st}: {dict(c)} in {time.time() - t0:.0f}s")
+        report[key] = dict(c)
+        matched = sum(v for k, v in c.items() if k in ("superintendent", "principal", "assistant_principal", "supervisor", "central_office"))
+        tried = matched + c["no NCES match"]
+        print(f"{key}: {dict(c)} match rate {matched / tried:.0%} in {time.time() - t0:.0f}s" if tried else f"{key}: {dict(c)}")
     return report
 
 
+def register_auto():
+    """Add the configuration-only states from auto.py (imported late: auto.py imports this module)."""
+    import auto
+    for st, cfg in auto.STATES.items():
+        ADAPTERS.setdefault(st if st not in ADAPTERS else st + "-more", auto.make(st, cfg))
+
+
 if __name__ == "__main__":
-    want = list(ADAPTERS) if len(sys.argv) < 2 or sys.argv[1] == "all" else sys.argv[1].upper().split(",")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    register_auto()
+    arg = sys.argv[1].upper() if len(sys.argv) > 1 else "ALL"
+    want = list(ADAPTERS) if arg == "ALL" else [k for k in ADAPTERS if k[:2] in arg.split(",") or k in arg.split(",")]
     load(want)
