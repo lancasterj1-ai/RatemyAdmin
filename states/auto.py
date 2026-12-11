@@ -22,24 +22,43 @@ def col(cols, must, avoid=None):
     return None
 
 
-def groups(cols):
+def groups(cols, kind=None):
     """[(first, last, full, default title)] — one per person a row holds."""
     out, used = [], set()
+    firsts = [c for c in cols if re.search(r"first|fname|^f ?name", c, re.I)]
+
+    def last_for(f):
+        pre = re.split(r"first|fname|f ?name", f, flags=re.I)[0].lower()
+        cands = [c for c in cols if re.search(r"last|\blname|^l ?name|surname", c, re.I) and c not in used]
+        return next((c for c in cands if c.lower().startswith(pre)), None) if pre else \
+            next((c for c in cands if re.match(r"(?i)(last|lname|l ?name|surname)", c)), None)
+
+    order = sorted(firsts, key=lambda f: (0 if kind == "school" and re.search(r"school|sch|bldg|building|site|principal|entity", f, re.I) else
+                                         0 if kind == "district" and re.search(r"lea|district|super|supt", f, re.I) else 1))
+    for f in order:
+        l = last_for(f)
+        if l:
+            word = next((t for w, t in ROLE_WORDS if w and re.search(rf"\b{w}|{w}", f, re.I)), "")
+            out.append((f, l, None, word))
+            used.update((f, l))
+    if out:
+        return out
     for word, title in ROLE_WORDS:
-        w = rf"\b{word}" if word else r"."
-        f = col([c for c in cols if c not in used], [w, r"first|fname|^f name"])
-        l = col([c for c in cols if c not in used], [w, r"last|lname|^l name|surname"])
-        full = None
-        if not (f and l):
-            full = col([c for c in cols if c not in used], [w, r"name$|name\b|^" + word + r"$"], avoid=r"first|last|middle|school|district|building|org|entity|county|city|site|lea|facility|corporation|division|agency|sau") if word else \
-                col([c for c in cols if c not in used], [r"^(full )?name$|^contact name$|^administrator$|^person$"])
-            f = l = None
-        if (f and l) or full:
-            out.append((f, l, full, title))
-            used.update(x for x in (f, l, full) if x)
+        if not word:
+            full = col(cols, [r"^(full )?name$|^contact name$|^administrator$|^person$|^contact$"])
+        else:
+            full = col([c for c in cols if c not in used], [rf"\b{word}|{word}", r"name|^" + word + r"$"],
+                       avoid=r"first|last|middle|school name|district name|building name|org|entity|county|city|site|lea|facility|corporation|division|agency|sau|email|phone")
+            full = full or col([c for c in cols if c not in used], [rf"^{word}s?$"])
+        if full:
+            out.append((None, None, full, title))
+            used.add(full)
             if not word:
                 break
     return out
+
+
+GENERIC = {"Administrator", "Director", "Chief administrator", ""}
 
 
 def auto(ids, st, rows, default=None, kind=None, show=True):
@@ -47,13 +66,13 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
     if not rows:
         print(f"  {st}: no rows"); return
     cols = list(rows[0])
-    gs = groups(cols)
-    c_title = col(cols, [r"title|position|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date")
+    gs = groups(cols, kind)
+    c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked")
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
     c_sch = col(cols, [r"school|building|site|campus|bldg|attendance center", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces")
     c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house")
-    c_sname = col(cols, [r"school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
+    c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
     c_dname = col(cols, [r"district|\blea\b|corporation|division|agency"], avoid=r"number|code|\bid\b|type|first|last|nces|phone|mail|addr|web|zip|superintendent")
     c_city = col(cols, [r"city"], avoid=r"mail")
     if show:
@@ -61,11 +80,20 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
         print(f"  {st} picked: people={gs} title={c_title} nces={c_nces_s}/{c_nces_d} ids={c_sch}/{c_dist} names={c_sname}/{c_dname} city={c_city}")
         for r in rows[:2]:
             print("   ", {k: v for k, v in list(r.items())[:24]})
+    prefixes = {g: (re.split(r"first|fname|f ?name", g[0], flags=re.I)[0].lower() if g[0] else "") for g in gs}
+    gtitle_col, gkind = {}, {}
+    for g, pre in prefixes.items():
+        own = col(cols, [rf"^{re.escape(pre)}.*(title|position)"], avoid=r"name|salut") if pre else None
+        other = c_title and any(p and p != pre and c_title.lower().startswith(p) for p in prefixes.values())
+        gtitle_col[g] = own or (None if other else c_title)
+        gkind[g] = "district" if re.search(r"^(lea|district|corp|supt|super)", pre) else kind
     for r in rows:
-        for f, l, full, gtitle in gs:
+        for g in gs:
+            f, l, full, gtitle = g
             name = person(r.get(f), r.get(l)) if f else person(r.get(full))
-            title = " ".join((r.get(c_title) or "").split()) if c_title else ""
-            title = title or gtitle or default or ""
+            tc_ = gtitle_col[g]
+            title = " ".join((r.get(tc_) or "").split()) if tc_ else ""
+            title = title or (gtitle if gtitle not in GENERIC else "") or default or ""
             if title.isupper():
                 title = title.title()
             role = classify(title) or ({"Superintendent": "superintendent", "Principal": "principal",
@@ -73,7 +101,7 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
             if not role and re.search(r"\b(director|chief|coordinator of|administrator)\b", title, re.I) and \
                     not re.search(r"board|secretary|clerk|athletic|food|transport|maint|police|security|nurse|health|payroll|purchas|custod|bus\b", title, re.I):
                 role = "central_office"
-            school_level = role in ("principal", "assistant_principal") or kind == "school"
+            school_level = gkind[g] != "district" and (role in ("principal", "assistant_principal") or gkind[g] == "school")
             dist_code = r.get(c_dist) if c_dist else ""
             org = None
             if school_level:
@@ -90,7 +118,41 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
                       (ids.named(st, "L", r.get(c_dname), r.get(c_city) if c_city else None) if c_dname else None)
                 if org and school_level and kind == "school" and role not in ("principal", "assistant_principal"):
                     pass
+            if not role and not default and org and not c_title:
+                role, title = ("superintendent", "Superintendent") if org[0] == "L" else ("principal", "Principal")
             yield org, name, title, role
+
+
+HEAD_WORDS = re.compile(r"name|first|last|principal|superintendent|administrator|school|district|title|position|building|city", re.I)
+
+
+def smart_table(data, **opts):
+    """Like table(), but finds the sheet and header row itself when a file opens with title rows."""
+    if opts:
+        return table(data, **opts)
+    import openpyxl, xlrd
+    sheets = []
+    if data[:2] == b"PK":
+        wb = openpyxl.load_workbook(io.BytesIO(data), read_only=True)
+        for ws in wb.worksheets:
+            sheets.append((ws.title, [[("" if c is None else str(c)) for c in r] for r in ws.iter_rows(values_only=True)]))
+    elif data[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        wb = xlrd.open_workbook(file_contents=data)
+        for sh in wb.sheets():
+            sheets.append((sh.name, [[(str(int(v)) if isinstance(v, float) and v == int(v) else str(v)) for v in sh.row_values(i)] for i in range(sh.nrows)]))
+    else:
+        return table(data)
+    best = (0, None, 0)
+    for name, rows in sheets:
+        for i, r in enumerate(rows[:40]):
+            cells = [c for c in r if c.strip()]
+            score = sum(1 for c in cells if HEAD_WORDS.search(c) and len(c) < 60) * 10 + min(len(rows) - i, 5000) / 1000
+            if len(cells) >= 3 and score > best[0]:
+                best = (score, name, i)
+    _, name, i = best
+    rows = dict(sheets)[name] if name else sheets[0][1]
+    h = [" ".join(c.split()) for c in rows[i]]
+    return [dict(zip(h, (c.strip() for c in r))) for r in rows[i + 1:] if any(x.strip() for x in r)]
 
 
 def html_rows(html, min_cols=3):
@@ -126,7 +188,7 @@ def find_link(page_url, rx):
     html = get(page_url).text
     for m in re.finditer(r'href="([^"]+)"[^>]*>(.*?)</a>', html, re.I | re.S):
         href, text = m.group(1), re.sub(r"<[^>]+>", " ", m.group(2))
-        if re.search(rx, href + " " + text, re.I):
+        if re.search(rx, href + " " + " ".join(text.split()), re.I):
             return urljoin(page_url, href.replace("&amp;", "&"))
     return None
 
@@ -178,7 +240,7 @@ def make(st, sources):
                 print(f"  {st}: could not fetch a source: {type(e).__name__}: {str(e)[:200]}")
                 continue
             urls.append(url)
-            rows = got if isinstance(got, list) else table(got, **opts)
+            rows = got if isinstance(got, list) else smart_table(got, **opts)
             yield from ((o, n, t, r, url) for o, n, t, r in auto(ids, st, rows, default, kind))
         adapter.url = urls[0] if urls else ""
     adapter.multi = True
@@ -229,14 +291,13 @@ STATES = {
     "SD": [(linked("https://doe.sd.gov/ofm/edudir.aspx", r"Principal\.xlsx"), "school", "Principal", {}),
            (linked("https://doe.sd.gov/ofm/edudir.aspx", r"SupsAdmin\.xlsx"), "district", "Superintendent", {})],
     "VT": [(linked("https://education.vermont.gov/documents/directory-principals-by-school", r"principals.*\.xlsx"), "school", "Principal", {})],
-    "CT": [(file("https://data.ct.gov/api/views/9k2y-kqxn/rows.csv?accessType=DOWNLOAD"), "school", None, {})],
     "WA": [(posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^School$"}, button="excel"), "school", "Principal", {}),
            (posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^District$"}, button="excel"), "district", "Superintendent", {})],
     "PA": [(posted("https://www.edna.pa.gov/Screens/Extracts/wfExtractPublicSchools.aspx", check_all=True, button="export"), "school", "Principal", {})],
-    "MI": [(posted("https://cepi.state.mi.us/eem/publicdatasets.aspx", check_all=True, choose={"Format": "^CSV$"}, button="download"), "school", None, {})],
+    "MI": [(posted("https://cepi.state.mi.us/eem/publicdatasets.aspx", check_all=True, choose={"Format": "^CSV$"}, button="download"), None, None, {})],
     "AR": [(html_page("https://adedata.arkansas.gov/spd/Home/DirectoryAll"), "school", None, {})],
     "MT": [(html_page("https://apps.opi.mt.gov/OPIReportingCenter/frmCentralDirectory.aspx?ProcName=procCentralDirectorySystemStaffBySystem&ScreenTitle=District%20Superintendents&SelectRole=1&Role=SU"), "district", "Superintendent", {}),
            (html_page("https://apps.opi.mt.gov/OPIReportingCenter/frmCentralDirectory.aspx?ProcName=procCentralDirectorySchoolStaffBySchool&ScreenTitle=Principals&SelectRole=1&Role=PR"), "school", "Principal", {})],
-    "MN": [(mn_contacts(r"^Superintendent|>Superintendent<|Superintendent$"), "district", "Superintendent", {}),
+    "MN": [(mn_contacts(r"(?<!Assistant )\bSuperintendent$"), "district", "Superintendent", {}),
            (mn_contacts(r"Principal"), "school", "Principal", {})],
 }
