@@ -269,8 +269,15 @@ ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa}
 
 
 # ---------- load ----------
+RETIRED_SOURCES = [   # addresses no adapter reads any more: their rows are removed on every run
+    "https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name",
+]
+
+
 def load(states, db=ROOT / "rma.sqlite"):
     con = sqlite3.connect(db, timeout=120)
+    for u in RETIRED_SOURCES:
+        con.execute("delete from admins where source='state' and source_url=?", (u,))
     ids = Ids()
     report = {}
     for key in states:
