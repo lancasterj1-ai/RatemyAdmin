@@ -7,8 +7,8 @@ on:
     - cron: "17 */6 * * *"
   workflow_dispatch:
     inputs:
-      states: {description: "States, e.g. NJ or NJ,NY", default: "NJ"}
-      mode: {description: "retry = empty/unreachable sites with a browser; new = sites never crawled", default: "retry"}
+      states: {description: "States, e.g. NJ or NJ,NY (blank = the 31 states without a directory file)", default: ""}
+      mode: {description: "new = sites never crawled; retry = empty/unreachable sites with a browser", default: "new"}
 concurrency: {group: crawl, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
