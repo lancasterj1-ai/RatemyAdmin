@@ -327,7 +327,8 @@ def sharepoint_list(site, path):
     def f():
         import json
         url = f"{site}/_api/web/GetList('{path}')/items?$top=5000"
-        body = browser(url, js="() => document.body.innerText", headers={"Accept": "application/json;odata=verbose"})
+        body = browser(f"{site}/SitePages/Home.aspx",
+                       js=f"async () => (await fetch(\"{url}\", {{headers: {{'Accept': 'application/json;odata=verbose'}}}})).text()")
         try:
             data = json.loads(body)
         except ValueError:
