@@ -1565,6 +1565,7 @@ function goDistrict(d){
 function openDoc(d){
   hideSugg();$("q").blur();
   const go=()=>{const o=off[d.fips];if(!o)return;
+    $("q").value="";S.q="";clearTimeout(tm);clearTimeout(ts);render(false);   // a pick ends the search
     location.hash=d.t==="p"?personHref(admins[o.a0+d.ai]):d.kind===0?schoolHref(schools[o.s0+d.idx]):distHref(districts[o.d0+d.idx]);};
   loaded[d.fips]?go():loadState(d.fips).then(go);
 }
