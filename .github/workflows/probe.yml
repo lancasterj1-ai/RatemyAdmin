@@ -14,5 +14,8 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt openpyxl xlrd && python -m playwright install --with-deps chromium
       - run: python states/probe.py ${{ inputs.states }}
+        if: ${{ inputs.states != 'browser' }}
+      - run: python states/probe2.py
+        if: ${{ inputs.states == 'browser' }}
       - uses: actions/upload-artifact@v4
         with: {name: probe-files, path: probe/, retention-days: 7}
