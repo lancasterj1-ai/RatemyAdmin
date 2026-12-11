@@ -49,7 +49,7 @@ def groups(cols, kind=None):
         return out
     for word, title in ROLE_WORDS:
         if not word:
-            full = col(cols, [r"^(full )?name$|^contact name$|^administrator$|^person$|^contact$"])
+            full = col([c for c in cols if c not in used], [r"^(full )?name$|^contact name$|^administrator$|^person$|^contact$"])
         else:
             full = col([c for c in cols if c not in used], [rf"\b{word}|{word}", r"name|^" + word + r"$"],
                        avoid=r"first|last|middle|school name|district name|building name|org|entity|county|city|site|lea|facility|corporation|division|agency|sau|email|phone")
@@ -364,8 +364,7 @@ STATES = {
     "AR": [(file("https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName"), None, None, {})],
     "KS": [(posted("https://uapps.ksde.gov/directory_rpts/default.aspx", choose={"ddDistricts": "ALL DISTRICTS"}, button="Run Report",
                    extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD1"}), "district", "Superintendent", {})],
-    "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), "school", "Principal", {}),
-           (browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name"), "district", "Superintendent", {})],
+    "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), None, None, {})],
     "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {})],
     "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
            (datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "school", "Principal", {})],
