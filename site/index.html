@@ -223,6 +223,24 @@ a.rsum{text-decoration:none}
 .trail .tv{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .trail .tsep{display:flex;align-items:center;color:var(--edge)}
 @media(max-width:560px){.trail .hop{min-height:48px;padding:6px 12px}.trail .tv{font-size:14px}}
+/* contributions */
+.addcta{display:flex;align-items:center;gap:14px;width:100%;margin-top:14px;padding:14px 16px;border:1.5px dashed var(--edge);border-radius:12px;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.addcta:hover{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 5%,var(--bg))}
+.addcta:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.addcta .plus{flex:none;width:36px;height:36px;border-radius:99px;background:var(--blue);color:var(--onblue);display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1}
+.addcta b{display:block;font-weight:600}.addcta small{color:var(--mute);font-size:13px}
+.tag.vis{background:color-mix(in srgb,var(--star) 16%,var(--bg));color:var(--ink)}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.fld label,.fld .lab{font-weight:600;font-size:14.5px}
+.fld input,.fld select,.fld textarea{font:15px Inter,sans-serif;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.fld textarea{min-height:70px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+.fld .hint{font-size:13px;color:var(--mute)}
+.where{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14.5px;margin-bottom:16px}
+.revitem{border-top:1px solid var(--line);padding:14px 0}.revitem:first-child{border-top:0}
+.revitem .meta{font-size:13px;color:var(--mute)}
+#navReview{font-size:15px;text-decoration:none;font-weight:600}
+@media(max-width:560px){body.owner #navAdmins{display:none}#navReview{font-size:14px}}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
@@ -250,7 +268,7 @@ a.rsum{text-decoration:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-<header><div class="wrap"><a class="logo" href="#">Rate My <b>School Admin</b></a><nav class="topnav" aria-label="Main"><a href="#" id="navSearch">Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#">Rate My <b>School Admin</b></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review additions</button><a href="#" id="navSearch">Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
 
 <main id="vHome">
 <section class="hero" aria-label="Search">
@@ -354,6 +372,8 @@ a.rsum{text-decoration:none}
 
 <dialog class="sheet" id="rateDlg" aria-labelledby="rateTitle"></dialog>
 <dialog class="sheet" id="profDlg" aria-labelledby="profTitle"></dialog>
+<dialog class="sheet" id="addDlg" aria-labelledby="addTitle"></dialog>
+<dialog class="sheet" id="revDlg" aria-labelledby="revTitle"></dialog>
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
@@ -1430,7 +1450,7 @@ function loadState(id){
       a.text=`${name} ${title} ${ROLES[role]} ${a.school?a.school.name:""} ${a.d.name}`.toLowerCase();
       (a.school?a.school.people:a.d.people).push(a);admins.push(a)});
     for(let i=s0;i<schools.length;i++){const s=schools[i];s.text=`${s.name} ${s.d.name} ${s.city} ${s.people.map(a=>a.name).join(" ")}`.toLowerCase()}
-    loaded[id]=true;
+    loaded[id]=true;injectAdded(id);
     gDots.selectAll("circle").data(schools.filter(s=>isFinite(s.x)),d=>d.i).join("circle").attr("class","dot").attr("cx",d=>d.x).attr("cy",d=>d.y)
       .on("click",(e,d)=>{e.stopPropagation();openCard(d)}).selectAll("title").data(d=>[d]).join("title").text(d=>d.name);
   }).catch(err=>{console.error(err);toast(`Couldn't load ${st.name}.`)}).finally(()=>{$("loading").hidden=true;delete loading[id]});
@@ -1731,7 +1751,7 @@ const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
     if(!db)return;
     RT.db=db;
     if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
-    RT.ready=true;
+    RT.ready=true;loadAdded();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}if(n)$("navReview").textContent=`Review additions (${n})`}catch(e){}}
     if(DP&&!$("vDistrict").hidden)watchDistrict(DP.d);
     else if(PP&&!$("vPerson").hidden)watchDistrict(PP.a.d);
     else if(SP&&!$("vSchool").hidden)watchDistrict(SP.s.d);
@@ -1898,6 +1918,116 @@ function renderProfile(a,rel){
   bindProfile(dlg,a,r=>{RT.prof.rel=r;renderProfile(a,r)});
 }
 const ORDER=[0,1,4,2,3];
+// ---- contributions: anyone signed in can add a missing administrator; the owner reviews before it shows ----
+const ADD_ROLES=[["Principal",2,"Principal"],["Assistant principal",3,"Assistant Principal"],["Superintendent",0,"Superintendent"],["Assistant or deputy superintendent",1,"Assistant Superintendent"],["Supervisor or director",4,"Supervisor"],["Other district office role",1,""]];
+const HOW=["I work there","I'm a parent or student there","It's on the school or district website","News story or public record","Other"];
+let ADDED=[];
+function addCta(ctx,label){
+  const attr=ctx.s?`data-add-s="${ctx.s.i}"`:`data-add-d="${districts.indexOf(ctx.d)}"`;
+  return`<button class="addcta" type="button" ${attr}><span class="plus" aria-hidden="true">+</span><span><b>${esc(label||"Add an administrator")}</b><small>Know a principal, assistant principal or supervisor we're missing? Takes a minute.</small></span></button>`;
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-add-s],[data-add-d],[data-add-r]");if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  const role=b.dataset.addRole!=null?+b.dataset.addRole:null;
+  if(b.dataset.addR!=null)openAdd({replaces:admins[+b.dataset.addR]});
+  else if(b.dataset.addS!=null)openAdd({s:schools[+b.dataset.addS],role});
+  else openAdd({d:districts[+b.dataset.addD],role});
+},true);
+function openAdd(ctx){
+  if(!needDb())return;
+  const rep=ctx.replaces||null,s=ctx.s||(rep&&rep.school)||null,d=ctx.d||(s?s.d:rep?rep.d:null);if(!d)return;
+  const here=(s?s.people:d.people).slice().sort((a,b)=>a.name.localeCompare(b.name));
+  const roleIdx=rep?Math.max(0,ADD_ROLES.findIndex(r=>r[1]===rep.role)):ctx.role!=null?Math.max(0,ADD_ROLES.findIndex(r=>r[1]===ctx.role)):(s?0:4);
+  const dlg=$("addDlg");
+  dlg.innerHTML=`<form method="dialog" novalidate>
+  <div class="shd"><div><h2 id="addTitle">${rep?"Suggest an update":"Add an administrator"}</h2><div class="sub">We review every addition before it appears on the site.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody">
+    <div class="where"><b>${esc(s?s.name:d.name)}</b><div class="sub">${s?esc(d.name)+" · ":""}${esc((s?s.abbr:info(d.fips).st))}</div></div>
+    ${here.length?`<div class="fld"><label for="adRep">Does this replace someone listed here?</label><select id="adRep"><option value="">No, this is someone new</option>${here.map(a=>`<option value="${a.i}"${rep===a?" selected":""}>${esc(a.name)} · ${esc(a.title||ROLES[a.role])} (has left or is wrong)</option>`).join("")}</select></div>`:""}
+    <div class="fld"><label for="adName">Full name</label><input id="adName" autocomplete="off" maxlength="80" placeholder="First and last name"></div>
+    <div class="fld"><label for="adRole">Role</label><select id="adRole">${ADD_ROLES.map((r,i)=>`<option value="${i}"${i===roleIdx?" selected":""}>${esc(r[0])}</option>`).join("")}</select></div>
+    <div class="fld"><label for="adTitle">Exact title <span style="font-weight:400;color:var(--mute)">(optional)</span></label><input id="adTitle" maxlength="80" placeholder="e.g. Director of Special Education"></div>
+    <fieldset class="q"><legend>How do you know?</legend><div class="chips">${HOW.map((h,i)=>`<label><input type="radio" name="adHow" value="${i}"><span>${esc(h)}</span></label>`).join("")}</div></fieldset>
+    <div class="fld"><label for="adUrl">Link where we can check it <span style="font-weight:400;color:var(--mute)">(optional, speeds up review)</span></label><input id="adUrl" type="url" inputmode="url" maxlength="300" placeholder="https://"></div>
+    <div class="fld"><label for="adNote">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label><textarea id="adNote" maxlength="300"></textarea></div>
+    <p class="fine">Add school and district staff by their public role only. No students, and nothing private.</p>
+  </div>
+  <div class="sfoot"><span class="err" id="adErr" role="alert"></span><button type="submit" class="btn pri">Send for review</button></div></form>`;
+  const form=dlg.querySelector("form");
+  form.querySelector("[data-x]").onclick=()=>dlg.close();
+  if(rep){const n=$("adName");n.placeholder="New person's name, or leave blank if they simply left"}
+  form.onsubmit=async e=>{
+    e.preventDefault();
+    const name=$("adName").value.replace(/\s+/g," ").trim(),repSel=$("adRep")?$("adRep").value:"",ri=+$("adRole").value;
+    const how=form.querySelector("input[name=adHow]:checked"),url=$("adUrl").value.trim();
+    if(!name&&!repSel){$("adErr").textContent="Add the person's name.";return}
+    if(name&&(!/\s/.test(name)||name.length<4)){$("adErr").textContent="Use a first and last name.";return}
+    if(!how){$("adErr").textContent="Choose how you know.";return}
+    if(url&&!/^https:\/\/[^\s]+\.[^\s]+/i.test(url)){$("adErr").textContent="Links need to start with https://";return}
+    const repA=repSel?admins[+repSel]:null;
+    const item={kind:name?"add":"left",name,role:ADD_ROLES[ri][1],title:($("adTitle").value.trim()||ADD_ROLES[ri][2]).slice(0,80),how:+how.value,url:url.slice(0,300),note:$("adNote").value.trim().slice(0,300),
+      fips:d.fips,lid:d.id,nces:s?s.id:"",st:s?s.abbr:info(d.fips).st,where:s?s.name:d.name,dname:d.name,replaces:repA?rkey(repA):"",replacesName:repA?repA.name:"",status:"pending",at:new Date().toISOString()};
+    const btn=form.querySelector("[type=submit]");btn.disabled=true;$("adErr").textContent="";
+    try{
+      const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+      await RT.db.doc(`suggestions/${RT.uid}`).set({at:item.at});
+      await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
+      dlg.close();toast("Thanks. We'll review it and add it to the site.");
+    }catch(err){console.error(err);$("adErr").textContent=writeErr(err)}finally{btn.disabled=false}
+  };
+  dlg.showModal();dlg.scrollTop=0;$("adName").focus({preventScroll:true});
+}
+// approved additions are public; read them once and fold them into every state as it loads
+async function loadAdded(){
+  try{const snap=await RT.db.collection("added").get();
+    ADDED=snap.docs.map(x=>({id:x.id,...x.data()})).filter(r=>typeof r.fips==="string"&&typeof r.lid==="string");
+    Object.keys(loaded).forEach(injectAdded);refreshAll();
+  }catch(e){console.error(e)}
+}
+function injectAdded(fips){
+  if(!loaded[fips])return;
+  ADDED.filter(r=>r.fips===fips&&!r._in).forEach(r=>{
+    r._in=true;const d=districts.find(x=>x.fips===fips&&x.id===r.lid);if(!d)return;
+    const s=r.nces?schools.find(x=>x.st===fips&&x.id===r.nces)||null:null;
+    if(r.replaces){const gone=(s?s.people:d.people).concat(d.people).find(a=>rkey(a)===r.replaces);
+      if(gone){[s?s.people:null,d.people].forEach(l=>{if(l){const i=l.indexOf(gone);if(i>=0)l.splice(i,1)}});gone.gone=true}}
+    const name=typeof r.name==="string"?r.name.slice(0,80):"";if(!name)return;
+    const role=Number.isInteger(r.role)&&r.role>=0&&r.role<=4?r.role:2;
+    const a={i:admins.length,name,title:typeof r.title==="string"?r.title.slice(0,80):ROLES[role],role,school:s&&isFinite(s.x)?s:null,d,src:3,url:"",host:"",date:typeof r.at==="string"?r.at.slice(0,10):"",abbr:info(fips).st};
+    a.text=`${name} ${a.title} ${ROLES[role]} ${s?s.name:""} ${d.name}`.toLowerCase();
+    (a.school?a.school.people:d.people).push(a);admins.push(a);
+  });
+}
+function refreshAll(){render(false);if(S.detail)showDetail(S.detail);renderDistrictPage();renderSchoolPage();renderPersonPage()}
+// the owner's review queue
+async function openReview(){
+  const dlg=$("revDlg");dlg.innerHTML=`<div class="shd"><div><h2 id="revTitle">Review additions</h2><div class="sub">Only you and editors see this.</div></div><button type="button" class="btn sm" data-x>Close</button></div><div class="sbody" id="revBody"><p class="sub">Loading…</p></div>`;
+  dlg.querySelector("[data-x]").onclick=()=>dlg.close();dlg.showModal();
+  try{
+    const users=await RT.db.collection("suggestions").get(),items=[];
+    for(const u of users.docs){const its=await RT.db.collection(`suggestions/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
+    const pend=items.filter(x=>x.status==="pending").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
+    $("navReview").textContent=`Review additions${pend.length?` (${pend.length})`:""}`;
+    $("revBody").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>
+      <div class="meta">${esc(x.where)}${x.where!==x.dname?` · ${esc(x.dname)}`:""}, ${esc(x.st)}${x.replacesName&&x.kind!=="left"?` · replaces ${esc(x.replacesName)}`:""}</div>
+      <div class="meta">${esc(HOW[x.how]||"")}${x.url&&/^https:\/\//i.test(x.url)?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">check source</a>`:""} · sent ${esc(String(x.at||"").slice(0,10))}</div>
+      ${x.note?`<p style="margin:6px 0 0">${esc(x.note)}</p>`:""}
+      <div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">Approve</button><button class="btn sm" data-no="${k}">Reject</button></div></div>`).join(""):`<p class="sub">Nothing waiting for review.</p>`;
+    $("revBody").onclick=async e=>{
+      const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]");if(!ok&&!no)return;
+      const x=pend[+(ok||no).dataset[ok?"ok":"no"]];(ok||no).closest(".revitem").style.opacity=.5;
+      try{
+        if(ok){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at};
+          await RT.db.doc(`added/${x.id}`).set(rec);ADDED.push({id:x.id,...rec});injectAdded(x.fips);refreshAll()}
+        await RT.db.doc(`suggestions/${x.uid}/items/${x.id}`).update({status:ok?"approved":"rejected"});
+        (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?"Approved and now on the site.":"Rejected."}</p>`;
+      }catch(err){console.error(err);toast(writeErr(err))}
+    };
+  }catch(err){console.error(err);$("revBody").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
+}
+$("navReview").onclick=openReview;
+
 const schoolHref=s=>`#s/${s.st}/${encodeURIComponent(s.id)}`;
 const personHref=a=>`#p/${a.d.fips}/${encodeURIComponent(rkey(a))}`;
 let SP=null,PP=null;
@@ -1932,11 +2062,11 @@ function renderSchoolPage(){
   const sups=d.people.filter(a=>a.role===0&&!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
   $("schoolPage").innerHTML=`${crumbs([["State",stName(s.st),"#"+s.abbr],...(s.name!==d.name?[["District",d.name,distHref(d)]]:[]),["School",s.name,""]])}
   <div class="dtop"><div><div class="eyebrow">School</div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
-    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button></div></div>
+    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-add-s="${s.i}">+ Add an administrator</button></div></div>
   <div class="drow">
     <section class="box supbox" aria-labelledby="slh"><h2 id="slh" style="font-size:20px;margin-bottom:4px">School leaders</h2>
       ${ppl.length?ppl.map(a=>leaderRow(a)).join(""):`<p class="sub">We don't have this school's leaders yet.</p>`}
-      <p class="fine" style="margin-top:12px">Someone missing or out of date? <button class="linkbtn" data-suggest>Suggest a correction</button></p></section>
+      ${addCta({s})}</section>
     <aside class="box offbox" aria-labelledby="sdh"><h2 id="sdh" style="font-size:18px;margin-bottom:4px">District</h2>
       ${sups.map(a=>leaderRow(a)).join("")}
       <p style="margin-top:12px"><a class="btn" href="${esc(distHref(d))}">${esc(d.name)} page</a></p></aside>
@@ -1946,7 +2076,7 @@ function renderSchoolPage(){
 function renderPersonPage(){
   if(!PP||$("vPerson").hidden)return;
   const a=PP.a,d=a.d,s=a.school,mine=myEntry(a);
-  const src=a.src===0?"State directory":a.src===2?"County directory":"School website";
+  const src=a.src===0?"State directory":a.src===2?"County directory":a.src===3?"Added by a visitor, reviewed by the site":"School website";
   const others=s?s.people.filter(x=>x!==a).sort((x,y)=>ORDER.indexOf(x.role)-ORDER.indexOf(y.role)||x.name.localeCompare(y.name)):d.people.filter(x=>x!==a&&x.role<=1).slice(0,8);
   $("personPage").innerHTML=`${crumbs([["State",stName(d.fips),"#"+a.abbr],["District",d.name,distHref(d)],...(s&&s.name!==d.name?[["School",s.name,schoolHref(s)]]:[]),[ROLES[a.role],a.name,""]])}
   <div class="dtop"><div><div class="eyebrow">${esc(ROLES[a.role])}</div><h1>${esc(a.name)}</h1>
@@ -1958,7 +2088,8 @@ function renderPersonPage(){
     <aside class="box offbox" aria-labelledby="oth"><h2 id="oth" style="font-size:18px;margin-bottom:4px">${s?`Also at ${esc(s.name)}`:`Also at ${esc(d.name)}`}</h2>
       ${others.length?others.map(x=>leaderRow(x)).join(""):`<p class="sub">No one else listed yet.</p>`}
       <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">${s?`<a class="btn" href="${esc(schoolHref(s))}">School page</a>`:""}<a class="btn" href="${esc(distHref(d))}">District page</a></p>
-      <p class="fine" style="margin-top:12px">Is this information wrong? <button class="linkbtn" data-suggest>Suggest a correction</button></p></aside>
+      ${addCta(s?{s}:{d})}
+      <p class="fine" style="margin-top:12px">Has ${esc(a.name.split(" ")[0])} left, or is a detail wrong? <button class="linkbtn" data-add-r="${a.i}">Suggest an update</button></p></aside>
   </div>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
 }
@@ -1973,7 +2104,6 @@ function showOnMap(d,s){
 ["vSchool","vPerson"].forEach(id=>$(id).addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.dataset.rate)openRate(admins[+t.dataset.rate]);
-  else if("suggest" in t.dataset)toast("Corrections go to a review queue in the next version.");
   else if("onmap" in t.dataset){if(SP&&id==="vSchool")showOnMap(SP.s.d,SP.s);else if(PP)showOnMap(PP.a.d,PP.a.school)}
 }));
 
@@ -2034,7 +2164,7 @@ function renderDistrictPage(){
   const thisYear=everyone.flatMap(a=>entries(rkey(a))).filter(v=>v.yr==="2026-27"||v.yr==="2025-26").length;
   const web=d.web?(/^https?:/i.test(d.web)?d.web:"https://"+d.web):"";
   const supCard=a=>{const ps=personStats([a]),top=ps.tags.slice(0,3);
-    return`<div class="suphead"><div><h2>${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · Source: ${a.src===0?"State directory":a.src===2?"County directory":"School website"}</div></div>
+    return`<div class="suphead"><div><h2>${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · Source: ${a.src===0?"State directory":a.src===2?"County directory":a.src===3?"Visitor, reviewed":"School website"}</div></div>
       <div class="supnum"><div><div class="n">${ps.n?ps.o.toFixed(1):"–"}</div><small>${ps.n?`${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" · Early":""}`:"No ratings yet"}</small></div>${ps.again!=null?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
       ${ps.n?`<div class="minibars">${ps.dims.map((x,i)=>`<div><div><span>${esc(DIMS[i][0])}</span><b>${fmt1(x.avg)}</b></div><i><em style="width:${x.avg?x.avg/5*100:0}%"></em></i></div>`).join("")}</div>`:""}
       ${top.length?`<div class="tagc" style="margin:14px 0 0">${top.map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
@@ -2047,7 +2177,7 @@ function renderDistrictPage(){
   $("distPage").innerHTML=`
   ${crumbs([["State",stName,"#"+st.st],["District",d.name,""]])}
   <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div>
-    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-jump>Rate someone here</button></div></div>
+    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-d="${districts.indexOf(d)}">+ Add an administrator</button><button class="btn pri" data-jump>Rate someone here</button></div></div>
   <div class="dkpis">
     <div class="dkpi"><b>${ds.n?`<span style="color:var(--star)">★</span> ${ds.o.toFixed(1)}`:"–"}</b><span>${ds.n?`Average across ${rated} rated leader${rated===1?"":"s"}`:"No ratings here yet"}</span></div>
     <div class="dkpi"><b>${ds.n.toLocaleString()}</b><span>Ratings${ds.n?`, ${thisYear} from the last two school years`:""}</span></div>
@@ -2057,11 +2187,11 @@ function renderDistrictPage(){
   </div>
   <div class="drow">
     <section class="box supbox" aria-label="Superintendent"><div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>
-      ${sups.length?sups.map(supCard).join(`<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet.</p><button class="btn sm" data-suggest>Suggest who it is</button>`}
+      ${sups.length?sups.map(supCard).join(`<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet.</p><button class="btn sm pri" data-add-d="${districts.indexOf(d)}" data-add-role="0">Add the superintendent</button>`}
     </section>
     <aside class="box offbox" aria-labelledby="offh"><h2 id="offh" style="font-size:18px;margin-bottom:4px">Central office and supervisors</h2>
       ${office.length?office.slice(0,12).map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><b>${esc(a.name)}</b><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")+(office.length>12?`<p class="fine">+ ${office.length-12} more on the map view.</p>`:""):`<p class="sub">No one listed yet.</p>`}
-      <p class="fine" style="margin-top:12px">Know a supervisor we're missing? <button class="linkbtn" data-suggest>Suggest someone</button></p>
+      ${addCta({d},"Add someone at the district office")}
     </aside>
   </div>
   <section class="dsec" id="dschools" aria-labelledby="schh">
@@ -2069,7 +2199,7 @@ function renderDistrictPage(){
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
     ${sch.length?`<div class="tbox"><table class="t"><thead><tr><th scope="col" style="width:30%">School</th><th scope="col" style="width:24%">Principal</th><th scope="col" style="width:13%">Rating</th><th scope="col" style="width:10%">Ratings</th><th scope="col" style="width:12%">Would again</th><th scope="col" style="width:11%"><span class="sr">Action</span></th></tr></thead><tbody>
       ${shown.map(({s,lead,ps})=>`<tr><th scope="row">${esc(s.name)}<small>${esc(s.city)}</small></th>
-        <td>${lead.length?lead.map(a=>`<div>${esc(a.name)}${a.role===3?` <span class="sub">(${esc(a.title||"Assistant principal")})</span>`:""}</div>`).join(""):`<span class="sub">Not listed yet · <button class="linkbtn" data-suggest>Suggest</button></span>`}</td>
+        <td>${lead.length?lead.map(a=>`<div>${esc(a.name)}${a.role===3?` <span class="sub">(${esc(a.title||"Assistant principal")})</span>`:""}</div>`).join(""):`<span class="sub">Not listed yet · <button class="linkbtn" data-add-s="${s.i}" data-add-role="2">Add the principal</button></span>`}</td>
         <td>${lead.length?(ps.n?`<button class="rsum" data-prof="${lead[0].i}" style="padding:0">${ratingCell(ps)}</button>`:ratingCell(ps)):"–"}</td><td>${lead.length?ps.n:"–"}</td><td>${ps.again!=null&&ps.n>=3?ps.again+"%":"–"}</td>
         <td>${lead.length?`<button class="linkbtn" data-rate="${lead[0].i}">${myEntry(lead[0])?"Edit":"Rate"}</button>`:"<br>"}</td></tr>`).join("")}
     </tbody></table></div>
@@ -2082,7 +2212,6 @@ $("vDistrict").addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.dataset.rate)openRate(admins[+t.dataset.rate]);
   else if(t.dataset.prof)openProfile(admins[+t.dataset.prof]);
-  else if("suggest" in t.dataset)toast("Suggestions go to a review queue in the next version.");
   else if("more" in t.dataset){DP.limit=1e9;renderDistrictPage()}
   else if("jump" in t.dataset)$("dschools").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
   else if("onmap" in t.dataset){const d=DP.d,co=[...d.cos][0];location.hash="";
@@ -2104,8 +2233,8 @@ $("claimForm").onsubmit=async e=>{
 
 function personRow(a){
   const link=a.url?` <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.host)}</a>`:"";
-  const src=a.src===0?`<span class="tag st">State directory</span>${link}`:a.src===2?`<span class="tag st">County directory</span>${link}`:`<span class="tag web">School website</span>${link}`;
-  return`<div class="person"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="t">${esc(a.title||ROLES[a.role])}</div><div class="rline" data-rk="${esc(rkey(a))}" data-ai="${a.i}">${rsumHtml(a)}</div></div><button class="btn sm" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate"}</button><div class="src">${src}<span>· found ${esc(a.date)}</span><button class="fix" data-fix="${a.i}">Suggest a correction</button></div></div>`;
+  const src=a.src===0?`<span class="tag st">State directory</span>${link}`:a.src===2?`<span class="tag st">County directory</span>${link}`:a.src===3?`<span class="tag vis">Added by a visitor · reviewed</span>`:`<span class="tag web">School website</span>${link}`;
+  return`<div class="person"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="t">${esc(a.title||ROLES[a.role])}</div><div class="rline" data-rk="${esc(rkey(a))}" data-ai="${a.i}">${rsumHtml(a)}</div></div><button class="btn sm" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate"}</button><div class="src">${src}<span>· found ${esc(a.date)}</span><button class="fix" data-fix="${a.i}">Out of date? Suggest an update</button></div></div>`;
 }
 function groupHtml(title,list){return`<div class="group"><h3>${esc(title)} <span>${list.length}</span></h3>${list.map(personRow).join("")}</div>`}
 function byRole(list){const g=d3.group(list,a=>a.role);return ORDER.filter(r=>g.has(r)).map(r=>[r,g.get(r).sort((a,b)=>a.name.localeCompare(b.name))])}
@@ -2116,9 +2245,10 @@ function showDetail(sel){
   const dp=d.people,hasSup=sp.concat(dp).some(a=>a.role===4);
   const plural=r=>r===1?"Central office":r===3?"Assistant principals":ROLES[r]+"s";
   el.innerHTML=`<div class="dhead"><div><h2>${sel.school?`<a class="plink" href="${esc(schoolHref(sel.school))}">${esc(sel.school.name)}</a>`:esc(d.name)}</h2><div class="sub">${sel.school?`${esc(d.name)} · ${esc(sel.school.city)}, ${esc(sel.school.abbr)}`:`${d.n} school${d.n===1?"":"s"}`}${d.web?` · <a href="${esc(/^https?:/i.test(d.web)?d.web:"https://"+d.web)}" target="_blank" rel="noopener" style="color:inherit">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div><div class="btns" style="margin:0"><a class="btn" href="${esc(distHref(d))}">District page</a><button class="btn" data-close>Close</button></div></div>
-  <div class="groups">${sel.school?(sp.length?byRole(sp).sort((a,b)=>[2,3,4].indexOf(a[0])-[2,3,4].indexOf(b[0])).map(([r,l])=>groupHtml(`${plural(r)} at this school`,l)).join(""):`<div class="group"><h3>At this school <span>0</span></h3><div class="empty">No one listed for this school yet.<button class="btn sm" data-suggest>Suggest someone</button></div></div>`):""}
+  <div class="groups">${sel.school?(sp.length?byRole(sp).sort((a,b)=>[2,3,4].indexOf(a[0])-[2,3,4].indexOf(b[0])).map(([r,l])=>groupHtml(`${plural(r)} at this school`,l)).join(""):`<div class="group"><h3>At this school <span>0</span></h3><div class="empty">No one listed for this school yet.<button class="btn sm pri" data-add-s="${sel.school.i}">Add an administrator</button></div></div>`):""}
   ${byRole(dp).map(([r,l])=>groupHtml(r>=2&&r<=3?`${plural(r)}, school not confirmed`:r===4?"District supervisors":r===0?"Superintendent":"District central office",l)).join("")}</div>
-  ${hasSup?"":`<div class="empty">We haven't found supervisors for ${esc(d.name)} yet. Know who leads a department here?<button class="btn sm" data-suggest>Suggest a supervisor</button></div>`}`;
+  ${hasSup?"":`<div class="empty">We haven't found supervisors for ${esc(d.name)} yet. Know who leads a department here?<button class="btn sm" data-add-d="${districts.indexOf(d)}" data-add-role="4">Add a supervisor</button></div>`}
+  ${addCta(sel.school?{s:sel.school}:{d})}`;
   el.hidden=false;
   el.querySelector("[data-close]").onclick=()=>showDetail(null);
   watchDistrict(d);
@@ -2127,8 +2257,7 @@ $("detail").addEventListener("click",e=>{
   const rb=e.target.closest("[data-rate]"),pb=e.target.closest("[data-prof]");
   if(rb)openRate(admins[+rb.dataset.rate]);
   else if(pb)openProfile(admins[+pb.dataset.prof]);
-  else if(e.target.closest("[data-fix]"))toast("Corrections go to a review queue in the next version.");
-  else if(e.target.closest("[data-suggest]"))toast("Suggestions go to a review queue in the next version.");
+  else if(e.target.closest("[data-fix]"))openAdd({replaces:admins[+e.target.closest("[data-fix]").dataset.fix]});
 });
 
 Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
