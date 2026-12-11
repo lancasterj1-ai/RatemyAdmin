@@ -152,10 +152,8 @@ def aspnet_post(url, fields, submit):
             if opt and not sel.has_attr("multiple"):
                 data[sel["name"]] = opt.get("value", opt.get_text())
         data.update(submit)
-        items = list(data.items())
-        for k, v in fields.items():
-            items += [(k, x) for x in v] if isinstance(v, list) else [(k, v)]
-        r = c.post(url, data=items)
+        data.update(fields)          # a list value sends the field once per item (multi-select)
+        r = c.post(url, data=data)
         r.raise_for_status()
         return r, soup
 
