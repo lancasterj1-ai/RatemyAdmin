@@ -71,11 +71,12 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
         print(f"  {st}: no rows"); return
     cols = list(rows[0])
     gs = groups(cols, kind)
-    c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked")
+    c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked|phone|contact|email|title i\b|number")
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
-    c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering")
-    c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house")
+    c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering|phone|first|last|name|zip")
+    c_any = col(cols, [r"^(lea|lea code|org(anization)? ?(#|code|number|id)|irn|entity code|org id)$"])
+    c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house|phone|first|last|zip")
     c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
     c_dname = col(cols, [r"district|\blea\b|corporation|division|agency"], avoid=r"number|code|\bid\b|type|first|last|nces|phone|mail|addr|web|zip|superintendent")
     c_city = col(cols, [r"city"], avoid=r"mail")
@@ -101,6 +102,8 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
             name = person(r.get(f), r.get(l)) if f else person(raw)
             tc_ = gtitle_col[g]
             title = " ".join((r.get(tc_) or "").split()) if tc_ else ""
+            if re.fullmatch(r"(mr|mrs|ms|dr|miss|mx)\.?", title, re.I):
+                title = ""                                   # a salutation column called "Title"
             title = title or extra_title or (gtitle if gtitle not in GENERIC else "") or default or ""
             if title.isupper():
                 title = title.title()
@@ -112,7 +115,12 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
             school_level = gkind[g] != "district" and (role in ("principal", "assistant_principal") or gkind[g] == "school")
             dist_code = r.get(c_dist) if c_dist else ""
             org = None
-            if school_level:
+            if c_any and r.get(c_any):
+                kinds = ("S", "L") if school_level else ("L", "S")
+                org = ids.state(st, kinds[0], r[c_any]) or ids.state(st, kinds[1], r[c_any])
+            if org:
+                pass
+            elif school_level:
                 sc = r.get(c_sch) if c_sch else ""
                 d_pad = "-".join([dist_code.split("-")[0]] + [x.zfill(3) for x in dist_code.split("-")[1:]]) if "-" in (dist_code or "") else ""
                 org = (ids.org(r.get(c_nces_s)) if c_nces_s else None) or \
@@ -301,9 +309,9 @@ def browser_table(url, wait=None):
     return lambda: (html_rows(browser(url, wait=wait)), url)
 
 
-DATATABLE_JS = """(sel) => { const t = $(sel).DataTable(); const h = [...document.querySelectorAll(sel + ' thead th')].map(th => th.innerText.trim());
-  return t.rows().data().toArray().map(r => Array.isArray(r) ? r : Object.values(r))
-    .map(r => Object.fromEntries(h.map((k, i) => [k, String(r[i] ?? '').replace(/<[^>]+>/g, ' ').replace(/\\s+/g, ' ').trim()]))) }"""
+DATATABLE_JS = """async (sel) => { const t = $(sel).DataTable(); t.page.len(-1).draw(); await new Promise(r => setTimeout(r, 1500));
+  const h = [...document.querySelectorAll(sel + ' thead th')].map(th => th.innerText.trim());
+  return [...document.querySelectorAll(sel + ' tbody tr')].map(tr => Object.fromEntries([...tr.children].map((td, i) => [h[i] || ('c' + i), td.innerText.trim()]))) }"""
 
 
 def datatable(url, sel):
@@ -355,11 +363,7 @@ STATES = {
     "AR": [(file("https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName"), None, None, {})],
     "KS": [(posted("https://uapps.ksde.gov/directory_rpts/default.aspx", choose={"ddDistricts": "ALL DISTRICTS"}, button="Run Report",
                    extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD1"}), "district", "Superintendent", {})],
-    "KY": [(browser_table("https://openhouse.education.ky.gov/Principals", wait="#Principals tbody tr"), "school", "Principal", {})],
+    "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {})],
     "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
            (datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "school", "Principal", {})],
-    "NM": [(sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/Superintendents"), "district", "Superintendent", {}),
-           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/HighPrincipals"), "school", "Principal", {}),
-           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/MiddlePrincipals"), "school", "Principal", {}),
-           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/ElementaryPrincipals"), "school", "Principal", {})],
 }
