@@ -28,7 +28,7 @@ class Ids:
     AMBIG = "?"
 
     def __init__(self):
-        self.nces, self.by_state, self.by_name = set(), {}, {}
+        self.nces, self.by_state, self.by_name, self.by_suffix = set(), {}, {}, {}
         with gzip.open(ROOT / "sources/ccd_ids.csv.gz", "rt") as f:
             for r in csv.DictReader(f):
                 k = "L" if r["kind"] == "district" else "S"
@@ -42,6 +42,9 @@ class Ids:
                     d = re.sub(r"\D", "", key)
                     for v in {d, d.lstrip("0")}:
                         self._put(self.by_state, (r["ST"], k, v), org)
+                last = re.sub(r"\D", "", parts[-1])
+                for n in range(4, len(last)):                  # "001010" -> KY "001001010"
+                    self._put(self.by_suffix, (r["ST"], k, last[-n:]), org)
                 self._put(self.by_name, (r["ST"], k, self.norm(r["name"])), org)
                 self._put(self.by_name, (r["ST"], k, self.norm(r["name"]), (r["city"] or "").lower()), org)
                 self._put(self.by_name, (r["ST"], k, self.norm(r["name"]), r["leaid"]), org)
@@ -77,7 +80,8 @@ class Ids:
             o = self.by_state.get((st, kind, v))
             if o and o != self.AMBIG:
                 return o
-        return None
+        o = self.by_suffix.get((st, kind, d)) if len(d) >= 5 else None   # unique trailing digits only
+        return o if o and o != self.AMBIG else None
 
     def named(self, st, kind, name, city=None, leaid=None):
         n = self.norm(name)

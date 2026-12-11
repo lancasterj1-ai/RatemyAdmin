@@ -94,10 +94,14 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
     for r in rows:
         for g in gs:
             f, l, full, gtitle = g
-            name = person(r.get(f), r.get(l)) if f else person(r.get(full))
+            raw = r.get(full) if full else None
+            extra_title = ""
+            if raw and ", " in raw and classify(raw.split(", ", 1)[1]):
+                raw, extra_title = raw.split(", ", 1)          # "Dr. Jane Roe, Interim Superintendent"
+            name = person(r.get(f), r.get(l)) if f else person(raw)
             tc_ = gtitle_col[g]
             title = " ".join((r.get(tc_) or "").split()) if tc_ else ""
-            title = title or (gtitle if gtitle not in GENERIC else "") or default or ""
+            title = title or extra_title or (gtitle if gtitle not in GENERIC else "") or default or ""
             if title.isupper():
                 title = title.title()
             role = classify(title) or ({"Superintendent": "superintendent", "Principal": "principal",
@@ -276,6 +280,51 @@ def posted(url, **kw):
     return lambda: (aspnet_export(url, **kw).content, url)
 
 
+def browser(url, js=None, headers=None, wait=None):
+    """Open a page in Chromium (for sites that need JavaScript, or whose certificates only a browser accepts).
+    Returns the page's HTML, or what `js` returns."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        br = pw.chromium.launch()
+        page = br.new_page(user_agent="Mozilla/5.0 Chrome/130 " + UA)
+        if headers:
+            page.set_extra_http_headers(headers)
+        page.goto(url, timeout=120000, wait_until="networkidle")
+        if wait:
+            page.wait_for_selector(wait, timeout=60000)
+        out = page.evaluate(js) if js else page.content()
+        br.close()
+        return out
+
+
+def browser_table(url, wait=None):
+    return lambda: (html_rows(browser(url, wait=wait)), url)
+
+
+DATATABLE_JS = """(sel) => { const t = $(sel).DataTable(); const h = [...document.querySelectorAll(sel + ' thead th')].map(th => th.innerText.trim());
+  return t.rows().data().toArray().map(r => Array.isArray(r) ? r : Object.values(r))
+    .map(r => Object.fromEntries(h.map((k, i) => [k, String(r[i] ?? '').replace(/<[^>]+>/g, ' ').replace(/\\s+/g, ' ').trim()]))) }"""
+
+
+def datatable(url, sel):
+    def f():
+        rows = browser(url, js=f"({DATATABLE_JS})('{sel}')")
+        return rows, url
+    return f
+
+
+def sharepoint_list(site, path):
+    """All items of a public SharePoint list, through its REST interface."""
+    def f():
+        import json
+        url = f"{site}/_api/web/GetList('{path}')/items?$top=5000"
+        body = browser(url, js="() => document.body.innerText", headers={"Accept": "application/json;odata=nometadata"})
+        items = json.loads(body).get("value", [])
+        rows = [{k: ("" if v is None else str(v)) for k, v in it.items() if not k.startswith(("odata", "__"))} for it in items]
+        return rows, f"{site}{path}/AllItems.aspx"
+    return f
+
+
 def mn_contacts(word):
     def f():
         page = "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList"
@@ -303,9 +352,14 @@ STATES = {
            (posted("https://eds.ospi.k12.wa.us/directoryeds.aspx", choose={"ReportType": "^District$"}, button="excel"), "district", "Superintendent", {})],
     "PA": [(posted("https://www.edna.pa.gov/Screens/Extracts/wfExtractPublicSchools.aspx", check_all=True, button="export"), "school", "Principal", {})],
     "MI": [(posted("https://cepi.state.mi.us/eem/publicdatasets.aspx", check_all=True, choose={"Format": "^CSV$"}, button="download"), None, None, {})],
-    "AR": [(html_page("https://adedata.arkansas.gov/spd/Home/DirectoryAll"), "school", None, {})],
-    "MT": [(html_page("https://apps.opi.mt.gov/OPIReportingCenter/frmCentralDirectory.aspx?ProcName=procCentralDirectorySystemStaffBySystem&ScreenTitle=District%20Superintendents&SelectRole=1&Role=SU"), "district", "Superintendent", {}),
-           (html_page("https://apps.opi.mt.gov/OPIReportingCenter/frmCentralDirectory.aspx?ProcName=procCentralDirectorySchoolStaffBySchool&ScreenTitle=Principals&SelectRole=1&Role=PR"), "school", "Principal", {})],
-    "MN": [(mn_contacts(r"(?<!Assistant )\bSuperintendent$"), "district", "Superintendent", {}),
-           (mn_contacts(r"Principal"), "school", "Principal", {})],
+    "AR": [(file("https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName"), None, None, {})],
+    "KS": [(posted("https://uapps.ksde.gov/directory_rpts/default.aspx", choose={"ddDistricts": "ALL DISTRICTS"}, button="Run Report",
+                   extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD1"}), "district", "Superintendent", {})],
+    "KY": [(browser_table("https://openhouse.education.ky.gov/Principals", wait="#Principals tbody tr"), "school", "Principal", {})],
+    "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
+           (datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "school", "Principal", {})],
+    "NM": [(sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/Superintendents"), "district", "Superintendent", {}),
+           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/HighPrincipals"), "school", "Principal", {}),
+           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/MiddlePrincipals"), "school", "Principal", {}),
+           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/ElementaryPrincipals"), "school", "Principal", {})],
 }
