@@ -4,6 +4,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
   NC  EDDIE "Custom Report - School" CSV          -> principals (with federal school ids)
   WV  WVDE County Superintendent List (xlsx)       -> superintendents
   MN  MDE-ORG "District Superintendents" page (saved as text) -> superintendents and charter directors
+  OH  OEDS DataExtract CSV                         -> superintendents and principals
   CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
 """
 import csv, io, re
@@ -157,4 +158,30 @@ def mn(ids):
 mn.url = MN_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn}
+OH_URL = "https://oeds.education.ohio.gov/dataextract"
+
+
+def oh(ids):
+    """OEDS DataExtract CSV: one row per organization, with SUPERINTENDENT and PRINCIPAL columns and IRNs."""
+    lines = (MANUAL / "oh_oeds_extract.csv").read_text(encoding="utf-8-sig", errors="replace").splitlines()
+    start = next(i for i, l in enumerate(lines) if l.startswith("IRN,"))
+    val = lambda v: re.sub(r'^="?|"$', "", (v or "").strip())
+    for r in csv.DictReader(io.StringIO("\n".join(lines[start:]))):
+        r = {k: val(v) for k, v in r.items() if k}
+        if r.get("STATUS", "Open") != "Open" or "Nonpublic" in r.get("ORGANIZATION TYPE", ""):
+            continue
+        irn = r.get("IRN", "")
+        for col, role, kind in (("SUPERINTENDENT", "superintendent", "L"), ("PRINCIPAL", "principal", "S")):
+            name = r.get(col, "")
+            if not name or name.upper() == "N/A":
+                continue
+            org = ids.state("OH", kind, irn) or ids.state("OH", "S" if kind == "L" else "L", irn) or \
+                ids.named("OH", kind, r.get("ORGANIZATION NAME"))
+            title = "Superintendent" if role == "superintendent" else "Principal"
+            if role == "superintendent" and org and org[0] == "S":
+                title = "Director"                       # community schools list a director in this column
+            yield org, person(name), title, role
+oh.url = OH_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh}
