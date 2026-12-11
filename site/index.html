@@ -11,7 +11,7 @@
    TYPE Inter Tight 800 display + Inter text
    LAYOUT search first, map band, then the people at what you picked, then the results grid
    DATA one small index, then each state loaded only when opened */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#15171c,#eef0f4);--mute:light-dark(#5d6370,#9aa1ad);--line:light-dark(#e4e6eb,#262a31);--soft:light-dark(#f4f5f8,#181b20);--land:light-dark(#eceef2,#1d2127);--landon:light-dark(#ffffff,#262b33);--edge:light-dark(#c9cdd6,#3a404a);--blue:light-dark(#1f3bd6,#7f95ff);--onblue:light-dark(#fff,#0b0d12);--hl:light-dark(#ff5a1f,#ff8a5c);--state:light-dark(#0b7a4b,#5fd39c)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#15171c,#eef0f4);--mute:light-dark(#5d6370,#9aa1ad);--line:light-dark(#e4e6eb,#262a31);--soft:light-dark(#f4f5f8,#181b20);--land:light-dark(#eceef2,#1d2127);--landon:light-dark(#ffffff,#262b33);--edge:light-dark(#c9cdd6,#3a404a);--blue:light-dark(#1f3bd6,#7f95ff);--onblue:light-dark(#fff,#0b0d12);--hl:light-dark(#ff5a1f,#ff8a5c);--state:light-dark(#0b7a4b,#5fd39c);--star:light-dark(#b87900,#f2c14e);--bad:light-dark(#b3261e,#ff8a80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
@@ -73,6 +73,66 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 .sopt small{color:var(--mute);font-size:13px}
 .sopt.on,.sopt:hover{background:var(--soft)}
 .sempty{padding:10px 14px;color:var(--mute);font-size:14px}
+/* ratings */
+.rline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rsum{font:600 13px Inter,sans-serif;background:none;border:0;padding:2px 0;color:var(--ink);cursor:pointer;display:inline-flex;gap:5px;align-items:center;min-height:28px}
+.rsum .st{color:var(--star)}.rsum span{color:var(--mute);font-weight:500}.rsum:hover span{text-decoration:underline}
+.rsum.none{color:var(--mute);font-weight:500}
+.person .acts{display:flex;gap:6px;align-items:center}
+dialog.sheet{width:min(560px,calc(100% - 24px));max-height:min(88vh,860px);padding:0;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0005}
+dialog.sheet::backdrop{background:#0007}
+.shd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:18px 20px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:1}
+.shd h2{font-size:20px;line-height:1.25}.shd .sub{font-size:13.5px;color:var(--mute);margin-top:2px}
+.sbody{padding:16px 20px 20px;overflow:auto}
+.sfoot{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 20px;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--bg);flex-wrap:wrap}
+.q{border:0;margin:0 0 18px;padding:0;min-width:0}
+.q legend,.q .lab{font-weight:600;font-size:15px;margin-bottom:6px;display:block}
+.q .hint{font-size:13px;color:var(--mute);margin:-2px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px;cursor:pointer;user-select:none}
+.chips input:checked+span{background:var(--blue);border-color:var(--blue);color:var(--onblue)}
+.chips input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+.chips.neg input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.stars{display:inline-flex;gap:2px}
+.stars label{position:relative;cursor:pointer}
+.stars input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.stars span{font-size:28px;line-height:1;color:var(--edge);display:block;padding:2px}
+.stars.sm span{font-size:22px}
+.stars .on span{color:var(--star)}
+.stars input:focus-visible+span{outline:2px solid var(--blue);border-radius:4px}
+.dimrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.dimrow:first-of-type{border-top:0}
+.dimrow b{font-weight:600;font-size:14.5px}.dimrow small{grid-column:1;color:var(--mute);font-size:12.5px}
+.dimrow .stars{grid-row:1/3;grid-column:2}
+.skip{font-size:12px;color:var(--mute);background:none;border:0;cursor:pointer;padding:0 4px;text-decoration:underline}
+textarea.cm{width:100%;min-height:96px;font:15px/1.45 Inter,sans-serif;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);resize:vertical}
+textarea.cm:focus{outline:2px solid var(--blue);outline-offset:1px}
+.count{font-size:12px;color:var(--mute);text-align:right}
+select.yr{font:14px Inter,sans-serif;border:1px solid var(--line);border-radius:9px;padding:7px 10px;background:var(--bg);color:var(--ink)}
+.fine{font-size:12.5px;color:var(--mute);line-height:1.45}
+.big{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.big .num{font:700 44px/1 Inter,sans-serif;font-variant-numeric:tabular-nums}
+.big .of{color:var(--mute);font-size:14px}
+.kpi{border-left:1px solid var(--line);padding-left:18px}
+.kpi b{font:700 22px Inter,sans-serif;font-variant-numeric:tabular-nums;display:block}.kpi span{font-size:13px;color:var(--mute)}
+.bars{display:grid;gap:8px;margin:6px 0 16px}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:8px;border-radius:99px;background:var(--soft);overflow:hidden}
+.bar i em{display:block;height:100%;background:var(--blue);border-radius:99px}
+.bar b{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.tagc{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 16px}
+.tagc span{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 10px}.tagc span b{font-weight:600;margin-left:4px;color:var(--mute)}
+.rev{border-top:1px solid var(--line);padding:12px 0}
+.rev .meta{font-size:12.5px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.rev p{margin:6px 0 4px;white-space:pre-wrap;overflow-wrap:anywhere}
+.rev .tiny{font-size:12px;background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;padding:0}
+.rev.hid{opacity:.55}
+.sh3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:16px 0 8px;font-weight:600}
+.early{font-size:12.5px;color:var(--mute);background:var(--soft);border-radius:8px;padding:6px 10px;margin-bottom:12px}
+.err{color:var(--bad);font-size:13.5px}
+@media (max-width:520px){.bar{grid-template-columns:96px minmax(0,1fr) 30px}.kpi{border-left:0;padding-left:0}.stars span{font-size:26px}}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
@@ -122,6 +182,8 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
   <div class="legend"><span><i class="sw named"></i>Administrator names loaded</span><span><i class="sw sch"></i>Schools only, names coming</span></div>
   <div class="note" id="note"></div>
   <section class="detail" id="detail" hidden></section>
+<dialog class="sheet" id="rateDlg" aria-labelledby="rateTitle"></dialog>
+<dialog class="sheet" id="profDlg" aria-labelledby="profTitle"></dialog>
   <div class="rhead" id="peopleHead" hidden>People</div>
   <div class="list" id="people"></div>
   <div class="rhead" id="schoolHead" hidden>Schools</div>
@@ -1482,14 +1544,187 @@ function openCard(s){
   el.onclick=e=>e.stopPropagation();
   el.querySelector(".x").onclick=()=>{closeCard();render()};
   el.querySelector("[data-all]").onclick=()=>{showDetail({school:s});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})};
-  el.querySelector("[data-rate]")?.addEventListener("click",()=>toast("Ratings open in the next version of the prototype."));
+  el.querySelector("[data-rate]")?.addEventListener("click",()=>openRate(pr[0]));
   render();
+}
+// ---- ratings: stored in the artifact's shared database, one document per administrator ----
+const REL=["Teacher or staff","Former staff","Parent or guardian","Student","Fellow administrator","Community member"];
+const DIMS=[["Communication","Keeps people informed and listens"],["Support","Backs up staff, students and families"],["Fairness","Makes consistent, fair decisions"],["School climate","Builds a safe, positive school"],["Follow-through","Sets clear direction and delivers"]];
+const TAGS=["Visible and approachable","Has staff's back","Clear communicator","Student-centered","Organized","Fair and consistent","Collaborative","Hard to reach","Top-down decisions","Inconsistent follow-through","Slow to respond","Rarely visible"];
+const NPOS=7;
+const YEARS=["2026-27","2025-26","2024-25","2023-24","Earlier"];
+const RT={db:null,uid:null,owner:false,canWrite:null,ready:false,docs:new Map(),unsub:null,dk:null,prof:null,timer:null};
+const segOK=x=>String(x).replace(/[^A-Za-z0-9_\-.~:@+]/g,"");
+const distKey=d=>segOK(`${d.st}~${d.id}`);
+const rkey=a=>segOK(`${a.abbr}~${a.d.id}~${normS(a.name).replace(/ /g,"-")}`).slice(0,180);
+// a pseudonymous id for "this person's rating of this administrator": lets people edit their own without storing who they are
+function h53(str,seed){let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
+(async()=>{
+  try{
+    if(!window.claude?.use)return;
+    const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);
+    if(!db)return;
+    RT.db=db;
+    if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
+    RT.ready=true;
+    if(S.detail)watchDistrict(S.detail.school?S.detail.school.d:S.detail.district);
+  }catch(e){console.error(e)}
+})();
+function watchDistrict(d){
+  if(!RT.ready||!d)return;const dk=distKey(d);if(RT.dk===dk)return;
+  RT.unsub?.();RT.dk=dk;RT.docs=new Map();
+  RT.unsub=RT.db.collection("ratings").where("dk","==",dk).onSnapshot(snap=>{
+    RT.docs=new Map(snap.docs.map(x=>[x.id,x.data()]));refreshRatings();
+  },e=>{console.error(e);RT.dk=null;RT.unsub=null});
+}
+const num=(v,lo,hi)=>typeof v==="number"&&isFinite(v)&&v>=lo&&v<=hi?Math.round(v):0;
+// read every rating on a document defensively: shared data is untrusted
+function entries(key,withHidden){
+  const doc=RT.docs.get(key);if(!doc||typeof doc.r!=="object"||!doc.r)return[];
+  return Object.entries(doc.r).map(([id,v])=>{
+    if(!v||typeof v!=="object")return null;const o=num(v.o,1,5);if(!o)return null;
+    return{id,o,d:Array.isArray(v.d)?DIMS.map((_,i)=>num(v.d[i],1,5)):DIMS.map(()=>0),ag:v.ag===true?true:v.ag===false?false:null,
+      rel:num(v.rel,0,REL.length-1),tags:Array.isArray(v.tags)?[...new Set(v.tags.filter(t=>Number.isInteger(t)&&t>=0&&t<TAGS.length))].slice(0,3):[],
+      tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,10):"",hid:v.hid===true,
+      rp:doc.rp&&typeof doc.rp[id]==="object"&&doc.rp[id]?Object.keys(doc.rp[id]).length:0};
+  }).filter(v=>v&&(withHidden||!v.hid));
+}
+function myEntry(a){const rid=ridFor(rkey(a));return rid?entries(rkey(a),true).find(v=>v.id===rid)||null:null}
+function stats(list){
+  const n=list.length,avg=x=>x.length?x.reduce((p,q)=>p+q,0)/x.length:null;
+  const ags=list.filter(v=>v.ag!==null),tc=new Map();
+  list.forEach(v=>v.tags.forEach(t=>tc.set(t,(tc.get(t)||0)+1)));
+  return{n,o:avg(list.map(v=>v.o)),again:ags.length?Math.round(100*ags.filter(v=>v.ag).length/ags.length):null,agN:ags.length,
+    dims:DIMS.map((_,i)=>{const x=list.map(v=>v.d[i]).filter(Boolean);return{avg:avg(x),n:x.length}}),
+    tags:[...tc].sort((a,b)=>b[1]-a[1]||a[0]-b[0])};
+}
+function rsumHtml(a){
+  if(!RT.ready)return"";
+  const st=stats(entries(rkey(a)));
+  return st.n?`<button class="rsum" data-prof="${a.i}" aria-label="See ratings for ${esc(a.name)}: ${st.o.toFixed(1)} out of 5 from ${st.n}"><span class="st" aria-hidden="true">★</span>${st.o.toFixed(1)}<span>· ${st.n} rating${st.n===1?"":"s"}${st.again!==null?` · ${st.again}% would again`:""}</span></button>`
+    :`<span class="rsum none">No ratings yet</span>`;
+}
+function refreshRatings(){
+  document.querySelectorAll("#detail .rline").forEach(el=>{const a=admins[+el.dataset.ai];if(!a)return;el.innerHTML=rsumHtml(a);
+    const b=el.closest(".person")?.querySelector("[data-rate]");if(b)b.textContent=myEntry(a)?"Edit rating":"Rate"});
+  if(RT.prof&&$("profDlg").open)renderProfile(RT.prof.a,RT.prof.rel);
+}
+function needDb(){
+  if(!RT.ready){toast(window.claude?.use?"Ratings are still connecting. Try again in a moment.":"Ratings work when this page is opened in Claude.");return false}
+  if(!RT.uid){toast("Sign in to Claude to rate.");return false}
+  if(RT.canWrite===false){toast("You can read ratings here but not add them. Ask the owner for Contributor access.");return false}
+  return true;
+}
+function starInputs(name,val,label,sm){
+  return`<span class="stars${sm?" sm":""}" role="radiogroup" aria-label="${esc(label)}">${[1,2,3,4,5].map(k=>`<label class="${k<=val?"on":""}"><input type="radio" name="${name}" value="${k}"${k===val?" checked":""} aria-label="${k} of 5"><span aria-hidden="true">★</span></label>`).join("")}</span>`;
+}
+function relQuestion(rel){return rel===2||rel===3||rel===5?"Would you choose a school they lead?":"Would you choose to work with them again?"}
+async function openRate(a){
+  if(!a)return;
+  if(!needDb())return;
+  const key=rkey(a),dlg=$("rateDlg");
+  let cur=myEntry(a);
+  if(!cur&&RT.dk!==distKey(a.d)){try{const sn=await RT.db.collection("ratings").doc(key).get();if(sn.exists){RT.docs.set(key,sn.data());cur=myEntry(a)}}catch(e){}}
+  const v=cur||{o:0,d:[0,0,0,0,0],ag:null,rel:-1,tags:[],tx:"",yr:"2025-26"};
+  const where=a.school?a.school.name:a.d.name;
+  dlg.innerHTML=`<form method="dialog" novalidate>
+  <div class="shd"><div><h2 id="rateTitle">${cur?"Edit your rating of":"Rate"} ${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
+  <div class="sbody">
+    <fieldset class="q"><legend>How do you know them?</legend><div class="chips">${REL.map((r,i)=>`<label><input type="radio" name="rel" value="${i}"${v.rel===i?" checked":""}><span>${esc(r)}</span></label>`).join("")}</div></fieldset>
+    <fieldset class="q"><legend>Overall</legend>${starInputs("o",v.o,"Overall rating")}</fieldset>
+    <fieldset class="q"><legend>Rate five areas <span style="font-weight:400;color:var(--mute)">(skip any you can't judge)</span></legend>
+      ${DIMS.map(([t,h],i)=>`<div class="dimrow"><b>${esc(t)}</b><small>${esc(h)} <button type="button" class="skip" data-skip="${i}">clear</button></small>${starInputs("d"+i,v.d[i],t,true)}</div>`).join("")}
+    </fieldset>
+    <fieldset class="q"><legend id="agq">${esc(relQuestion(v.rel))}</legend><div class="chips"><label><input type="radio" name="ag" value="1"${v.ag===true?" checked":""}><span>Yes</span></label><label><input type="radio" name="ag" value="0"${v.ag===false?" checked":""}><span>No</span></label></div></fieldset>
+    <fieldset class="q"><legend>Pick up to 3 that fit</legend>
+      <div class="chips" style="margin-bottom:6px">${TAGS.slice(0,NPOS).map((t,i)=>`<label><input type="checkbox" name="tag" value="${i}"${v.tags.includes(i)?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div>
+      <div class="chips neg">${TAGS.slice(NPOS).map((t,j)=>{const i=j+NPOS;return`<label><input type="checkbox" name="tag" value="${i}"${v.tags.includes(i)?" checked":""}><span>${esc(t)}</span></label>`}).join("")}</div>
+    </fieldset>
+    <div class="q"><label class="lab" for="cm">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label>
+      <div class="hint">Describe your own experience. Leave out accusations of crimes, health or family matters, and anything about students.</div>
+      <textarea class="cm" id="cm" maxlength="500">${esc(v.tx)}</textarea><div class="count" id="cmn">${v.tx.length}/500</div></div>
+    <div class="q"><label class="lab" for="yr">Most recent school year you worked with them</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||"2025-26")?" selected":""}>${y}</option>`).join("")}</select></div>
+    <p class="fine">Ratings are anonymous to other visitors and are the opinions of the people who post them. One rating per person; you can edit or delete yours.</p>
+  </div>
+  <div class="sfoot"><div>${cur?`<button type="button" class="btn sm" data-del>Delete my rating</button>`:""}<span class="err" id="rerr" role="alert"></span></div><button type="submit" class="btn pri">${cur?"Save changes":"Post rating"}</button></div></form>`;
+  const form=dlg.querySelector("form");
+  const syncStars=()=>form.querySelectorAll(".stars").forEach(g=>{const c=g.querySelector("input:checked");const k=c?+c.value:0;g.querySelectorAll("label").forEach((l,i)=>l.classList.toggle("on",i<k))});
+  form.addEventListener("change",e=>{
+    if(e.target.name==="tag"&&form.querySelectorAll("input[name=tag]:checked").length>3){e.target.checked=false;toast("Pick up to 3.")}
+    if(e.target.name==="rel")$("agq").textContent=relQuestion(+e.target.value);
+    syncStars();
+  });
+  form.querySelectorAll("[data-skip]").forEach(b=>b.onclick=()=>{form.querySelectorAll(`input[name=d${b.dataset.skip}]`).forEach(x=>x.checked=false);syncStars()});
+  $("cm").oninput=()=>$("cmn").textContent=$("cm").value.length+"/500";
+  form.querySelector("[data-x]").onclick=()=>dlg.close();
+  form.querySelector("[data-del]")?.addEventListener("click",async()=>{
+    try{await RT.db.collection("ratings").doc(key).update({r:{[ridFor(key)]:null}});dlg.close();toast("Your rating was deleted.")}catch(e){$("rerr").textContent=writeErr(e)}
+  });
+  form.onsubmit=async e=>{
+    e.preventDefault();
+    const val=n=>{const c=form.querySelector(`input[name="${n}"]:checked`);return c?+c.value:null};
+    const rel=val("rel"),o=val("o");
+    if(rel===null){$("rerr").textContent="Choose how you know them.";return}
+    if(!o){$("rerr").textContent="Give an overall rating.";return}
+    const ag=val("ag"),entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),ag:ag===null?null:ag===1,rel,
+      tags:[...form.querySelectorAll("input[name=tag]:checked")].map(x=>+x.value).slice(0,3),tx:$("cm").value.trim().slice(0,500),yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
+    const btn=form.querySelector("[type=submit]");btn.disabled=true;$("rerr").textContent="";
+    try{await saveRating(a,entry);dlg.close();toast(cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
+    catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
+    finally{btn.disabled=false}
+  };
+  dlg.showModal();dlg.scrollTop=0;form.querySelector("[data-x]").focus({preventScroll:true});
+}
+function writeErr(e){
+  return e?.code==="invalid_argument"?"You don't have permission to rate here. Ask the owner for Contributor access."
+    :e?.code==="quota_exceeded"?"The ratings store is full. Tell the site owner."
+    :"Couldn't save. Check your connection and try again.";
+}
+async function saveRating(a,entry){
+  const key=rkey(a),ref=RT.db.collection("ratings").doc(key),rid=ridFor(key);
+  const meta={dk:distKey(a.d),name:a.name,title:a.title||ROLES[a.role],st:a.abbr,where:a.school?a.school.name:a.d.name};
+  const snap=await ref.get();
+  if(snap.exists)await ref.update({...meta,r:{[rid]:entry}});
+  else await ref.set({...meta,r:{[rid]:entry}});
+}
+function openProfile(a,rel){RT.prof={a,rel:rel??-1};renderProfile(a,RT.prof.rel);if(!$("profDlg").open){$("profDlg").showModal();$("profDlg").scrollTop=0}}
+function renderProfile(a,rel){
+  const key=rkey(a),all=entries(key,RT.owner),vis=all.filter(v=>!v.hid),list=rel>=0?vis.filter(v=>v.rel===rel):vis,st=stats(list),mine=myEntry(a);
+  const rels=[...new Set(vis.map(v=>v.rel))].sort((x,y)=>x-y);
+  const shown=(RT.owner?all.filter(v=>rel<0||v.rel===rel):list).filter(v=>v.tx||v.hid).sort((x,y)=>(y.at||"").localeCompare(x.at||""));
+  const where=a.school?a.school.name:a.d.name;
+  $("profDlg").innerHTML=`<div class="shd"><div><h2 id="profTitle">${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody">
+   ${rels.length>1?`<div class="chips" style="margin-bottom:14px" role="group" aria-label="Show ratings from">${[[-1,"Everyone"],...rels.map(r=>[r,REL[r]])].map(([r,t])=>`<label><input type="radio" name="pf" value="${r}"${r===rel?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div>`:""}
+   ${!st.n?`<p class="fine">No ratings ${rel>=0?"from this group ":""}yet.</p>`:`
+   ${st.n<3?`<div class="early">Early: based on ${st.n} rating${st.n===1?"":"s"}. Averages settle as more people rate.</div>`:""}
+   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">out of 5 · ${st.n} rating${st.n===1?"":"s"}</div></div>
+     ${st.again!==null?`<div class="kpi"><b>${st.again}%</b><span>would choose again (${st.agN})</span></div>`:""}</div>
+   <div class="sh3">By area</div>
+   <div class="bars">${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
+   ${st.tags.length?`<div class="sh3">What people say</div><div class="tagc">${st.tags.slice(0,8).map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
+   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>`:""}
+     ${v.id===ridFor(key)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}
+  </div>
+  <div class="sfoot"><span class="fine">Opinions of the people who posted them.</span><button class="btn pri" data-rateme>${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div>`;
+  const dlg=$("profDlg");
+  dlg.querySelector("[data-x]").onclick=()=>dlg.close();
+  dlg.querySelector("[data-rateme]").onclick=()=>{dlg.close();openRate(a)};
+  dlg.querySelectorAll("input[name=pf]").forEach(x=>x.onchange=()=>{RT.prof.rel=+x.value;renderProfile(a,+x.value)});
+  dlg.querySelectorAll("[data-report]").forEach(b=>b.onclick=async()=>{
+    if(!needDb())return;
+    try{await RT.db.collection("ratings").doc(key).update({rp:{[b.dataset.report]:{[ridFor(key)]:true}}});b.replaceWith(Object.assign(document.createElement("span"),{className:"fine",textContent:"Reported. Thanks."}))}catch(e){toast(writeErr(e))}
+  });
+  dlg.querySelectorAll("[data-hide]").forEach(b=>b.onclick=async()=>{
+    try{await RT.db.collection("ratings").doc(key).update({r:{[b.dataset.hide]:{hid:b.dataset.h==="1"}}})}catch(e){toast(writeErr(e))}
+  });
 }
 const ORDER=[0,1,4,2,3];
 function personRow(a){
   const link=a.url?` <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.host)}</a>`:"";
   const src=a.src===0?`<span class="tag st">State directory</span>${link}`:a.src===2?`<span class="tag st">County directory</span>${link}`:`<span class="tag web">School website</span>${link}`;
-  return`<div class="person"><div><b>${esc(a.name)}</b><div class="t">${esc(a.title||ROLES[a.role])}</div></div><button class="btn sm" data-rate="${a.i}">Rate</button><div class="src">${src}<span>· found ${esc(a.date)}</span><button class="fix" data-fix="${a.i}">Suggest a correction</button></div></div>`;
+  return`<div class="person"><div><b>${esc(a.name)}</b><div class="t">${esc(a.title||ROLES[a.role])}</div><div class="rline" data-rk="${esc(rkey(a))}" data-ai="${a.i}">${rsumHtml(a)}</div></div><button class="btn sm" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate"}</button><div class="src">${src}<span>· found ${esc(a.date)}</span><button class="fix" data-fix="${a.i}">Suggest a correction</button></div></div>`;
 }
 function groupHtml(title,list){return`<div class="group"><h3>${esc(title)} <span>${list.length}</span></h3>${list.map(personRow).join("")}</div>`}
 function byRole(list){const g=d3.group(list,a=>a.role);return ORDER.filter(r=>g.has(r)).map(r=>[r,g.get(r).sort((a,b)=>a.name.localeCompare(b.name))])}
@@ -1505,9 +1740,12 @@ function showDetail(sel){
   ${hasSup?"":`<div class="empty">We haven't found supervisors for ${esc(d.name)} yet. Know who leads a department here?<button class="btn sm" data-suggest>Suggest a supervisor</button></div>`}`;
   el.hidden=false;
   el.querySelector("[data-close]").onclick=()=>showDetail(null);
+  watchDistrict(d);
 }
 $("detail").addEventListener("click",e=>{
-  if(e.target.closest("[data-rate]"))toast("Ratings open in the next version of the prototype.");
+  const rb=e.target.closest("[data-rate]"),pb=e.target.closest("[data-prof]");
+  if(rb)openRate(admins[+rb.dataset.rate]);
+  else if(pb)openProfile(admins[+pb.dataset.prof]);
   else if(e.target.closest("[data-fix]"))toast("Corrections go to a review queue in the next version.");
   else if(e.target.closest("[data-suggest]"))toast("Suggestions go to a review queue in the next version.");
 });
