@@ -75,7 +75,7 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
     c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering|phone|first|last|name|zip")
-    c_any = col(cols, [r"^(lea|lea code|org(anization)? ?(#|code|number|id)|irn|entity code|org id)$"])
+    c_any = col(cols, [r"^(lea|lea code|org(anization)? ?(#|code|number|id)|irn|entity code|org id|agencyid|agency id)$"])
     c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house|phone|first|last|zip")
     c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
     c_dname = col(cols, [r"district|\blea\b|corporation|division|agency"], avoid=r"number|code|\bid\b|type|first|last|nces|phone|mail|addr|web|zip|superintendent")
@@ -366,6 +366,8 @@ STATES = {
     "AR": [(file("https://adedata.arkansas.gov/SPD/Home/ExceliseDirectoryAll?sortDescending=False&sortField=DirectoryName"), None, None, {})],
     "KS": [(posted("https://uapps.ksde.gov/directory_rpts/default.aspx", choose={"ddDistricts": "ALL DISTRICTS"}, button="Run Report",
                    extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD1"}), "district", "Superintendent", {})],
+    "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), "school", "Principal", {}),
+           (browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=name"), "district", "Superintendent", {})],
     "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {})],
     "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
            (datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "school", "Principal", {})],
