@@ -1,0 +1,18 @@
+name: probe
+# Downloads each state's directory file (or opens its form) and prints what it holds, for writing adapters.
+on:
+  workflow_dispatch:
+    inputs:
+      states: {description: "e.g. CA,TX (blank = all)", default: ""}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt openpyxl xlrd && python -m playwright install --with-deps chromium
+      - run: python states/probe.py ${{ inputs.states }}
+      - uses: actions/upload-artifact@v4
+        with: {name: probe-files, path: probe/, retention-days: 7}
