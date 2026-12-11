@@ -203,6 +203,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .fair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
 @media(max-width:560px){header .logo{font-size:17px;gap:7px}header .logo svg{width:24px;height:24px}#navSearch{display:none}.topnav a{font-size:14px}}
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:600;cursor:pointer}details p{margin-top:8px}
+main a:not(.btn):not(.hop):not(.plink):not(.rsum){color:var(--blue)}
 a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)}a.btn.pri{color:var(--onblue)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .tres{padding-block:18px 4px}
@@ -2199,10 +2200,10 @@ function renderDistrictPage(){
     <div class="bar2"><h2 id="schh">Schools and principals</h2>
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
     ${sch.length?`<div class="tbox"><table class="t"><thead><tr><th scope="col" style="width:30%">School</th><th scope="col" style="width:24%">Principal</th><th scope="col" style="width:13%">Rating</th><th scope="col" style="width:10%">Ratings</th><th scope="col" style="width:12%">Would again</th><th scope="col" style="width:11%"><span class="sr">Action</span></th></tr></thead><tbody>
-      ${shown.map(({s,lead,ps})=>`<tr><th scope="row">${esc(s.name)}<small>${esc(s.city)}</small></th>
-        <td>${lead.length?lead.map(a=>`<div>${esc(a.name)}${a.role===3?` <span class="sub">(${esc(a.title||"Assistant principal")})</span>`:""}</div>`).join(""):`<span class="sub">Not listed yet · <button class="linkbtn" data-add-s="${s.i}" data-add-role="2">Add the principal</button></span>`}</td>
+      ${shown.map(({s,lead,ps})=>{const others=s.people.filter(a=>!lead.includes(a));return`<tr><th scope="row"><a class="plink" href="${esc(schoolHref(s))}">${esc(s.name)}</a><small>${esc(s.city)}</small></th>
+        <td>${lead.length?lead.map(a=>`<div><a class="plink" style="font-weight:500" href="${esc(personHref(a))}">${esc(a.name)}</a>${a.role===3?` <span class="sub">(${esc(a.title||"Assistant principal")})</span>`:""}</div>`).join(""):`<span class="sub">Not listed yet · <button class="linkbtn" data-add-s="${s.i}" data-add-role="2">Add the principal</button></span>`}${others.length?(others.length<=2?others.map(a=>`<div class="sub" style="font-size:13px;margin-top:4px">Also: <a href="${esc(personHref(a))}">${esc(a.name)}</a>, ${esc(a.title||ROLES[a.role])}</div>`).join(""):`<div style="font-size:13px;margin-top:4px"><a href="${esc(schoolHref(s))}">+ ${others.length} more at this school</a></div>`):""}</td>
         <td>${lead.length?(ps.n?`<button class="rsum" data-prof="${lead[0].i}" style="padding:0">${ratingCell(ps)}</button>`:ratingCell(ps)):"–"}</td><td>${lead.length?ps.n:"–"}</td><td>${ps.again!=null&&ps.n>=3?ps.again+"%":"–"}</td>
-        <td>${lead.length?`<button class="linkbtn" data-rate="${lead[0].i}">${myEntry(lead[0])?"Edit":"Rate"}</button>`:"<br>"}</td></tr>`).join("")}
+        <td>${lead.length?`<button class="linkbtn" data-rate="${lead[0].i}">${myEntry(lead[0])?"Edit":"Rate"}</button>`:"<br>"}</td></tr>`}).join("")}
     </tbody></table></div>
     ${rows.length>shown.length?`<p class="sub" style="margin-top:10px">Showing ${shown.length} of ${rows.length} schools · <button class="linkbtn" data-more>Show all</button></p>`:""}`:`<p class="sub">No schools on file for this district.</p>`}
   </section>
