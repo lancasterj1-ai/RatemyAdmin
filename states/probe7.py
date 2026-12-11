@@ -10,14 +10,16 @@ with sync_playwright() as p:
     for t in TERMS:
         hits = []
         def grab(r):
-            if "tmsearch" in r.url and "api" in r.url and r.request.method == "POST":
+            if r.request.method == "POST": print("  POST", r.url, r.status, flush=True)
+            if "tmsearch" in r.url and r.request.method == "POST":
                 try: hits.append(r.json())
                 except Exception: pass
         pg.on("response", grab)
         try:
-            pg.goto("https://tmsearch.uspto.gov/search/search-results?query=" + t.replace(" ", "%20") + "&section=default",
-                    wait_until="networkidle", timeout=60000)
-            pg.wait_for_timeout(4000)
+            pg.goto("https://tmsearch.uspto.gov/search/search-information", wait_until="networkidle", timeout=60000)
+            box = pg.locator("input[type=search], input[type=text]").first
+            box.fill(t); box.press("Enter")
+            pg.wait_for_timeout(9000)
         except Exception as e:
             print("ERR", t, e)
         pg.remove_listener("response", grab)
@@ -33,6 +35,6 @@ with sync_playwright() as p:
                 shown += 1
         if not shown:
             txt = pg.inner_text("body")
-            print("PAGE TEXT:", re.sub(r"\s+", " ", txt)[:2500])
+            print("PAGE TEXT:", re.sub(r"\s+", " ", txt)[:4000])
             if hits: print("RAW:", json.dumps(hits[0])[:1500])
     b.close()
