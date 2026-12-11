@@ -5,6 +5,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
   WV  WVDE County Superintendent List (xlsx)       -> superintendents
   MN  MDE-ORG "District Superintendents" page (saved as text) -> superintendents and charter directors
   FL  FDOE superintendents page + district virtual-school contacts (saved as text)
+      FDOE Master School ID file, all schools (tab-separated text)  -> principals (with federal school ids)
   NY  NYSED SEDREF reports (CSV)                   -> superintendents and principals
   OH  OEDS DataExtract CSV                         -> superintendents and principals
   CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
@@ -232,4 +233,19 @@ def fl(ids):
 fl.url = FL_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl}
+FL_MSID_URL = "https://www.fldoe.org/accountability/data-sys/school-dis-data/"
+
+
+def fl_msid(ids):
+    """FDOE Master School ID (MSID) file: active schools with principal names and federal district/school numbers."""
+    text = (MANUAL / "fl_msid_all_schools.tsv").read_text(encoding="latin-1")
+    for r in csv.DictReader(io.StringIO(text), delimiter="\t"):
+        if r.get("ACTIVITY_CODE") != "A" or not (r.get("PRINCIPAL_LAST") or "").strip():
+            continue
+        nces = (r.get("FEDERAL_DIST_NO") or "").strip().zfill(7) + (r.get("FEDERAL_SCHL_NO") or "").strip().zfill(5)
+        org = ids.org(nces) or ids.named("FL", "S", r.get("SCHOOL_NAME_LONG"), r.get("PHYSICAL_CITY"))
+        yield org, person(r.get("PRINCIPAL_FIRST"), r.get("PRINCIPAL_LAST")), "Principal", "principal"
+fl_msid.url = FL_MSID_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid}
