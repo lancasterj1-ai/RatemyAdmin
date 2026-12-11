@@ -265,7 +265,61 @@ def pa(ids):
     pa.url = url
 
 
-ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa}
+
+RI_DIR = "https://datacenter.ride.ri.gov/Directory"
+
+
+def ri(ids):
+    """RIDE Data Center: the public directory lists every school; each school's page lists its leaders by title."""
+    from bs4 import BeautifulSoup
+    import urllib.parse
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=60) as c:
+        soup = BeautifulSoup(c.get(RI_DIR).text, "html.parser")
+        links = {}
+        for a in soup.select("a[href]"):
+            h = a["href"]
+            if re.search(r"/Directory/(School|LEA|District)Detail\?orgid=\d+", h, re.I):
+                links[urllib.parse.urljoin(RI_DIR, h)] = " ".join(a.get_text().split())
+        seen, done, queue = set(), set(), sorted(links.items())
+        while queue:
+            url, label = queue.pop(0)
+            if url in done:
+                continue
+            done.add(url)
+            time.sleep(0.4)                                   # polite: one page at a time
+            try:
+                page = BeautifulSoup(c.get(url).text, "html.parser")
+            except Exception:
+                continue
+            for a in page.select("a[href]"):                  # each school links its district's page
+                h = urllib.parse.urljoin(url, a["href"])
+                if re.search(r"/Directory/(LEA|District)Detail\?orgid=\d+", h, re.I) and h not in done:
+                    queue.append((h, " ".join(a.get_text().split())))
+            is_school = "SchoolDetail" in url
+            text = [l.strip() for l in page.get_text("\n").splitlines() if l.strip()]
+            code = next((re.sub(r"\D", "", text[i + 1]) for i, l in enumerate(text[:-1])
+                         if re.fullmatch(r"(School|LEA|District) ?Code:?", l, re.I)), "")
+            nces = next((re.sub(r"\D", "", text[i + 1]) for i, l in enumerate(text[:-1]) if re.fullmatch(r"NCES ?(ID|Code)?:?", l, re.I)), "")
+            kind = "S" if is_school else "L"
+            org = ids.org(nces) or (ids.state("RI", kind, code) if code else None) or ids.named("RI", kind, label)
+            for i, l in enumerate(text):
+                m = re.match(r"Title:\s*(.+)", l)
+                if not m or i == 0:
+                    continue
+                name, title = text[i - 1], m.group(1).strip()
+                if name.startswith(("Title:", "Role:")):
+                    name = text[i - 2] if i >= 2 else ""
+                role = classify(title)
+                if not role or (role in ("superintendent", "central_office") and is_school):
+                    continue                                  # district staff repeat on every school page
+                key = (org, name.lower(), role)
+                if key in seen:
+                    continue
+                seen.add(key)
+                yield org, person(name), title, role, url
+ri.url = RI_DIR
+
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa, "RI": ri}
 
 
 # ---------- load ----------
