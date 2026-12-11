@@ -146,7 +146,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .hero .stats{text-align:center}
 .dpage,.apage{padding-block:22px 56px}
 .dcrumb{font-size:14px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}.dcrumb a{color:var(--mute)}
-.dtop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-top:12px}
+.dtop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px 24px;flex-wrap:wrap;margin-top:18px}
 .dtop h1{font-size:clamp(28px,4.5vw,40px)}
 .dtop .sub{font-size:15px;margin-top:6px}
 .dkpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:22px}
@@ -212,6 +212,17 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--in
 .plink{color:var(--ink);font-weight:600;text-decoration:none}.plink:hover{color:var(--blue);text-decoration:underline}
 h1 .plink,h2 .plink{font-weight:inherit}
 a.rsum{text-decoration:none}
+.trail{margin:0 -16px;padding:0 16px;overflow-x:auto;scrollbar-width:thin}
+.trail ol{list-style:none;margin:0;padding:2px 0 4px;display:flex;align-items:stretch;gap:6px;width:max-content}
+.trail li{display:flex;align-items:stretch;gap:6px}
+.trail .hop{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:52px;box-sizing:border-box;padding:7px 14px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;max-width:340px}
+.trail a.hop:hover{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg))}
+.trail a.hop:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.trail .hop.cur{background:var(--soft);border-color:transparent}
+.trail .tl{font-size:11px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.trail .tv{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trail .tsep{display:flex;align-items:center;color:var(--edge)}
+@media(max-width:560px){.trail .hop{min-height:48px;padding:6px 12px}.trail .tv{font-size:14px}}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
@@ -1890,7 +1901,13 @@ const ORDER=[0,1,4,2,3];
 const schoolHref=s=>`#s/${s.st}/${encodeURIComponent(s.id)}`;
 const personHref=a=>`#p/${a.d.fips}/${encodeURIComponent(rkey(a))}`;
 let SP=null,PP=null;
-function crumbs(parts){return`<nav class="dcrumb" aria-label="Breadcrumb">${parts.map(([t,h],i)=>i===parts.length-1?`<span style="color:var(--ink)" aria-current="page">${esc(t)}</span>`:`<a href="${esc(h)}">${esc(t)}</a><span aria-hidden="true">›</span>`).join("")}</nav>`}
+// labeled trail: State › District › School › this page; every level but the last is a link
+function crumbs(parts){
+  const chev=`<span class="tsep" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>`;
+  return`<nav class="trail" aria-label="Where this is"><ol>${parts.map(([lab,t,h],i)=>{const last=i===parts.length-1;
+    const inner=`<span class="tl">${esc(lab)}</span><span class="tv">${esc(t)}</span>`;
+    return`<li>${last?`<span class="hop cur" aria-current="page">${inner}</span>`:`<a class="hop" href="${esc(h)}">${inner}</a>${chev}`}</li>`}).join("")}</ol></nav>`;
+}
 const stName=fips=>stateById[fips]?.properties.name||info(fips)?.name||"";
 function notFound(el,what){el.innerHTML=`<p class="sub">We couldn't find that ${what}. It may have changed since the link was made. <a href="#">Back to search</a></p>`}
 function openSchoolPage(fips,nces){
@@ -1913,7 +1930,7 @@ function renderSchoolPage(){
   if(!SP||$("vSchool").hidden)return;
   const s=SP.s,d=s.d,ppl=s.people.slice().sort((a,b)=>ORDER.indexOf(a.role)-ORDER.indexOf(b.role)||a.name.localeCompare(b.name));
   const sups=d.people.filter(a=>a.role===0&&!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
-  $("schoolPage").innerHTML=`${crumbs([["Search","#"],[stName(s.st),"#"+s.abbr],...(s.name!==d.name?[[d.name,distHref(d)]]:[]),[s.name,""]])}
+  $("schoolPage").innerHTML=`${crumbs([["State",stName(s.st),"#"+s.abbr],...(s.name!==d.name?[["District",d.name,distHref(d)]]:[]),["School",s.name,""]])}
   <div class="dtop"><div><div class="eyebrow">School</div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button></div></div>
   <div class="drow">
@@ -1931,7 +1948,7 @@ function renderPersonPage(){
   const a=PP.a,d=a.d,s=a.school,mine=myEntry(a);
   const src=a.src===0?"State directory":a.src===2?"County directory":"School website";
   const others=s?s.people.filter(x=>x!==a).sort((x,y)=>ORDER.indexOf(x.role)-ORDER.indexOf(y.role)||x.name.localeCompare(y.name)):d.people.filter(x=>x!==a&&x.role<=1).slice(0,8);
-  $("personPage").innerHTML=`${crumbs([["Search","#"],[stName(d.fips),"#"+a.abbr],[d.name,distHref(d)],...(s&&s.name!==d.name?[[s.name,schoolHref(s)]]:[]),[a.name,""]])}
+  $("personPage").innerHTML=`${crumbs([["State",stName(d.fips),"#"+a.abbr],["District",d.name,distHref(d)],...(s&&s.name!==d.name?[["School",s.name,schoolHref(s)]]:[]),[ROLES[a.role],a.name,""]])}
   <div class="dtop"><div><div class="eyebrow">${esc(ROLES[a.role])}</div><h1>${esc(a.name)}</h1>
     <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>, `:""}${!s||s.name!==d.name?`<a href="${esc(distHref(d))}">${esc(d.name)}</a>, `:""}${esc(a.abbr)}</div>
     <div class="fine" style="margin-top:6px">Source: ${esc(src)}${a.url?` · <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.host)}</a>`:""} · found ${esc(a.date)}</div></div>
@@ -2028,7 +2045,7 @@ function renderDistrictPage(){
   rows.sort(sorters[DP.sort]||sorters.name);
   const shown=rows.slice(0,DP.limit);
   $("distPage").innerHTML=`
-  <nav class="dcrumb" aria-label="Breadcrumb"><a href="#">Search</a><span aria-hidden="true">›</span><span>${esc(stName)}</span><span aria-hidden="true">›</span><span style="color:var(--ink)">${esc(d.name)}</span></nav>
+  ${crumbs([["State",stName,"#"+st.st],["District",d.name,""]])}
   <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-jump>Rate someone here</button></div></div>
   <div class="dkpis">
