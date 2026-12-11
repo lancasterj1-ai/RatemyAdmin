@@ -204,6 +204,11 @@ header .logo{color:var(--ink);text-decoration:none}
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:600;cursor:pointer}details p{margin-top:8px}
 a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)}a.btn.pri{color:var(--onblue)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tres{padding-block:18px 4px}
+.tresbar{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.tresbar h2{font-size:20px}.tresmeta{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;color:var(--mute);font-size:14px}
+.tres .list{padding-bottom:12px}
+.item mark{background:none;color:inherit;font-weight:700}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
@@ -243,6 +248,10 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--in
     <div class="stats" id="stats">Loading…</div>
   </div>
 </section>
+<section class="wrap tres" id="topResults" aria-labelledby="tresHead" hidden>
+  <div class="tresbar"><h2 id="tresHead">Results</h2><div class="tresmeta"><span id="tresCount"></span><button class="linkbtn" id="clearQ" type="button">Clear search</button></div></div>
+  <div id="tresSlot"></div>
+</section>
 <div class="wrap">
   <div class="panel">
     <div><h1 id="title">Filter to a school</h1><div class="sub" id="lede">Choose a state, county and district, or click the map.</div></div>
@@ -262,10 +271,12 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--in
   <div class="legend"><span><i class="sw named"></i>Administrator names loaded</span><span><i class="sw sch"></i>Schools only, names coming</span></div>
   <div class="note" id="note"></div>
   <section class="detail" id="detail" hidden></section>
+  <div id="homeSlot"><div id="results">
   <div class="rhead" id="peopleHead" hidden>People</div>
   <div class="list" id="people"></div>
   <div class="rhead" id="schoolHead" hidden>Schools</div>
   <div class="list" id="list"></div>
+  </div></div>
 </div>
 </main>
 
@@ -1592,8 +1603,8 @@ function render(fit){
     $("count").textContent=!r?"":(r.fuzzy?`No exact match for “${S.q.trim()}”. Showing close matches: `:"")+`${n(pd.length,r.morePeople,"person","people")} · ${n(od.length,r.morePlaces,"school or district","schools and districts")}`;
     $("peopleHead").hidden=!pd.length;$("peopleHead").textContent=`People${pd.length>24?" · best 24":""}`;
     $("people").innerHTML=pd.slice(0,24).map(d=>`<button class="item" data-p="${d.id}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></button>`).join("");
-    $("schoolHead").hidden=!od.length;$("schoolHead").textContent=`Schools and districts${od.length>60?" · best 60":""}`;
-    $("list").innerHTML=od.slice(0,60).map(d=>`<button class="item" data-o="${d.id}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></button>`).join("");
+    $("schoolHead").hidden=!od.length;const lim=S.allPlaces===S.q?60:12;$("schoolHead").textContent=`Schools and districts${od.length>lim?` · best ${lim}`:""}`;
+    $("list").innerHTML=od.slice(0,lim).map(d=>`<button class="item" data-o="${d.id}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></button>`).join("")+(od.length>lim?`<button class="linkbtn" data-moreo style="grid-column:1/-1;justify-self:start;margin-top:8px">Show more schools and districts</button>`:"");
   }else{
   $("count").textContent=!any||(S.state&&!loaded[S.state])?"":`${m.length.toLocaleString()} school${m.length===1?"":"s"}${pm.length?` · ${pm.length.toLocaleString()} ${pm.length===1?"person":"people"}`:""}`;
   $("peopleHead").hidden=!pm.length;$("peopleHead").textContent="People";
@@ -1603,6 +1614,7 @@ function render(fit){
   $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;
   $("list").innerHTML=showList?m.slice(0,60).map(s=>{const p=s.people.find(a=>a.role===2);return`<button class="item${s.hl?" on":""}" data-i="${s.i}"><b>${esc(s.name)}</b><small>${p?esc(p.name)+", Principal · ":""}${esc(s.d.name)} · ${esc(s.city)}</small></button>`}).join(""):"";
   }
+  placeResults();
   noteFor(S.state);
   if(fit&&S.q&&m.length&&m.length<400){
     const xs=m.map(s=>s.x),ys=m.map(s=>s.y);
@@ -1861,6 +1873,14 @@ function renderProfile(a,rel){
   });
 }
 const ORDER=[0,1,4,2,3];
+// search results sit right under the search bar while a search is active, and below the map otherwise
+function placeResults(){
+  const q=S.q.trim(),top=!!q,box=$("results"),slot=top?$("tresSlot"):$("homeSlot");
+  if(box.parentNode!==slot)slot.appendChild(box);
+  $("topResults").hidden=!top;
+  if(top){$("tresHead").textContent=`Results for “${q}”`;$("tresCount").textContent=$("count").textContent}
+}
+$("clearQ").onclick=()=>{$("q").value="";S.q="";hideSugg();render(true);$("q").focus()};
 // ---- views: home (search + filters + map), district page, administrators page ----
 const distHref=d=>`#d/${d.fips}/${encodeURIComponent(d.id)}`;
 let DP=null;
@@ -2030,13 +2050,13 @@ $("q").onblur=()=>setTimeout(hideSugg,150);
 $("q").onkeydown=e=>{
   if(e.key==="ArrowDown"){e.preventDefault();if($("sugg").hidden)suggest();else moveSugg(1)}
   else if(e.key==="ArrowUp"){e.preventDefault();moveSugg(-1)}
-  else if(e.key==="Enter"){e.preventDefault();if(sAct>=0&&sItems[sAct])openDoc(sItems[sAct]);else{hideSugg();clearTimeout(tm);render(true);const t=$("peopleHead").hidden?$("schoolHead"):$("peopleHead");if(!t.hidden)t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}}
+  else if(e.key==="Enter"){e.preventDefault();if(sAct>=0&&sItems[sAct])openDoc(sItems[sAct]);else{hideSugg();clearTimeout(tm);render(true);$("q").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}}
   else if(e.key==="Escape"){if(!$("sugg").hidden){e.preventDefault();hideSugg()}}
 };
 $("sugg").onmousedown=e=>{const o=e.target.closest(".sopt");if(o){e.preventDefault();openDoc(sItems[+o.dataset.k])}};
 $("crumbs").onclick=e=>{const g=e.target.dataset.go;if(g==="")setState("");else if(g==="s")setState(S.state);else if(g==="c")setCounty(S.county)};
 function goSchool(s){zoomTo([[s.x-1,s.y-1],[s.x+1,s.y+1]],.01,Math.max(S.k,40));$("mapwrap").scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>openCard(s),reduce?50:780)}
-$("list").onclick=e=>{const b=e.target.closest(".item");if(!b)return;if(b.dataset.o)openDoc(SE.docs[+b.dataset.o]);else goSchool(schools[+b.dataset.i])};
+$("list").onclick=e=>{if(e.target.closest("[data-moreo]")){S.allPlaces=S.q;render(false);return}const b=e.target.closest(".item");if(!b)return;if(b.dataset.o)openDoc(SE.docs[+b.dataset.o]);else goSchool(schools[+b.dataset.i])};
 $("people").onclick=e=>{const b=e.target.closest(".item");if(!b)return;
   if(b.dataset.p)openDoc(SE.docs[+b.dataset.p]);else goPerson(admins[+b.dataset.a])};
 $("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);
