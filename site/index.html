@@ -1488,7 +1488,7 @@ function candidates(t,typing){
   return out;
 }
 function smartSearch(q){
-  const key=q+"|"+S.state;if(SE.cache&&SE.cache.key===key)return SE.cache;
+  const key=q+"|"+S.state;if(SE.cache&&SE.cache.key===key)return SE.cache.none?null:SE.cache;
   const terms=toks(q);let res=null;
   if(terms.length&&terms.join("").length>=2){
     let acc=null;
