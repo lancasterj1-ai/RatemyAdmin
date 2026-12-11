@@ -226,6 +226,11 @@ a.rsum{text-decoration:none}
 .trail .tsep{display:flex;align-items:center;color:var(--edge)}
 @media(max-width:560px){.trail .hop{min-height:48px;padding:6px 12px}.trail .tv{font-size:14px}}
 /* contributions */
+.sadd{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.sadd:hover,.sadd:focus-visible{background:var(--soft)}
+.sadd .plus{flex:none;width:30px;height:30px;border-radius:99px;background:var(--blue);color:var(--onblue);display:flex;align-items:center;justify-content:center;font-size:19px}
+.sadd b{display:block;font-weight:600}.sadd small{color:var(--mute);font-size:13px}
+
 .addcta{display:flex;align-items:center;gap:14px;width:100%;margin-top:14px;padding:14px 16px;border:1.5px dashed var(--edge);border-radius:12px;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 .addcta:hover{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 5%,var(--bg))}
 .addcta:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -285,6 +290,7 @@ a.rsum{text-decoration:none}
 <section class="wrap tres" id="topResults" aria-labelledby="tresHead" hidden>
   <div class="tresbar"><h2 id="tresHead">Results</h2><div class="tresmeta"><span id="tresCount"></span><button class="linkbtn" id="clearQ" type="button">Clear search</button></div></div>
   <div id="tresSlot"></div>
+  <button class="addcta" type="button" id="tresAdd" style="margin-bottom:8px"><span class="plus" aria-hidden="true">+</span><span><b>Can't find who you're looking for?</b><small>Add a missing principal, superintendent or supervisor. We review every addition.</small></span></button>
 </section>
 <div class="wrap">
   <div class="panel">
@@ -1520,9 +1526,19 @@ function candidates(t,typing){
   if(L>=3&&/^[a-z]+$/.test(t))for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)for(const id of ph.get(c)||[])put(id,tokens[id][0]===t[0]?54:50,true);   // sounds alike: weakest signal
   return out;
 }
+// a state named at the end of a search ("alpine nj", "smith new jersey") narrows it to that state
+let STATE_NAMES=null;
+function stateFromWords(w,abbrOk){
+  if(!STATE_NAMES){STATE_NAMES=new Map();Object.keys(stateById).forEach(f=>{const i=info(f);if(!i)return;STATE_NAMES.set(normS(stateById[f].properties.name),f);STATE_NAMES.set("@"+i.st.toLowerCase(),f)})}
+  return STATE_NAMES.get(w)||(abbrOk&&w.length===2?STATE_NAMES.get("@"+w):null)||null;
+}
 function smartSearch(q){
   const key=q+"|"+S.state;if(SE.cache&&SE.cache.key===key)return SE.cache.none?null:SE.cache;
-  const terms=toks(q);let res=null;
+  let terms=toks(q),res=null,inState=null;
+  for(const n of [3,2,1]){if(terms.length<n)continue;const f=stateFromWords(terms.slice(-n).join(" "),n===1&&terms.length>1);if(f){inState=f;terms=terms.slice(0,-n);break}}
+  if(inState&&!terms.length){
+    SE.cache={key,terms:[],people:[],places:[],stateOnly:{t:"st",fips:inState,name:stateById[inState].properties.name},peopleTop:0,placesTop:0};return SE.cache;
+  }
   if(terms.length&&terms.join("").length>=2){
     let acc=null;
     terms.forEach((t,ti)=>{
@@ -1536,14 +1552,16 @@ function smartSearch(q){
     const whole=terms.join(" "),people=[],places=[];
     for(const [i,v] of acc){
       const d=SE.docs[i];if(d.t==="p"&&!v.nm)continue;   // a person must match on their own name
-      let s=v.s+(d.fips===S.state?12:0)+(toks(d.name).join(" ")===whole?30:0);
+      if(inState&&d.fips!==inState)continue;
+      const dn=toks(d.name).join(" ");
+      let s=v.s+(d.fips===S.state?12:0)+(dn===whole?30:0)+(d.t==="o"&&dn.startsWith(terms[0])?8:0)+(d.t==="o"&&d.kind===1?3:0);
       if(d.t==="p")s+=d.role===0||d.role===2?2:0;
       (d.t==="p"?people:places).push({d,s,fz:v.fz});
     }
     const by=(a,b)=>b.s-a.s||a.d.name.localeCompare(b.d.name);
     people.sort(by);places.sort(by);
     const top=[people[0],places[0]].filter(Boolean).sort((a,b)=>b.s-a.s)[0];
-    res={terms,peopleTop:people[0]?.s||0,placesTop:places[0]?.s||0,people:people.slice(0,300).map(x=>x.d),places:places.slice(0,300).map(x=>x.d),morePeople:people.length>300,morePlaces:places.length>300,fuzzy:!!top&&top.fz};
+    res={inState,terms,peopleTop:people[0]?.s||0,placesTop:places[0]?.s||0,people:people.slice(0,300).map(x=>x.d),places:places.slice(0,300).map(x=>x.d),morePeople:people.length>300,morePlaces:places.length>300,fuzzy:!!top&&top.fz};
   }
   SE.cache={key,...(res||{none:true})};
   return res&&SE.cache;
@@ -1570,13 +1588,25 @@ function suggest(){
   if(!SE.ready){box.innerHTML=`<div class="sempty">Loading search…</div>`;box.hidden=false;loadSearch();return}
   const r=smartSearch(q);
   if(!r){hideSugg();return}
+  if(r.stateOnly){sItems=[r.stateOnly];sAct=-1;
+    box.innerHTML=`<div class="shead">State</div><div class="sopt" role="option" id="so0" data-k="0"><b>${esc(r.stateOnly.name)}</b><small>Open the state on the map</small></div>`;
+    box.hidden=false;$("q").setAttribute("aria-expanded","true");return}
   const ppl=r.people.slice(0,5),pl=r.places.slice(0,4);sItems=[...ppl,...pl];sAct=-1;
   const row=(d,i)=>`<div class="sopt" role="option" id="so${i}" data-k="${i}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></div>`;
-  box.innerHTML=!sItems.length?`<div class="sempty">No matches for “${esc(q.trim())}”. Try a last name, a school or a town.</div>`
+  const inSt=r.inState?` in ${stateById[r.inState].properties.name}`:"";
+  // a name-like search (two or more words) gets an "add them" row when no person matches well
+  const nameLike=r.terms.length>=2&&/^[a-z' .-]+$/i.test(r.terms.join(" "));
+  const strongPerson=ppl.length&&!r.fuzzy&&r.peopleTop>=r.terms.length*80;
+  const strongPlace=pl.length&&!r.fuzzy&&r.placesTop>=r.terms.length*80;
+  const addRow=nameLike&&!strongPerson&&!strongPlace?`<button type="button" class="sadd" data-addq="1"><span class="plus" aria-hidden="true">+</span><span><b>Can't find ${esc(titleName(r.terms.join(" ")))}?</b><small>Add them as an administrator. We review every addition.</small></span></button>`:"";
+  box.innerHTML=(inSt?`<div class="shead fz">Showing results${esc(inSt)}</div>`:"")
+    +(!sItems.length?`<div class="sempty">No matches for “${esc(toksDisplay(r))}”${esc(inSt)}.${addRow?"":" Try a last name, a school or a town."}</div>`
     :(r.fuzzy?`<div class="shead fz">No exact match for “${esc(q.trim())}”. Did you mean…</div>`:"")
      +[[r.peopleTop,ppl.length?`<div class="shead">People</div>`+ppl.map((d,i)=>row(d,i)).join(""):""],
        [r.placesTop,pl.length?`<div class="shead">Schools and districts</div>`+pl.map((d,i)=>row(d,i+ppl.length)).join(""):""]]
-       .sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join("");   // the better-matching group goes first
+       .sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join(""))   // the better-matching group goes first
+    +addRow;
+  const ab=box.querySelector("[data-addq]");if(ab)ab.onmousedown=e=>{e.preventDefault();hideSugg();openAdd({name:titleName(r.terms.join(" "))})};
   box.hidden=false;$("q").setAttribute("aria-expanded","true");
 }
 function moveSugg(dir){
@@ -1595,8 +1625,11 @@ function goDistrict(d){
   showDetail({district:d});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
 }
 // a pick from search opens that person's, school's or district's own page
+function toksDisplay(r){return r.terms.join(" ")}
+const titleName=t=>t.replace(/\b([a-z])/g,c=>c.toUpperCase());
 function openDoc(d){
   hideSugg();$("q").blur();
+  if(d.t==="st"){$("q").value="";S.q="";render(false);location.hash="#"+info(d.fips).st;return}
   const go=()=>{const o=off[d.fips];if(!o)return;
     $("q").value="";S.q="";clearTimeout(tm);clearTimeout(ts);render(false);   // a pick ends the search
     location.hash=d.t==="p"?personHref(admins[o.a0+d.ai]):d.kind===0?schoolHref(schools[o.s0+d.idx]):distHref(districts[o.d0+d.idx]);};
@@ -1938,6 +1971,7 @@ document.addEventListener("click",e=>{
 },true);
 function openAdd(ctx){
   if(!needDb())return;
+  if(!ctx.s&&!ctx.d&&!ctx.replaces)return pickPlace(ctx);
   const rep=ctx.replaces||null,s=ctx.s||(rep&&rep.school)||null,d=ctx.d||(s?s.d:rep?rep.d:null);if(!d)return;
   const here=(s?s.people:d.people).slice().sort((a,b)=>a.name.localeCompare(b.name));
   const roleIdx=rep?Math.max(0,ADD_ROLES.findIndex(r=>r[1]===rep.role)):ctx.role!=null?Math.max(0,ADD_ROLES.findIndex(r=>r[1]===ctx.role)):(s?0:4);
@@ -1947,7 +1981,7 @@ function openAdd(ctx){
   <div class="sbody">
     <div class="where"><b>${esc(s?s.name:d.name)}</b><div class="sub">${s?esc(d.name)+" · ":""}${esc((s?s.abbr:info(d.fips).st))}</div></div>
     ${here.length?`<div class="fld"><label for="adRep">Does this replace someone listed here?</label><select id="adRep"><option value="">No, this is someone new</option>${here.map(a=>`<option value="${a.i}"${rep===a?" selected":""}>${esc(a.name)} · ${esc(a.title||ROLES[a.role])} (has left or is wrong)</option>`).join("")}</select></div>`:""}
-    <div class="fld"><label for="adName">Full name</label><input id="adName" autocomplete="off" maxlength="80" placeholder="First and last name"></div>
+    <div class="fld"><label for="adName">Full name</label><input id="adName" autocomplete="off" maxlength="80" placeholder="First and last name" value="${esc(ctx.name||"")}"></div>
     <div class="fld"><label for="adRole">Role</label><select id="adRole">${ADD_ROLES.map((r,i)=>`<option value="${i}"${i===roleIdx?" selected":""}>${esc(r[0])}</option>`).join("")}</select></div>
     <div class="fld"><label for="adTitle">Exact title <span style="font-weight:400;color:var(--mute)">(optional)</span></label><input id="adTitle" maxlength="80" placeholder="e.g. Director of Special Education"></div>
     <fieldset class="q"><legend>How do you know?</legend><div class="chips">${HOW.map((h,i)=>`<label><input type="radio" name="adHow" value="${i}"><span>${esc(h)}</span></label>`).join("")}</div></fieldset>
@@ -1979,6 +2013,26 @@ function openAdd(ctx){
     }catch(err){console.error(err);$("adErr").textContent=writeErr(err)}finally{btn.disabled=false}
   };
   dlg.showModal();dlg.scrollTop=0;$("adName").focus({preventScroll:true});
+}
+
+// adding someone from search: first find the school or district they work at
+function pickPlace(ctx){
+  const dlg=$("addDlg");
+  dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">Add ${esc(ctx.name||"an administrator")}</h2><div class="sub">First, where do they work?</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody"><div class="fld"><label for="pkQ">School or district</label><input id="pkQ" autocomplete="off" placeholder="e.g. Alpine Elementary, or Mesquite ISD"><div class="hint">Add a town or state to narrow it, like "Lincoln Elementary NJ".</div></div><div id="pkList" role="listbox" aria-label="Matching schools and districts"></div></div></form>`;
+  dlg.querySelector("[data-x]").onclick=()=>dlg.close();
+  let t;const run=()=>{
+    const q=$("pkQ").value;if(!SE.ready){$("pkList").innerHTML=`<p class="sub">Loading…</p>`;loadSearch().then(run);return}
+    const r=q.trim()?smartSearch(q):null,pl=r?r.places.slice(0,8):[];
+    $("pkList").innerHTML=!q.trim()?"":pl.length?pl.map((d,i)=>`<button type="button" class="sopt pk" data-i="${i}" style="width:100%;text-align:left;border:0;background:none;font:inherit;color:inherit"><b>${esc(d.name)}</b><small>${esc(docSub(d))}</small></button>`).join(""):`<p class="sub">No school or district matches yet.</p>`;
+    $("pkList").querySelectorAll(".pk").forEach(b=>b.onclick=()=>{const d=pl[+b.dataset.i];
+      $("pkList").innerHTML=`<p class="sub">Loading…</p>`;
+      loadState(d.fips).then(()=>{const o=off[d.fips];dlg.close();
+        openAdd(d.kind===0?{s:schools[o.s0+d.idx],name:ctx.name,role:2}:{d:districts[o.d0+d.idx],name:ctx.name})});
+    });
+  };
+  $("pkQ").oninput=()=>{clearTimeout(t);t=setTimeout(run,120)};
+  dlg.showModal();$("pkQ").focus();
 }
 // approved additions are public; read them once and fold them into every state as it loads
 async function loadAdded(){
@@ -2029,6 +2083,8 @@ async function openReview(){
   }catch(err){console.error(err);$("revBody").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
 }
 $("navReview").onclick=openReview;
+$("tresAdd").onclick=()=>{const r=SE.ready&&S.q.trim()?smartSearch(S.q):null,t=r?r.terms.join(" "):"";
+  openAdd({name:t&&r.terms.length>=2&&/^[a-z' .-]+$/i.test(t)&&!(r.places.length&&r.placesTop>=r.terms.length*80)?titleName(t):""})};
 
 const schoolHref=s=>`#s/${s.st}/${encodeURIComponent(s.id)}`;
 const personHref=a=>`#p/${a.d.fips}/${encodeURIComponent(rkey(a))}`;
