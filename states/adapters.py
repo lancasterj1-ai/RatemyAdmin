@@ -1,0 +1,265 @@
+"""State education department directories -> rma.sqlite admins (source='state').
+
+  python states/adapters.py CA,IL,IN,VA,TX,PA      # or "all"
+
+Each adapter downloads its state's official file, reads superintendents and principals,
+ties each to an NCES district or school id, and replaces that state's earlier 'state' rows.
+Runs in GitHub Actions (state sites are reachable there). Prints a match report per state;
+a state whose file can't be read is skipped, so one broken site never blocks the others.
+"""
+import csv, gzip, io, re, sqlite3, sys, time, traceback
+from collections import Counter
+from pathlib import Path
+
+import httpx
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from roles import classify, clean_name, looks_like_name  # noqa: E402
+
+UA = "RateMyAdminBot/0.1 (+https://github.com/lancasterj1-ai/RatemyAdmin)"
+ROOT = Path(__file__).resolve().parent.parent
+BLANK = re.compile(r"^(no data|n/?a|none|tbd|vacant|open|-+|0)$", re.I)
+
+
+# ---------- shared helpers ----------
+class Ids:
+    """NCES ids, plus lookups from each state's own ids (digits only) to NCES ids."""
+    def __init__(self):
+        self.nces, self.by_state = set(), {}
+        with gzip.open(ROOT / "sources/ccd_ids.csv.gz", "rt") as f:
+            for r in csv.DictReader(f):
+                k = "L" if r["kind"] == "district" else "S"
+                self.nces.add(k + r["nces_id"])
+                parts = r["state_id"].split("-")[1:]          # "TX-054901-054901001" -> ["054901","054901001"]
+                for key in {"-".join(parts), parts[-1], "".join(parts)}:
+                    self.by_state.setdefault((r["ST"], k, re.sub(r"\D", "", key)), k + r["nces_id"])
+
+    def org(self, nces):
+        """'1730990' -> 'L1730990'; '173099003226' -> 'S173099003226' (if NCES knows it)."""
+        n = re.sub(r"\D", "", str(nces or ""))
+        k = "L" + n if len(n) == 7 else "S" + n if len(n) == 12 else None
+        return k if k in self.nces else None
+
+    def state(self, st, kind, sid):
+        d = re.sub(r"\D", "", str(sid or ""))
+        if not d:
+            return None
+        for v in (d, d.lstrip("0"), d.zfill(6), d.zfill(9)):
+            o = self.by_state.get((st, kind, v))
+            if o:
+                return o
+        return None
+
+
+def person(first, last=None):
+    first = "" if BLANK.match(str(first or "").strip()) else first
+    last = None if last is None else ("" if BLANK.match(str(last).strip()) else last)
+    n = " ".join(f"{first or ''} {last or ''}".split()) if last is not None else " ".join(str(first or "").split())
+    if not n or BLANK.match(n):
+        return ""
+    n = clean_name(n)
+    if n.isupper() or n.islower():
+        n = n.title()
+    return n if len(n) >= 4 and not re.search(r"\d|@", n) else ""
+
+
+def get(url, **kw):
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=180) as c:
+        r = c.get(url, **kw)
+        r.raise_for_status()
+        return r
+
+
+def table(data, sheet=None, header_row=None, find=None):
+    """Rows of a csv/tsv/xls/xlsx payload as dicts, header found by `find` (a column name) if given."""
+    if data[:2] == b"PK":
+        import openpyxl
+        wb = openpyxl.load_workbook(io.BytesIO(data), read_only=True)
+        ws = wb[sheet] if sheet else wb.worksheets[0]
+        rows = [[("" if c is None else str(c)) for c in r] for r in ws.iter_rows(values_only=True)]
+    elif data[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        import xlrd
+        wb = xlrd.open_workbook(file_contents=data)
+        sh = wb.sheet_by_name(sheet) if sheet else wb.sheet_by_index(0)
+        rows = [[(str(int(v)) if isinstance(v, float) and v == int(v) else str(v)) for v in sh.row_values(i)] for i in range(sh.nrows)]
+    else:
+        text = data.decode("utf-8-sig", errors="replace")
+        first = text.splitlines()[0] if text else ""
+        delim = "\t" if first.count("\t") > first.count(",") else ","
+        rows = list(csv.reader(io.StringIO(text), delimiter=delim))
+    if find:
+        header_row = next(i for i, r in enumerate(rows[:30]) if any(c.strip().lower() == find.lower() for c in r))
+    h = [" ".join(c.split()) for c in rows[header_row or 0]]
+    return [dict(zip(h, (c.strip() for c in r))) for r in rows[(header_row or 0) + 1:] if any(x.strip() for x in r)]
+
+
+# ---------- adapters: each yields (org_id, name, title, role) ----------
+def ca(ids):
+    url = "https://www.cde.ca.gov/schooldirectory/report?rid=dl1&tp=txt"
+    for r in table(get(url).content):
+        if r.get("StatusType") != "Active":
+            continue
+        name = person(r.get("AdmFName"), r.get("AdmLName"))
+        cds = r.get("CDSCode", "")
+        if r.get("School") in ("No Data", ""):
+            yield ids.org(r.get("NCESDist")) or ids.state("CA", "L", cds[:7]), name, "Superintendent", "superintendent"
+        else:
+            nces = (r.get("NCESDist") or "") + (r.get("NCESSchool") or "").zfill(5) if r.get("NCESSchool", "").isdigit() else ""
+            org = ids.state("CA", "S", cds) or ids.org(nces) or ids.state("CA", "S", cds[-7:])
+            yield org, name, "Principal", "principal"
+    ca.url = url
+
+
+def il(ids):
+    url = "https://www.isbe.net/_layouts/Download.aspx?SourceUrl=/Documents/dir_ed_entities.xls"
+    for r in table(get(url).content, sheet="1 Public Dist & Sch"):
+        name = person(r.get("Administrator"))
+        if r.get("RecType") == "Dist":
+            yield ids.org(r.get("NCES ID")), name, "Superintendent", "superintendent"
+        elif r.get("RecType") == "Sch":
+            yield ids.org(r.get("NCES ID")), name, "Principal", "principal"
+    il.url = url
+
+
+def in_(ids):
+    page = get("https://www.in.gov/doe/it/data-center-and-reports/").text
+    m = re.findall(r'href="([^"]*school-directory[^"]*\.xlsx)"', page, re.I)
+    url = httpx.URL("https://www.in.gov/doe/it/data-center-and-reports/").join(m[0]) if m else \
+        "https://www.in.gov/doe/it/data-center-and-reports/Data-Files/2026-2027-school-directory-2026-10-22.xlsx"
+    data = get(str(url)).content
+    for r in table(data, sheet="CORP"):
+        yield ids.org(r.get("NCES_ID")), person(r.get("SUPERINTENDENT_FIRST_NAME"), r.get("SUPERINTENDENT_LAST_NAME")), "Superintendent", "superintendent"
+    for r in table(data, sheet="SCHL"):
+        yield ids.org(r.get("NCES_ID")), person(r.get("PRINCIPAL_FIRST_NAME"), r.get("PRINCIPAL_LAST_NAME")), "Principal", "principal"
+    in_.url = str(url)
+
+
+def va(ids):
+    url = "https://www.va-doeapp.com/Download.aspx?n=School+Listing"
+    for r in table(get(url).content, find="Principal"):
+        yield ids.org(r.get("NCES School Num")), person(r.get("Principal")), "Principal", "principal"
+    va.url = url
+
+
+def aspnet_post(url, fields, submit):
+    """Fill an ASP.NET WebForms page: keep its hidden fields, set ours, press the button."""
+    from bs4 import BeautifulSoup
+    with httpx.Client(headers={"User-Agent": UA}, follow_redirects=True, timeout=300) as c:
+        soup = BeautifulSoup(c.get(url).text, "html.parser")
+        data = {i["name"]: i.get("value", "") for i in soup.select("input[type=hidden][name]")}
+        for sel in soup.select("select[name]"):
+            opt = sel.find("option", selected=True) or sel.find("option")
+            if opt and not sel.has_attr("multiple"):
+                data[sel["name"]] = opt.get("value", opt.get_text())
+        data.update(submit)
+        items = list(data.items())
+        for k, v in fields.items():
+            items += [(k, x) for x in v] if isinstance(v, list) else [(k, v)]
+        r = c.post(url, data=items)
+        r.raise_for_status()
+        return r, soup
+
+
+def pick_col(cols, *words):
+    for w in words:
+        for c in cols:
+            if all(x in c.lower() for x in w.split()):
+                return c
+    return None
+
+
+def tx(ids):
+    url = "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(get(url).text, "html.parser")
+    staff = [o.get("value", o.get_text()) for o in soup.select("#lstDistrictStaff option")
+             if re.search(r"superintend|director|principal|curriculum|instruction|chief", o.get_text(), re.I)
+             and not re.search(r"board|secretary|clerk", o.get_text(), re.I)]
+    r, _ = aspnet_post(url, {"chkPrin": "on", "chkSuper": "on", "lstDistrictStaff": staff},
+                       {"btnDownloadFile": "Download File"})
+    rows = table(r.content)
+    cols = list(rows[0])
+    print("  TX columns:", cols)
+    c_first, c_last = pick_col(cols, "first name"), pick_col(cols, "last name")
+    c_role = pick_col(cols, "role", "position", "title")
+    c_sch = pick_col(cols, "school number", "campus number", "school id")
+    c_dist = pick_col(cols, "district number", "district id", "organization number")
+    for x in rows:
+        title = (x.get(c_role) or "").title()
+        role = "principal" if "principal" in title.lower() and "assist" not in title.lower() else classify(title) or None
+        sch = x.get(c_sch) if c_sch else ""
+        org = (ids.state("TX", "S", sch) if sch and re.sub(r"\D", "", sch).strip("0") else None) or ids.state("TX", "L", x.get(c_dist))
+        if role in ("principal", "assistant_principal") and org and org.startswith("L"):
+            role = role  # campus not found: keep at district level
+        yield org, person(x.get(c_first), x.get(c_last)), title or "Principal", role
+    tx.url = url
+
+
+def pa(ids):
+    url = "https://www.edna.pa.gov/Screens/Extracts/wfExtractEntitiesAdmin.aspx"
+    f = {"ctl00$MainContent$chkStatusList$0": "1", "ctl00$MainContent$rbAdminTypeList": "0"}
+    for i in range(0, 6):                    # all public entity categories (districts, charters, CTCs, IUs ...)
+        f[f"ctl00$MainContent$chkPublicEntityCategoryList${i}"] = "on"
+    r, _ = aspnet_post(url, f, {"ctl00$MainContent$cmdExport": "Export"})
+    print("  PA response:", r.headers.get("content-type"), r.headers.get("content-disposition"), len(r.content))
+    rows = table(r.content)
+    cols = list(rows[0])
+    print("  PA columns:", cols)
+    c_first, c_last = pick_col(cols, "first name", "first"), pick_col(cols, "last name", "last")
+    c_full = None if c_first else pick_col(cols, "administrator name", "name")
+    c_title = pick_col(cols, "title", "position", "admin type")
+    c_aun = pick_col(cols, "aun")
+    c_sch = pick_col(cols, "school number", "branch", "schl")
+    for x in rows:
+        title = x.get(c_title) or ""
+        role = classify(title) or ("superintendent" if re.search(r"chief|superintend|ceo|director", title, re.I) else None)
+        sch = (x.get(c_sch) or "").strip() if c_sch else ""
+        org = (ids.state("PA", "S", f"{x.get(c_aun)}{sch.zfill(4)}") if sch else None) or ids.state("PA", "L", x.get(c_aun))
+        name = person(x.get(c_full)) if c_full else person(x.get(c_first), x.get(c_last))
+        yield org, name, title.strip() or "Administrator", role
+    pa.url = url
+
+
+ADAPTERS = {"CA": ca, "IL": il, "IN": in_, "VA": va, "TX": tx, "PA": pa}
+
+
+# ---------- load ----------
+def load(states, db=ROOT / "rma.sqlite"):
+    con = sqlite3.connect(db, timeout=120)
+    ids = Ids()
+    report = {}
+    for st in states:
+        fn = ADAPTERS[st]
+        t0, seen, c = time.time(), set(), Counter()
+        try:
+            rows = list(fn(ids))
+        except Exception as e:
+            print(f"{st}: FAILED to read the state file: {type(e).__name__}: {e}")
+            traceback.print_exc(limit=2)
+            report[st] = "failed"
+            continue
+        url = fn.url
+        con.execute("delete from admins where source='state' and org_id in (select id from orgs where state=?) and source_url=?", (st, url))
+        for org, name, title, role in rows:
+            c["rows"] += 1
+            if not role:
+                c["no admin role"] += 1; continue
+            if not name or not looks_like_name(name) and len(name.split()) < 2:
+                c["no name"] += 1; continue
+            if not org:
+                c["no NCES match"] += 1; continue
+            if (org, name, role) in seen:
+                continue
+            seen.add((org, name, role))
+            con.execute("""insert or replace into admins(org_id,name,title,role,email_domain,source_url,found_at,source)
+                           values(?,?,?,?,?,?,?,?)""", (org, name, title, role, "", url, time.time(), "state"))
+            c[role] += 1
+        con.commit()
+        report[st] = dict(c)
+        print(f"{st}: {dict(c)} in {time.time() - t0:.0f}s")
+    return report
+
+
+if __name__ == "__main__":
+    want = list(ADAPTERS) if len(sys.argv) < 2 or sys.argv[1] == "all" else sys.argv[1].upper().split(",")
+    load(want)
