@@ -182,14 +182,12 @@ def html_rows(html, min_cols=3):
     """The largest table on a page, as dicts."""
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "lxml") if _has_lxml() else BeautifulSoup(html, "html.parser")
-    best = None
-    for t in soup.find_all("table"):
-        trs = t.find_all("tr")
-        if len(trs) > (len(best.find_all("tr")) if best else 1):
-            best = t
+    def own_rows(t):          # rows of this table only, not of tables nested inside it
+        return t.select(":scope > tr, :scope > tbody > tr, :scope > thead > tr")
+    best = max(soup.find_all("table"), key=lambda t: len(own_rows(t)), default=None)
     if not best:
         return []
-    trs = best.find_all("tr")
+    trs = own_rows(best)
     head = [" ".join(c.get_text(" ").split()) for c in trs[0].find_all(["th", "td"])]
     out = []
     for tr in trs[1:]:
