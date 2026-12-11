@@ -36,11 +36,13 @@ jobs:
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
       - run: python rma.py export --out out && python rma.py stats
+      - name: build the map's per-state data
+        run: pip install zipcodes && python build_site_data.py out/admins.json site/data
       - name: save results
         run: |
           git config user.name "rma-crawler"
           git config user.email "actions@users.noreply.github.com"
-          git add rma.sqlite out/admins.json out/domains.json
+          git add rma.sqlite out/admins.json out/domains.json site/data
           git diff --cached --quiet || git commit -m "crawl $(date -u +%F-%H%M)"
           git pull --rebase origin main
           git push

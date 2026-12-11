@@ -334,7 +334,13 @@ def sharepoint_list(site, path):
         except ValueError:
             raise RuntimeError("SharePoint answered: " + body[:300])
         items = data.get("d", {}).get("results", data.get("value", []))
-        rows = [{k: ("" if v is None else str(v)) for k, v in it.items() if not k.startswith(("odata", "__"))} for it in items]
+        def clean(k):
+            k = re.sub(r"_x([0-9a-fA-F]{4})_", lambda m: chr(int(m.group(1), 16)), k)
+            return "Last Name" if k == "Title" else k      # SharePoint's built-in Title column holds the surname here
+        rows = [{clean(k): ("" if v is None else str(v)) for k, v in it.items()
+                 if not k.startswith(("odata", "__")) and not isinstance(v, (dict, list))
+                 and k not in ("Id", "ID", "GUID", "ContentTypeId", "FileSystemObjectType", "ServerRedirectedEmbedUri", "ServerRedirectedEmbedUrl")}
+                for it in items]
         return rows, f"{site}{path}/AllItems.aspx"
     return f
 
