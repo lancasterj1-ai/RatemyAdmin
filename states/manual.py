@@ -4,6 +4,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
   NC  EDDIE "Custom Report - School" CSV          -> principals (with federal school ids)
   WV  WVDE County Superintendent List (xlsx)       -> superintendents
   MN  MDE-ORG "District Superintendents" page (saved as text) -> superintendents and charter directors
+  NY  NYSED SEDREF reports (CSV)                   -> superintendents and principals
   OH  OEDS DataExtract CSV                         -> superintendents and principals
   CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
 """
@@ -184,4 +185,18 @@ def oh(ids):
 oh.url = OH_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh}
+NY_URL = "https://eservices.nysed.gov/sedreports/list?id=1"
+
+
+def ny(ids):
+    """NYSED SEDREF public reports (CSV): district superintendents and public school principals, keyed by SED code."""
+    for fname, kind, role in (("ny_superintendents.csv", "L", "superintendent"), ("ny_principals.csv", "S", "principal")):
+        for r in csv.DictReader(io.StringIO((MANUAL / fname).read_text(encoding="utf-8-sig", errors="replace"))):
+            sed = (r.get("SED Code") or "").strip()
+            org = ids.state("NY", kind, sed) or ids.named("NY", kind, r.get("Legal Name")) or ids.named("NY", kind, r.get("Popular Name"))
+            title = " ".join((r.get("CEO Title") or "").split()).title() or role.title()
+            yield org, person(r.get("CEO FName"), r.get("CEO LName")), title, classify(title) or role
+ny.url = NY_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny}
