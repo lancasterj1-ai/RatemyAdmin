@@ -3,6 +3,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
 
   NC  EDDIE "Custom Report - School" CSV          -> principals (with federal school ids)
   WV  WVDE County Superintendent List (xlsx)       -> superintendents
+  MN  MDE-ORG "District Superintendents" page (saved as text) -> superintendents and charter directors
   CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
 """
 import csv, io, re
@@ -141,4 +142,19 @@ def co(ids):
 co.url = CO_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co}
+MN_URL = "https://pub.education.mn.gov/MdeOrgView/contact/contactTypeList"
+
+
+def mn(ids):
+    """MDE-ORG 'District Superintendents' page, saved as text: name, district number (e.g. 2396-01), district name."""
+    for line in (MANUAL / "mn_superintendents.txt").read_text(errors="replace").splitlines():
+        parts = line.split("\t")
+        if len(parts) < 3 or not re.fullmatch(r"\d{4}-\d{2}", parts[1].strip()):
+            continue
+        num, typ = parts[1].strip().split("-")
+        org = ids.state("MN", "L", typ + num) or ids.named("MN", "L", parts[2])
+        yield org, person(parts[0]), "Superintendent" if typ in ("01", "03") else "Director", "superintendent"
+mn.url = MN_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn}
