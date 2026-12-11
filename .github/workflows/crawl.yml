@@ -1,0 +1,38 @@
+name: crawl
+# Retries school and district websites that came back empty or unreachable,
+# this time with a real browser so menus built by JavaScript load.
+# Runs every 6 hours and picks up where the last run stopped, then saves rma.sqlite and out/admins.json.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      states: {description: "States, e.g. NJ or NJ,NY", default: "NJ"}
+      mode: {description: "retry = empty/unreachable sites with a browser; new = sites never crawled", default: "retry"}
+concurrency: {group: crawl, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: crawl
+        run: |
+          STATES="${{ inputs.states || 'NJ' }}"
+          if [ "${{ inputs.mode || 'retry' }}" = "new" ]; then
+            python rma.py crawl --states "$STATES" --limit 100000 --max-minutes 280
+          else
+            python rma.py crawl --states "$STATES" --retry --browser --limit 100000 --max-minutes 280
+          fi
+      - run: python rma.py export --out out && python rma.py stats
+      - name: save results
+        run: |
+          git config user.name "rma-crawler"
+          git config user.email "actions@users.noreply.github.com"
+          git add rma.sqlite out/admins.json out/domains.json
+          git diff --cached --quiet || git commit -m "crawl $(date -u +%F-%H%M)"
+          git push
