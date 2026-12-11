@@ -1,0 +1,144 @@
+"""States whose directory files had to be downloaded by hand (their sites block automated downloads).
+The files live in sources/manual/; replace them with newer downloads and the monthly run picks them up.
+
+  NC  EDDIE "Custom Report - School" CSV          -> principals (with federal school ids)
+  WV  WVDE County Superintendent List (xlsx)       -> superintendents
+  CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
+"""
+import csv, io, re
+from pathlib import Path
+
+from adapters import person, classify, ROOT
+
+MANUAL = ROOT / "sources" / "manual"
+NC_URL = "https://apps.schools.nc.gov/public/f?p=125:1"
+WV_URL = "https://wvde.us/"
+CO_URL = "https://www.cde.state.co.us/cdereval/downloadablemailinglabels"
+
+
+def nc(ids):
+    f = MANUAL / "nc_eddie_schools.csv"
+    for r in csv.DictReader(io.StringIO(f.read_text(encoding="utf-8-sig", errors="replace"))):
+        if r.get("Sch Operational Status Desc", "Open") not in ("Open", "New"):
+            continue
+        org = ids.org(r.get("Federal School Number")) or ids.state("NC", "S", f"{r.get('PSU Number','')}{r.get('School Number','')}") \
+            or ids.named("NC", "S", r.get("School Name"), r.get("City"))
+        yield org, person(r.get("Principal First Name"), r.get("Principal Last Name")), "Principal", "principal"
+nc.url = NC_URL
+
+
+def wv(ids):
+    import openpyxl
+    ws = openpyxl.load_workbook(MANUAL / "wv_county_superintendents.xlsx", read_only=True).active
+    rows = [[("" if c is None else str(c)).strip() for c in r] for r in ws.iter_rows(values_only=True)]
+    h = next(i for i, r in enumerate(rows) if "County" in r and "Superintendent" in r)
+    head = rows[h]
+    for r in rows[h + 1:]:
+        x = dict(zip(head, r))
+        if not x.get("County") or not x.get("Superintendent"):
+            continue
+        org = ids.named("WV", "L", f"{x['County']} County Schools") or ids.named("WV", "L", f"{x['County']} County")
+        raw = x["Superintendent"]
+        interim = re.search(r"\((interim|acting)\)", raw, re.I)
+        raw = re.sub(r"\s*\([^)]*\)", "", raw).replace('"', "")
+        yield org, person(raw), ("Interim Superintendent" if interim else "Superintendent"), "superintendent"
+wv.url = WV_URL
+
+
+# ---- Colorado: a printed directory, so it is read line by line ----
+TITLE_START = re.compile(r"^(SUPERINTENDENT|DEPUTY|ASSOCIATE|ASST\.?|ASSISTANT|CHIEF|DIRECTOR|DIR|EXEC|EXECUTIVE|SR|SENIOR|COORDINATOR|"
+                         r"PRINCIPAL|GENERAL|PRESIDENT|SCHOOL|BOARD|BUSINESS|ICAP|GRADUATION|CHILD|PLANNING|TELECOMMUNICATIONS|"
+                         r"ADMINISTRATIVE|HUMAN|SPECIAL|CURRICULUM|INTERIM|ACTING|MANAGER|SUPERVISOR|SECRETARY|TREASURER|"
+                         r"FINANCE|FINANCIAL|TRANSPORTATION|FOOD|NUTRITION|TECHNOLOGY|WORK|SAFETY|HEAD|CFO|CEO|COO|HR|IT|ELL|"
+                         r"GIFTED|MIGRANT|HOMELESS|TITLE|FEDERAL|ASSESSMENT|ATHLETIC|ACCOUNTING|PAYROLL|OFFICE|REGISTRAR|NURSE|"
+                         r"COMMUNICATIONS|PUBLIC|LEAD|ACCOUNTANT|ADMINISTRATOR|DISTRICT)$")
+TITLE_WORD = re.compile(r"^(OF|AND|&|THE|FOR|TO|ED|EDUCATION|EDUATION|SERVICES|SCHOOLS?|ELEMENTARY|SECONDARY|OFFICER|RESOURCES?|"
+                        r"OPERATIONS|ACADEMIC|INSTRUCTION|LEARNING|STUDENT|STUDENTS|SUPPORT|PROGRAMS?|FACILITIES|CONSTRUCTION|"
+                        r"MAINTENANCE|DATA|LEADERSHIP|EQUITY|ENGAGEMENT|COUNSEL|BUDGET|RISK|MANAGEMENT|DEVELOPMENT|PROF\.?|"
+                        r"DEV|K-8|K-12|EARLY|CHILDHOOD|CHILDCARE|INTERVENTION|SECURITY|ENTERPRISE|POST|WORKFORCE|READINESS|"
+                        r"CONTACT|LIAISON|WELFARE|GUIDELINES|INITIATIVES|DIVERSE|CULTURALLY|LINGUISTICALLY|CAREER|TECH|"
+                        r"POSTSECONDARY|ATHLETICS|ACTIVITIES|COMPUTING|ADMINISTRATIVE|ANALYTICS|EVALUATION|EVLAUATION|"
+                        r"INNOVATION|ACCOUNTABILITY|IMPROVEMENT|SPECIAL|SCHOOLS|LIBRARY|MEDIA|ASST|EXEC|BASED|CLDE|ELD|ESL|"
+                        r"TRANSPORATION|COORDINATOR|DIRECTOR|ASSESSMENT|CURRICULUM|COMMUNICATIONS|PUPIL|PERSONNEL|"
+                        r"OPERATING|BOARD|PRESIDENT|SECRETARY|COMMUNITY|RELATIONS|NUTRITION|FINANCE|HUMAN)$")
+GRADES = re.compile(r"\b(PK|K|\d{2})-(PK|\d{2}|K)\b")
+HEAD = re.compile(r"^(SCHOOL DISTRICTS/BUILDINGS|MAILING ADDRESS|DISTRICT\s*$|LEGAL NAME|CONGRESSIONAL|EMAIL:|WEB:|FAX#|TYPE$|PRINCIPAL$|"
+                  r"ELEMENTARY/JUNIOR SCHOOLS|MIDDLE SCHOOLS|SENIOR SCHOOLS|OTHER SCHOOLS|\d+$)")
+
+
+def split_people(line):
+    """'WILL PIERCE SUPERINTENDENT STACEY YOSHIMOTO CHIEF FINANCIAL OFFICER' -> [(name, title), ...]"""
+    toks, out, i = line.split(), [], 0
+    while i < len(toks):
+        j = i
+        while j < len(toks) and not TITLE_START.match(toks[j]):
+            j += 1
+        name = toks[i:j]
+        if j >= len(toks):
+            break
+        k = j + 1
+        while k < len(toks) and (TITLE_WORD.match(toks[k]) or TITLE_START.match(toks[k])):
+            k += 1
+        title = toks[j:k]
+        if 2 <= len(name) <= 4:
+            out.append((" ".join(name), " ".join(title)))
+        i = k
+    return out
+
+
+def co(ids):
+    text = (MANUAL / "co_districts_buildings_personnel.txt").read_text(errors="replace")
+    lines = [l.rstrip() for l in text.splitlines()]
+    district, lea, mode, legal_next = None, None, None, False
+    for n, l in enumerate(lines):
+        s = l.strip()
+        if not s:
+            continue
+        if s.startswith("SCHOOL DISTRICTS/BUILDINGS"):
+            # the next lines are the county and then the district name
+            nxt = [x.strip() for x in lines[n + 1:n + 5] if x.strip()]
+            if len(nxt) >= 2:
+                name = nxt[1]
+                if name != district:
+                    district, mode = name, None
+                    o = ids.named("CO", "L", name)
+                    lea = o
+            continue
+        if s == "LEGAL NAME:":
+            legal_next = True
+            continue
+        if legal_next:
+            legal_next = False
+            if not lea:
+                lea = ids.named("CO", "L", s)
+            continue
+        if s == "DISTRICT PERSONNEL":
+            mode = "district"; continue
+        if re.match(r"^(ELEMENTARY/JUNIOR SCHOOLS|MIDDLE SCHOOLS|SENIOR SCHOOLS|OTHER SCHOOLS|SCHOOLS)\b", s):
+            mode = "school"; continue
+        if HEAD.match(s):
+            continue
+        if mode == "district" and lea:
+            for name, title in split_people(s):
+                t = title.title().replace("Asst.", "Assistant").replace("Exec ", "Executive ")
+                role = classify(t)
+                if role:
+                    yield lea, person(name), t, role
+        elif mode == "school":
+            m = None
+            for m in GRADES.finditer(s):
+                pass
+            if not m:
+                continue
+            school = re.split(r"\s+\d", s[:m.start()], maxsplit=1)[0].strip()
+            names = s[m.end():].split()
+            if not names:
+                continue
+            principals = [" ".join(names)] if len(names) <= 3 else [" ".join(names[:len(names) // 2]), " ".join(names[len(names) // 2:])]
+            org = ids.named("CO", "S", school, None, lea[1:] if lea else None) or ids.named("CO", "S", school)
+            for p in principals:
+                yield org, person(p), "Principal", "principal"
+co.url = CO_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co}

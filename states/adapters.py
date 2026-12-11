@@ -317,7 +317,9 @@ def load(states, db=ROOT / "rma.sqlite"):
 
 def register_auto():
     """Add the configuration-only states from auto.py (imported late: auto.py imports this module)."""
-    import auto
+    import auto, manual
+    for st, fn in manual.MANUAL_STATES.items():
+        ADAPTERS.setdefault(st, fn)
     for st, cfg in auto.STATES.items():
         ADAPTERS.setdefault(st if st not in ADAPTERS else st + "-more", auto.make(st, cfg))
 
