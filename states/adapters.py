@@ -180,15 +180,19 @@ def tx(ids):
     print("  TX columns:", cols)
     c_first, c_last = pick_col(cols, "first name"), pick_col(cols, "last name")
     c_role = pick_col(cols, "role", "position", "title")
-    c_sch = pick_col(cols, "school number", "campus number", "school id")
-    c_dist = pick_col(cols, "district number", "district id", "organization number")
+    c_type, c_orgnum = pick_col(cols, "organization type"), pick_col(cols, "organization number")
+    c_dist = pick_col(cols, "district number")
+    print("  TX organization types:", Counter(x.get(c_type) for x in rows).most_common(8))
     for x in rows:
-        title = (x.get(c_role) or "").title()
-        role = "principal" if "principal" in title.lower() and "assist" not in title.lower() else classify(title) or None
-        sch = x.get(c_sch) if c_sch else ""
-        org = (ids.state("TX", "S", sch) if sch and re.sub(r"\D", "", sch).strip("0") else None) or ids.state("TX", "L", x.get(c_dist))
-        if role in ("principal", "assistant_principal") and org and org.startswith("L"):
-            role = role  # campus not found: keep at district level
+        title = " ".join((x.get(c_role) or "").split()).title()
+        low = title.lower()
+        role = ("principal" if "principal" in low and "assist" not in low and "vice" not in low else
+                "assistant_principal" if "principal" in low else
+                classify(title) or ("central_office" if re.search(r"director|chief|coordinator of|administrator", low)
+                                    and not re.search(r"board|secretary|clerk|athletic|food|transport|maint", low) else None))
+        orgnum = x.get(c_orgnum)
+        is_campus = re.search(r"campus|school", x.get(c_type) or "", re.I) and len(re.sub(r"\D", "", orgnum or "")) >= 7
+        org = (ids.state("TX", "S", orgnum) if is_campus else None) or ids.state("TX", "L", x.get(c_dist))
         yield org, person(x.get(c_first), x.get(c_last)), title or "Principal", role
     tx.url = url
 
