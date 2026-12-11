@@ -410,7 +410,7 @@ def cmd_export(a):
         dname, dweb = dist.get(did, (district, ""))
         school = oname if kind == "school" else ""
         school_id = oid if kind == "school" else ""
-        if school and source != "state":   # the state file names each principal's school directly
+        if school and source not in ("state", "county"):   # official directories name each person's school directly
             shared = host_of(web) == host_of(dweb) or host_of(src) == host_of(dweb)
             if role in ("superintendent", "central_office"):
                 school = ""                       # district-level people belong to the district
