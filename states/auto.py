@@ -327,8 +327,12 @@ def sharepoint_list(site, path):
     def f():
         import json
         url = f"{site}/_api/web/GetList('{path}')/items?$top=5000"
-        body = browser(url, js="() => document.body.innerText", headers={"Accept": "application/json;odata=nometadata"})
-        items = json.loads(body).get("value", [])
+        body = browser(url, js="() => document.body.innerText", headers={"Accept": "application/json;odata=verbose"})
+        try:
+            data = json.loads(body)
+        except ValueError:
+            raise RuntimeError("SharePoint answered: " + body[:300])
+        items = data.get("d", {}).get("results", data.get("value", []))
         rows = [{k: ("" if v is None else str(v)) for k, v in it.items() if not k.startswith(("odata", "__"))} for it in items]
         return rows, f"{site}{path}/AllItems.aspx"
     return f
@@ -365,6 +369,10 @@ STATES = {
     "KS": [(posted("https://uapps.ksde.gov/directory_rpts/default.aspx", choose={"ddDistricts": "ALL DISTRICTS"}, button="Run Report",
                    extra={"ctl00$MainContent$rblFormat": "Excel", "ctl00$MainContent$RadioGroup1": "RadioUSD1"}), "district", "Superintendent", {})],
     "NE": [(browser_table("https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alls&sort=name"), None, None, {})],
+    "NM": [(sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/Superintendents"), "district", "Superintendent", {}),
+           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/HighPrincipals"), "school", "Principal", {}),
+           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/MiddlePrincipals"), "school", "Principal", {}),
+           (sharepoint_list("https://webed.ped.state.nm.us/sites/schooldirectory", "/sites/schooldirectory/Lists/ElementaryPrincipals"), "school", "Principal", {})],
     "KY": [(datatable("https://openhouse.education.ky.gov/Principals", "#Principals"), "school", "Principal", {})],
     "TN": [(datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000002&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "district", "Superintendent", {}),
            (datatable("https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active", "#pg-srch-mainresults-tbl"), "school", "Principal", {})],

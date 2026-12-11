@@ -1,6 +1,6 @@
 name: crawl
-# Retries school and district websites that came back empty or unreachable,
-# this time with a real browser so menus built by JavaScript load.
+# Visits school and district websites to find administrators where no official directory exists
+# (mode "new"), or retries sites that came back empty with a real browser (mode "retry").
 # Runs every 6 hours and picks up where the last run stopped, then saves rma.sqlite and out/admins.json.
 on:
   schedule:
@@ -22,8 +22,9 @@ jobs:
       - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt && python -m playwright install --with-deps chromium
       - name: crawl
         run: |
-          STATES="${{ inputs.states || 'NJ' }}"
-          if [ "${{ inputs.mode || 'retry' }}" = "new" ]; then
+          # scheduled runs work through the states that publish no usable directory file
+          STATES="${{ inputs.states || 'AK,AL,AZ,CO,CT,DC,DE,FL,GA,HI,ID,LA,MA,MD,ME,MN,MO,MS,MT,NC,ND,NH,NM,NY,OH,OR,RI,SC,UT,WI,WV,WY' }}"
+          if [ "${{ inputs.mode || 'new' }}" = "new" ]; then
             python rma.py crawl --states "$STATES" --limit 100000 --max-minutes 280
           else
             python rma.py crawl --states "$STATES" --retry --browser --limit 100000 --max-minutes 280
