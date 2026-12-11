@@ -4,6 +4,7 @@ The files live in sources/manual/; replace them with newer downloads and the mon
   NC  EDDIE "Custom Report - School" CSV          -> principals (with federal school ids)
   WV  WVDE County Superintendent List (xlsx)       -> superintendents
   MN  MDE-ORG "District Superintendents" page (saved as text) -> superintendents and charter directors
+  FL  FDOE superintendents page + district virtual-school contacts (saved as text)
   NY  NYSED SEDREF reports (CSV)                   -> superintendents and principals
   OH  OEDS DataExtract CSV                         -> superintendents and principals
   CO  CDE "School Districts/Buildings and Personnel" directory (PDF saved as text) -> superintendents, district leaders, principals
@@ -199,4 +200,36 @@ def ny(ids):
 ny.url = NY_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny}
+FL_URL = "https://www.fldoe.org/accountability/data-sys/school-dis-data/superintendents.stml"
+FL_VIRTUAL_URL = "https://www.fldoe.org/schools/school-choice/virtual-edu/directories/"
+FL_COUNTY = {"dade": "miami-dade"}
+
+
+def fl_district(ids, county):
+    c = county.strip().lstrip("*").strip()
+    return ids.named("FL", "L", FL_COUNTY.get(c.lower(), c)) or ids.named("FL", "L", c + " County")
+
+
+def fl(ids):
+    """FDOE superintendents page and district virtual-school contacts page, both saved as text."""
+    lines = [l.strip() for l in (MANUAL / "fl_superintendents.txt").read_text(errors="replace").splitlines()]
+    start = lines.index("Florida Public School Superintendents")
+    end = next(i for i, l in enumerate(lines) if l.startswith("Special and Lab School"))
+    for i in range(start + 1, end - 1):
+        m = re.match(r"^(.+?),\s*((?:Interim |Acting )?Superintendent)$", lines[i + 1])
+        if m and not re.search(r"\d", lines[i]):
+            yield fl_district(ids, lines[i]), person(m.group(1)), m.group(2), "superintendent"
+    # district virtual schools: county / name / title / phone / email / school
+    v = [l.strip() for l in (MANUAL / "fl_virtual_contacts.txt").read_text(errors="replace").splitlines() if l.strip()]
+    for i, l in enumerate(v):
+        if "@" in l and i >= 4 and re.match(r"^[\d(]", v[i - 1]):
+            county, name, title, school = v[i - 4], v[i - 3], v[i - 2], v[i + 1] if i + 1 < len(v) else ""
+            role = "principal" if re.search(r"principal", title, re.I) and not re.search(r"vice|assistant", title, re.I) else classify(title)
+            if not role:
+                continue
+            org = (ids.named("FL", "S", school) if role == "principal" and not school.startswith("www") else None) or fl_district(ids, county)
+            yield org, person(name), title, role
+fl.url = FL_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl}
