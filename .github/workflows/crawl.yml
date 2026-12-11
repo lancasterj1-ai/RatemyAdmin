@@ -35,6 +35,15 @@ jobs:
             [ "$state" = state ] && continue
             python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
           done < sources/county_directories.csv
+      - name: load hand-downloaded state directories (local files, no network)
+        run: pip install openpyxl xlrd && python states/adapters.py NC,WV,CO,MN,OH
+      - name: load official county directories
+        run: |
+          sudo apt-get install -y poppler-utils
+          while IFS=, read -r state county url file; do
+            [ "$state" = state ] && continue
+            python county_pdf.py "sources/$file" --county "$county" --url "$url" --lea sources/ccd_lea_nj.csv
+          done < sources/county_directories.csv
       - run: python rma.py export --out out && python rma.py stats
       - name: build the map's per-state data
         run: pip install zipcodes && python build_site_data.py out/admins.json site/data
