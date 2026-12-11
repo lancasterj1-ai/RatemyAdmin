@@ -30,8 +30,12 @@ def groups(cols, kind=None):
     def last_for(f):
         pre = re.split(r"first|fname|f ?name", f, flags=re.I)[0].lower()
         cands = [c for c in cols if re.search(r"last|\blname|^l ?name|surname", c, re.I) and c not in used]
-        return next((c for c in cands if c.lower().startswith(pre)), None) if pre else \
-            next((c for c in cands if re.match(r"(?i)(last|lname|l ?name|surname)", c)), None)
+        plain = next((c for c in cands if re.match(r"(?i)(last|lname|l ?name|surname)", c)), None)
+        if not pre:
+            return plain
+        same = next((c for c in cands if c.lower().startswith(pre)), None)
+        other_firsts = [x for x in firsts if x != f]
+        return same or (plain if not other_firsts else None)     # "Staff First Name" + "Last Name"
 
     order = sorted(firsts, key=lambda f: (0 if kind == "school" and re.search(r"school|sch|bldg|building|site|principal|entity", f, re.I) else
                                          0 if kind == "district" and re.search(r"lea|district|super|supt", f, re.I) else 1))
@@ -74,10 +78,10 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
     c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked|phone|contact|email|title i\b|number")
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
-    c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering|phone|first|last|name|zip")
+    c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity|location", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering|phone|first|last|name|zip")
     c_any = col(cols, [r"^(lea|lea code|org(anization)? ?(#|code|number|id)|irn|entity code|org id|agencyid|agency id)$"])
     c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house|phone|first|last|zip")
-    c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
+    c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|location.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
     c_dname = col(cols, [r"district|\blea\b|corporation|division|agency"], avoid=r"number|code|\bid\b|type|first|last|nces|phone|mail|addr|web|zip|superintendent")
     c_city = col(cols, [r"city"], avoid=r"mail")
     if show:
