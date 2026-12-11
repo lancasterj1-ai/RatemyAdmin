@@ -248,4 +248,69 @@ def fl_msid(ids):
 fl_msid.url = FL_MSID_URL
 
 
-MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid}
+LA_URL = "https://doe.louisiana.gov/data-and-reports"
+
+
+def la(ids):
+    """LDOE school directory workbook: principals (public and charter sheets) and district superintendents."""
+    import openpyxl
+    wb = openpyxl.load_workbook(MANUAL / "la_school_directory_2026_27.xlsx", read_only=True)
+    def rows(name):
+        it = wb[name].iter_rows(values_only=True)
+        head = [str(h or "").strip().lower() for h in next(it)]
+        for r in it:
+            yield {head[i]: ("" if v is None else str(v).strip()) for i, v in enumerate(r) if i < len(head)}
+    for sheet in ("Public Schools", "Public Charters"):
+        for r in rows(sheet):
+            site, sponsor = r.get("sitecd", ""), r.get("sponsorcd", "")
+            org = (ids.state("LA", "S", sponsor + site) or ids.state("LA", "S", site)
+                   or ids.named("LA", "S", r.get("sitename"), r.get("physicalcityaddr")))
+            yield org, person(r.get("firstname"), r.get("lastname")), "Principal", "principal"
+    for r in rows("District Superintendents"):
+        org = ids.state("LA", "L", r.get("sponsorcd")) or ids.named("LA", "L", r.get("sponsorname"))
+        yield org, person(r.get("adminfirstname"), r.get("adminlastname")), "Superintendent", "superintendent"
+la.url = LA_URL
+
+HI_URL = "https://iportal.k12.hi.us/phonedirectory"
+
+
+def hi(ids):
+    """HIDOE school directory (page text, newest names) plus the department's SchoolList workbook (codes, cities)."""
+    import gzip
+    code2nces = {}
+    with gzip.open(Path(__file__).resolve().parent.parent / "sources" / "ccd_ids.csv.gz", "rt") as f:
+        for r in csv.DictReader(f):
+            if r["ST"] == "HI" and r["kind"] == "school":
+                code2nces.setdefault(r["state_id"].rsplit("-", 1)[-1].lstrip("0"), r["nces_id"])
+    lines = [l.strip() for l in (MANUAL / "hi_directory.txt").read_text(encoding="utf-8").splitlines()]
+    seen = set()
+    for i, l in enumerate(lines):
+        # each school: code, name, "(map)", grades, phones, principal
+        if re.fullmatch(r"\d{3}", l) and i + 5 < len(lines) and lines[i + 2] == "(map)":
+            code, name, principal = l, lines[i + 1], lines[i + 5]
+            if not principal or re.match(r"^\d{3}$", principal):
+                continue
+            nces = code2nces.get(code.lstrip("0"))
+            org = ids.org(nces) if nces else None
+            org = org or ids.named("HI", "S", name.replace("Elem", "Elementary").replace("Inter ", "Intermediate "))
+            seen.add(code)
+            yield org, person(principal), "Principal", "principal"
+    xl = MANUAL / "hi_schoollist.xlsx"
+    if xl.exists():
+        import openpyxl
+        wb = openpyxl.load_workbook(xl, read_only=True)
+        for ws in wb.worksheets:
+            it = ws.iter_rows(values_only=True)
+            head = [str(h or "").strip().lower() for h in next(it)]
+            for row in it:
+                r = dict(zip(head, row))
+                code = str(r.get("code") or "").strip()
+                if not code or code in seen or not r.get("principal"):
+                    continue
+                nces = code2nces.get(code.lstrip("0"))
+                org = (ids.org(nces) if nces else None) or ids.named("HI", "S", str(r.get("name") or "").replace(" - PCS", ""), r.get("city"))
+                yield org, person(str(r["principal"])), "Principal", "principal"
+hi.url = HI_URL
+
+
+MANUAL_STATES = {"NC": nc, "WV": wv, "CO": co, "MN": mn, "OH": oh, "NY": ny, "FL": fl, "FL-msid": fl_msid, "LA": la, "HI": hi}

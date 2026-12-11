@@ -32,7 +32,7 @@ jobs:
           fi
       - name: load hand-downloaded state directories (local files, no network)
         if: ${{ !cancelled() }}
-        run: pip install openpyxl xlrd && python states/adapters.py NC,WV,CO,MN,OH,NY,FL
+        run: pip install openpyxl xlrd && python states/adapters.py NC,WV,CO,MN,OH,NY,FL,LA,HI
       - name: load official county directories
         if: ${{ !cancelled() }}
         run: |
