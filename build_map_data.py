@@ -76,7 +76,7 @@ for a in admins:
     u = a["sourceUrl"]
     if u not in uix: uix[u] = len(urls); urls.append(u)
     out.append([fix_chars(a["name"]), fix_chars(a["title"]), ROLE[a["role"]], six.get(a["schoolId"], -1), dix[a["districtId"]],
-                0 if a["source"] == "state" else 1, uix[u], a["scrapedAt"]])
+                {"state": 0, "county": 2}.get(a["source"], 1), uix[u], a["scrapedAt"]])
 # tidy district-level people: a one-school district's principals and supervisors belong to that school,
 # and a scraped principal who shares a last name with a school's listed principal is the same person ("Jess" / "Jessica")
 placed = collections.defaultdict(list)
