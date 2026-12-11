@@ -14,9 +14,11 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt openpyxl xlrd && python -m playwright install --with-deps chromium
       - run: python states/probe.py ${{ inputs.states }}
-        if: ${{ inputs.states != 'browser' && inputs.states != 'pages' }}
+        if: ${{ inputs.states != 'browser' && inputs.states != 'pages' && inputs.states != 'clicks' }}
       - run: python states/probe3.py
         if: ${{ inputs.states == 'pages' }}
+      - run: python states/probe4.py
+        if: ${{ inputs.states == 'clicks' }}
       - run: python states/probe2.py
         if: ${{ inputs.states == 'browser' }}
       - uses: actions/upload-artifact@v4
