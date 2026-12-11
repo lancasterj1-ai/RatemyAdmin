@@ -1,10 +1,14 @@
-"""Dry run of the Rhode Island adapter: prints a sample of what it finds."""
-import sys, collections
+"""Debug the Rhode Island directory: what the page returns from GitHub's network."""
+import re, httpx, sys
 sys.path.insert(0, "states")
-import adapters
-ids = adapters.Ids()
-rows = list(adapters.ri(ids))
-c = collections.Counter((r[3], bool(r[0])) for r in rows)
-print("rows", len(rows), dict(c))
-for r in rows[:40]:
-    print(r[:4])
+from adapters import UA
+r = httpx.get("https://datacenter.ride.ri.gov/Directory", headers={"User-Agent": UA}, follow_redirects=True, timeout=60)
+print("status", r.status_code, "len", len(r.text), "final", r.url)
+hrefs = re.findall(r'href="([^"]+)"', r.text)
+print("hrefs", len(hrefs)); print([h for h in hrefs if "Detail" in h or "orgid" in h.lower()][:10])
+print(r.text[:1500])
+d = httpx.get("https://datacenter.ride.ri.gov/Directory/SchoolDetail?orgid=3524", headers={"User-Agent": UA}, follow_redirects=True, timeout=60)
+print("detail", d.status_code, len(d.text))
+import bs4
+t = [l.strip() for l in bs4.BeautifulSoup(d.text, "html.parser").get_text("\n").splitlines() if l.strip()]
+print(t[:120])
