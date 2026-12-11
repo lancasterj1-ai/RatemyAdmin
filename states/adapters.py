@@ -315,5 +315,5 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     register_auto()
     arg = sys.argv[1].upper() if len(sys.argv) > 1 else "ALL"
-    want = list(ADAPTERS) if arg == "ALL" else [k for k in ADAPTERS if k[:2] in arg.split(",") or k in arg.split(",")]
+    want = list(ADAPTERS) if arg == "ALL" else [k for k in ADAPTERS if k[:2] in arg.split(",") or k.upper() in arg.split(",")]
     load(want)

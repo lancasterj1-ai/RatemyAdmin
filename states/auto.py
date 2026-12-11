@@ -38,7 +38,11 @@ def groups(cols, kind=None):
     for f in order:
         l = last_for(f)
         if l:
-            word = next((t for w, t in ROLE_WORDS if w and re.search(rf"\b{w}|{w}", f, re.I)), "")
+            pre = re.split(r"first|fname|f ?name", f, flags=re.I)[0]
+            pre_title = " ".join(re.sub(r"([a-z])([A-Z])", r"\1 \2", pre).replace("_", " ").split()).title()
+            if re.search(r"counsel|nurs|business|board|secretary|clerk|test|food|transport|coordinator|contact|homeless|title", pre, re.I):
+                continue
+            word = pre_title if classify(pre_title) else next((t for w, t in ROLE_WORDS if w and re.search(rf"\b{w}|{w}", f, re.I)), "")
             out.append((f, l, None, word))
             used.update((f, l))
     if out:
@@ -70,7 +74,7 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
     c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked")
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
-    c_sch = col(cols, [r"school|building|site|campus|bldg|attendance center", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces")
+    c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering")
     c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house")
     c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
     c_dname = col(cols, [r"district|\blea\b|corporation|division|agency"], avoid=r"number|code|\bid\b|type|first|last|nces|phone|mail|addr|web|zip|superintendent")
@@ -106,7 +110,9 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
             org = None
             if school_level:
                 sc = r.get(c_sch) if c_sch else ""
+                d_pad = "-".join([dist_code.split("-")[0]] + [x.zfill(3) for x in dist_code.split("-")[1:]]) if "-" in (dist_code or "") else ""
                 org = (ids.org(r.get(c_nces_s)) if c_nces_s else None) or \
+                      (ids.state(st, "S", f"{d_pad}{sc}") if sc and d_pad else None) or \
                       (ids.state(st, "S", f"{dist_code}{sc}") if sc and dist_code else None) or \
                       (ids.state(st, "S", f"{dist_code}-{sc}") if sc and dist_code else None) or \
                       (ids.state(st, "S", sc) if sc else None)
@@ -114,7 +120,9 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
                     lea = ids.state(st, "L", dist_code) if dist_code else None
                     org = ids.named(st, "S", r.get(c_sname), r.get(c_city) if c_city else None, lea[1:] if lea else None)
             if not org:
+                d_pad = "-".join([dist_code.split("-")[0]] + [x.zfill(3) for x in dist_code.split("-")[1:]]) if "-" in (dist_code or "") else ""
                 org = (ids.org(r.get(c_nces_d)) if c_nces_d else None) or (ids.state(st, "L", dist_code) if dist_code else None) or \
+                      (ids.state(st, "L", d_pad) if d_pad else None) or \
                       (ids.named(st, "L", r.get(c_dname), r.get(c_city) if c_city else None) if c_dname else None)
                 if org and school_level and kind == "school" and role not in ("principal", "assistant_principal"):
                     pass
