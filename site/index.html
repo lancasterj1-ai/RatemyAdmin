@@ -1,0 +1,352 @@
+<meta charset="utf-8">
+<title>Rate My Admin Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a public directory: calm, exact, trustworthy
+   IDEA a school-district wall map you can walk into: nation, state, county, school
+   PICTURE the map itself, every school a dot, zooming state > county > district
+   COLOUR white ground, near-black ink, electric blue dots and focus, pale grey land
+   TYPE Inter Tight 800 display + Inter text
+   LAYOUT search first, map band, then the people at what you picked, then the results grid
+   DATA one small index, then each state loaded only when opened */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101215);--ink:light-dark(#15171c,#eef0f4);--mute:light-dark(#5d6370,#9aa1ad);--line:light-dark(#e4e6eb,#262a31);--soft:light-dark(#f4f5f8,#181b20);--land:light-dark(#eceef2,#1d2127);--landon:light-dark(#ffffff,#262b33);--edge:light-dark(#c9cdd6,#3a404a);--blue:light-dark(#1f3bd6,#7f95ff);--onblue:light-dark(#fff,#0b0d12);--hl:light-dark(#ff5a1f,#ff8a5c);--state:light-dark(#0b7a4b,#5fd39c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{font:800 20px "Inter Tight",sans-serif;letter-spacing:-.02em}.logo b{color:var(--blue)}
+.stats{font-size:13px;color:var(--mute)}
+.panel{display:flex;flex-direction:column;gap:12px;padding-block:22px 12px}
+.panel h1{font-size:clamp(28px,4vw,40px)}
+.sub{color:var(--mute);font-size:14px}
+input,select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:8px}
+.crumbs{display:flex;gap:6px;flex-wrap:wrap;font-size:14px;align-items:center}
+.crumbs button{border:0;background:none;color:var(--blue);font:500 14px Inter,sans-serif;padding:2px 0;cursor:pointer;text-decoration:underline}
+.crumbs span{color:var(--mute)}
+.count{font-size:13px;color:var(--mute)}
+.mapwrap{position:relative;height:min(52vh,460px);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg)}
+.mapwrap svg{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.state{fill:var(--land);stroke:var(--bg);stroke-width:1px;vector-effect:non-scaling-stroke;cursor:pointer}
+.state.has{fill:var(--landon);stroke:var(--edge)}
+.state:hover{fill:color-mix(in srgb,var(--blue) 10%,var(--land))}
+.county{fill:none;stroke:var(--edge);stroke-width:.6px;vector-effect:non-scaling-stroke;pointer-events:none}
+.county-hit{fill:transparent;cursor:pointer}
+.county-hit:hover{fill:color-mix(in srgb,var(--blue) 8%,transparent)}
+.dist{fill:transparent;stroke:none;cursor:pointer}
+.dist:hover{fill:color-mix(in srgb,var(--blue) 10%,transparent)}
+.dist.sel{fill:color-mix(in srgb,var(--blue) 14%,transparent)}
+.county-sel{fill:color-mix(in srgb,var(--blue) 6%,transparent);stroke:var(--blue);stroke-width:2px;vector-effect:non-scaling-stroke;pointer-events:none}
+.dot{fill:var(--blue);fill-opacity:.8;stroke:var(--bg);stroke-width:.8px;vector-effect:non-scaling-stroke;cursor:pointer}
+.dot.dim{fill:var(--mute);fill-opacity:.18}
+.dot.hl{fill:var(--hl);fill-opacity:1}
+.ctrls{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:4px;z-index:3}
+.ctrls button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 18px Inter,sans-serif;cursor:pointer}
+.card{position:absolute;z-index:4;width:min(300px,calc(100% - 24px));background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:0 8px 24px #0002}
+.card h3{font-size:18px;margin-bottom:4px;padding-right:20px}
+.btns{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.btn{font:600 14px Inter,sans-serif;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 12px;cursor:pointer;min-height:40px}
+.btn.pri{background:var(--blue);color:var(--onblue);border-color:var(--blue)}
+.btn.sm{min-height:34px;padding:5px 10px;font-size:13px}
+.x{position:absolute;top:6px;right:8px;border:0;background:none;font-size:18px;color:var(--mute);cursor:pointer;padding:6px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-size:14px;z-index:9;max-width:calc(100% - 32px)}
+.note{font-size:12.5px;color:var(--mute);margin-top:10px}
+.state.sch{fill:color-mix(in srgb,var(--landon) 55%,var(--land));stroke:var(--edge)}
+.state.has{fill:color-mix(in srgb,var(--blue) 16%,var(--landon))}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin-top:10px}
+.legend span{display:flex;align-items:center;gap:6px}
+.sw{width:14px;height:10px;border-radius:3px;border:1px solid var(--edge);display:inline-block}
+.sw.named{background:color-mix(in srgb,var(--blue) 16%,var(--landon))}.sw.sch{background:color-mix(in srgb,var(--landon) 55%,var(--land))}
+.loading{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--bg);padding:6px 12px;border-radius:99px;font-size:13px;z-index:3}
+/* people */
+.detail{padding-block:26px 4px}
+.detail h2{font-size:26px}
+.dhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-bottom:6px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 28px;margin-top:14px}
+.group h3{font-size:15px;font-family:Inter,sans-serif;letter-spacing:0;font-weight:600;padding-bottom:6px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between}
+.group h3 span{color:var(--mute);font-weight:500}
+.person{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+.person b{font-weight:600}
+.person .t{font-size:13.5px;color:var(--mute)}
+.person .src{grid-column:1/-1;font-size:12px;color:var(--mute);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.src a{color:inherit}
+.fix{border:0;background:none;padding:0;font:inherit;color:var(--blue);text-decoration:underline;cursor:pointer}
+.tag{font-size:11.5px;font-weight:600;border-radius:99px;padding:1px 8px;border:1px solid currentColor}
+.tag.st{color:var(--state)}.tag.web{color:var(--mute)}
+.empty{padding:12px;border:1px dashed var(--edge);border-radius:10px;color:var(--mute);font-size:14px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
+/* results */
+.rhead{font:600 13px Inter,sans-serif;color:var(--mute);padding-top:18px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 16px;padding-block:6px 30px}
+.item{display:block;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 4px;cursor:pointer;color:var(--ink);font:inherit;width:100%}
+.item:hover,.item.on{background:var(--soft)}
+.item b{display:block;font-weight:600}
+.item small{color:var(--mute);font-size:13px}
+@media(max-width:820px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters input,.filters #di{grid-column:1/-1}.stats{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<header><div class="wrap"><div class="logo">Rate My <b>Admin</b></div><div class="stats" id="stats">Loading…</div></div></header>
+
+<div class="wrap">
+  <div class="panel">
+    <div><h1 id="title">Find an administrator</h1><div class="sub" id="lede">Pick a state on the map to see its schools and the people who run them.</div></div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Person, school, district or town" aria-label="Search">
+      <select id="st" aria-label="State"><option value="">All states</option></select>
+      <select id="co" aria-label="County" disabled><option value="">All counties</option></select>
+      <select id="di" aria-label="District" disabled><option value="">All districts</option></select>
+    </div>
+    <div class="crumbs" id="crumbs"></div>
+    <div class="count" id="count"></div>
+  </div>
+  <div class="mapwrap" id="mapwrap">
+    <svg id="map" viewBox="0 0 975 610" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of schools"></svg>
+    <div class="ctrls"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Show whole country" style="font-size:13px">US</button></div>
+    <div class="loading" id="loading" hidden>Loading schools…</div>
+  </div>
+  <div class="legend"><span><i class="sw named"></i>Administrator names loaded</span><span><i class="sw sch"></i>Schools only, names coming</span></div>
+  <div class="note" id="note"></div>
+  <section class="detail" id="detail" hidden></section>
+  <div class="rhead" id="peopleHead" hidden>People</div>
+  <div class="list" id="people"></div>
+  <div class="rhead" id="schoolHead" hidden>Schools</div>
+  <div class="list" id="list"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const svg=d3.select("#map"),W=975,H=610;
+const ROLES=["Superintendent","Central office","Principal","Assistant principal","Supervisor"];
+const S={state:"",county:"",district:"",q:"",k:1,detail:null};
+let us,states,counties,index={states:{}},countyById={},stateById={};
+const schools=[],districts=[],admins=[],loaded={},loading={};
+const path=d3.geoPath(),proj=d3.geoAlbersUsa().scale(1300).translate([487.5,305]);
+const root=svg.append("g");
+const gStates=root.append("g"),gCountyHit=root.append("g"),gCounty=root.append("g"),gSel=root.append("g"),gDist=root.append("g"),gDots=root.append("g");
+const zoom=d3.zoom().scaleExtent([1,160]).on("zoom",e=>{root.attr("transform",e.transform);S.k=e.transform.k;restyle()});
+svg.call(zoom).on("dblclick.zoom",null);
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const info=id=>index.states[id];
+
+function zoomTo(b,pad=.85,kmin=1){
+  const [[x0,y0],[x1,y1]]=b,k=Math.max(kmin,Math.min(160,pad/Math.max((x1-x0)/W,(y1-y0)/H)));
+  svg.transition().duration(reduce?0:750).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2));
+}
+function restyle(){
+  const k=S.k;
+  gCounty.selectAll("path").attr("opacity",k>2.2?1:0);
+  gDots.selectAll("circle").attr("r",d=>(d.hl?7:k<3?1.4:k<12?2.6:k<40?4.2:5.5)/k);
+}
+let tt;function toast(msg){document.querySelector(".toast")?.remove();const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);clearTimeout(tt);tt=setTimeout(()=>t.remove(),2800)}
+
+// ---- loading one state's data on demand ----
+function loadState(id){
+  if(loaded[id])return Promise.resolve();
+  if(loading[id])return loading[id];
+  const st=info(id);if(!st)return Promise.resolve();
+  $("loading").hidden=false;$("loading").textContent=`Loading ${st.name}…`;
+  return loading[id]=d3.json(`data/${encodeURIComponent(st.st)}.json`).then(data=>{
+    const d0=districts.length,s0=schools.length;
+    data.districts.forEach(([lid,name,web])=>districts.push({i:districts.length,id:lid,name,web,st:st.st,fips:id,people:[],n:0,cos:new Set()}));
+    data.schools.forEach(([nid,name,di,city,co,lat,lon,addr])=>{const p=proj([lon,lat]);const d=districts[d0+di];
+      const s={i:schools.length,id:nid,name,d,city,co,addr,st:id,abbr:st.st,x:p?p[0]:NaN,y:p?p[1]:NaN,people:[],hl:false};
+      schools.push(s);if(p){d.n++;if(co)d.cos.add(co)}});
+    data.admins.forEach(([name,title,role,si,di,src,ui,date])=>{const url=data.urls[ui]||"";
+      const a={i:admins.length,name,title,role,school:si>=0?schools[s0+si]:null,d:districts[d0+di],src,url,host:url.replace(/^https?:\/\/(www\.)?/,"").split("/")[0],date,abbr:st.st};
+      if(a.school&&!isFinite(a.school.x))a.school=null;
+      a.text=`${name} ${title} ${ROLES[role]} ${a.school?a.school.name:""} ${a.d.name}`.toLowerCase();
+      (a.school?a.school.people:a.d.people).push(a);admins.push(a)});
+    for(let i=s0;i<schools.length;i++){const s=schools[i];s.text=`${s.name} ${s.d.name} ${s.city} ${s.people.map(a=>a.name).join(" ")}`.toLowerCase()}
+    loaded[id]=true;
+    gDots.selectAll("circle").data(schools.filter(s=>isFinite(s.x)),d=>d.i).join("circle").attr("class","dot").attr("cx",d=>d.x).attr("cy",d=>d.y)
+      .on("click",(e,d)=>{e.stopPropagation();openCard(d)}).selectAll("title").data(d=>[d]).join("title").text(d=>d.name);
+  }).catch(err=>{console.error(err);toast(`Couldn't load ${st.name}.`)}).finally(()=>{$("loading").hidden=true;delete loading[id]});
+}
+
+function inScope(s){return(!S.state||s.st===S.state)&&(!S.county||s.co===S.county)&&(!S.district||s.d.name===S.district)}
+function matches(){
+  const q=S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return schools.filter(s=>isFinite(s.x)&&inScope(s)&&(!q.length||q.every(w=>s.text.includes(w))));
+}
+function matchPeople(){
+  const q=S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if(!q.length)return[];
+  return admins.filter(a=>q.every(w=>a.text.includes(w))&&(!S.state||a.d.fips===S.state)&&(!S.county||(a.school?a.school.co===S.county:a.d.cos.has(S.county)))&&(!S.district||a.d.name===S.district));
+}
+function render(fit){
+  const m=matches(),pm=matchPeople(),set=new Set(m);
+  pm.forEach(a=>{if(a.school)set.add(a.school)});
+  gDots.selectAll("circle").classed("dim",d=>!set.has(d)).classed("hl",d=>d.hl);
+  const st=stateById[S.state],co=countyById[S.county],si=info(S.state);
+  $("title").textContent=S.district?S.district:co?`${co.properties.name} County`:st?st.properties.name:"Find an administrator";
+  const named=si&&si.admins>0;
+  $("lede").textContent=st&&!si?"We don't have this state's schools yet."
+    :st&&!named?"Schools are on the map. Administrator names for this state are coming."
+    :S.district?`${co?co.properties.name+" County · ":""}${m.length} school${m.length===1?"":"s"}`
+    :co?`${m.length.toLocaleString()} schools in this county. Pick a district on the map or in the list.`
+    :st?"Pick a county, or search any person, school, district or town."
+    :Object.keys(loaded).length?"Search covers the states you've opened. Pick another state to add it.":"Pick a state on the map to see its schools and the people who run them.";
+  const c=[`<button data-go="">United States</button>`];
+  if(st)c.push(`<span>›</span><button data-go="s">${esc(st.properties.name)}</button>`);
+  if(co)c.push(`<span>›</span>`+(S.district?`<button data-go="c">${esc(co.properties.name)} County</button>`:`<span>${esc(co.properties.name)} County</span>`));
+  if(S.district)c.push(`<span>›</span><span>${esc(S.district)}</span>`);
+  $("crumbs").innerHTML=c.join("");
+  const any=Object.keys(loaded).length;
+  $("count").textContent=!any||(S.state&&!loaded[S.state])?"":`${m.length.toLocaleString()} school${m.length===1?"":"s"}${pm.length?` · ${pm.length.toLocaleString()} ${pm.length===1?"person":"people"}`:""}`;
+  $("peopleHead").hidden=!pm.length;
+  $("people").innerHTML=pm.slice(0,24).map(a=>`<button class="item" data-a="${a.i}"><b>${esc(a.name)}</b><small>${esc(a.title||ROLES[a.role])} · ${esc(a.school?a.school.name:a.d.name)}, ${esc(a.abbr)}</small></button>`).join("");
+  const showList=S.state||S.q;
+  $("schoolHead").hidden=!showList||!m.length;
+  $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;
+  $("list").innerHTML=showList?m.slice(0,60).map(s=>{const p=s.people.find(a=>a.role===2);return`<button class="item${s.hl?" on":""}" data-i="${s.i}"><b>${esc(s.name)}</b><small>${p?esc(p.name)+", Principal · ":""}${esc(s.d.name)} · ${esc(s.city)}</small></button>`}).join(""):"";
+  noteFor(S.state);
+  if(fit&&S.q&&m.length&&m.length<400){
+    const xs=m.map(s=>s.x),ys=m.map(s=>s.y);
+    zoomTo([[d3.min(xs)-2,d3.min(ys)-2],[d3.max(xs)+2,d3.max(ys)+2]],.8,m.length===1?40:1);
+  }
+  restyle();
+}
+const SRCNAME={state:"the state education department's directory",county:"county school directories",scrape:"school and district websites"};
+function noteFor(id){
+  const si=info(id);
+  if(!si){const t=Object.values(index.states);$("note").textContent=`${t.reduce((a,b)=>a+b.admins,0).toLocaleString()} administrators in ${t.filter(s=>s.admins).length} states so far, across ${t.reduce((a,b)=>a+b.schools,0).toLocaleString()} public schools. Darker states have names loaded. School dots sit at their ZIP code's center for now.`;return}
+  if(!si.admins){$("note").textContent=`${si.schools.toLocaleString()} public schools from the federal school list. We're still adding ${si.name}'s administrator names. Know who runs a school here? Open it and suggest someone.`;return}
+  const r=si.roles,parts=[[0,"superintendents"],[2,"principals"],[3,"assistant principals"],[4,"supervisors"],[1,"central office staff"]].filter(([i])=>r[i]).map(([i,l])=>`${r[i].toLocaleString()} ${l}`);
+  $("note").textContent=`${parts.join(", ")}, from ${si.sources.map(s=>SRCNAME[s]).join(", ")}. Each person shows where they were found and when. School dots sit at their ZIP code's center for now.`;
+}
+function setState(id,zoomIt=true){
+  S.state=id;S.county="";S.district="";closeCard();clearDist();showDetail(null);
+  $("st").value=id;
+  const cs=id?counties.filter(c=>c.id.slice(0,2)===id).sort((a,b)=>a.properties.name.localeCompare(b.properties.name)):[];
+  $("co").innerHTML=`<option value="">All counties</option>`+cs.map(c=>`<option value="${esc(c.id)}">${esc(c.properties.name)}</option>`).join("");
+  $("co").disabled=!id;
+  gCountyHit.selectAll("path").data(cs,d=>d.id).join("path").attr("class","county-hit").attr("d",path).on("click",(e,d)=>{e.stopPropagation();setCounty(d.id)});
+  gSel.selectAll("path").remove();
+  if(zoomIt)zoomTo(id?path.bounds(stateById[id]):[[0,0],[W,H]],id?.85:1);
+  render();
+  if(id&&!loaded[id])loadState(id).then(()=>{if(S.state===id)render()});
+}
+function clearDist(){gDist.selectAll("*").remove();$("di").innerHTML=`<option value="">All districts</option>`;$("di").disabled=true}
+function setCounty(id,zoomIt=true){
+  const st=id.slice(0,2);
+  if(!loaded[st])return loadState(st).then(()=>{if(S.state!==st)setState(st,false);setCounty(id,zoomIt)});
+  S.county=id;S.district="";closeCard();$("co").value=id;clearDist();showDetail(null);
+  const f=countyById[id];
+  gSel.selectAll("path").data(f?[f]:[]).join("path").attr("class","county-sel").attr("d",path);
+  const cs=schools.filter(s=>s.co===id&&isFinite(s.x));
+  if(f&&cs.length){
+    // rough district areas: each school claims the land nearest it, grouped by district, clipped to the county
+    const [[x0,y0],[x1,y1]]=path.bounds(f);
+    const vor=d3.Delaunay.from(cs,s=>s.x,s=>s.y).voronoi([x0-1,y0-1,x1+1,y1+1]);
+    const by=d3.group(cs.map((s,i)=>[s.d.name,i]),d=>d[0]);
+    const names=[...by.keys()].sort((a,b)=>a.localeCompare(b));
+    gDist.append("clipPath").attr("id","cclip").append("path").attr("d",path(f));
+    gDist.attr("clip-path","url(#cclip)").selectAll("path.dist").data(names).join("path").attr("class","dist")
+      .attr("d",n=>by.get(n).map(([,i])=>vor.renderCell(i)).join(""))
+      .on("click",(e,n)=>{e.stopPropagation();setDistrict(n)}).append("title").text(n=>n);
+    $("di").innerHTML=`<option value="">All districts (${names.length})</option>`+names.map(n=>`<option>${esc(n)}</option>`).join("");
+    $("di").disabled=false;
+  }
+  if(zoomIt)zoomTo(f?path.bounds(f):path.bounds(stateById[S.state]));
+  render();
+}
+function setDistrict(n){
+  if(!n)return setCounty(S.county);
+  S.district=n;closeCard();$("di").value=n;
+  gDist.selectAll("path.dist").classed("sel",d=>d===n);
+  const m=matches(),xs=m.map(s=>s.x),ys=m.map(s=>s.y);
+  if(m.length){const x0=d3.min(xs),x1=d3.max(xs),y0=d3.min(ys),y1=d3.max(ys),e=Math.max(x1-x0,y1-y0,.05)*.6;
+    zoomTo([[x0-e,y0-e],[x1+e,y1+e]],.8)}
+  const d=districts.find(d=>d.name===n&&d.fips===S.state);
+  if(d)showDetail({district:d});
+  render();
+}
+function closeCard(){document.querySelector(".card")?.remove();schools.forEach(s=>s.hl=false)}
+function openCard(s){
+  closeCard();s.hl=true;
+  const t=d3.zoomTransform(svg.node()),r=svg.node().getBoundingClientRect(),wrap=$("mapwrap").getBoundingClientRect();
+  const sc=Math.min(r.width/W,r.height/H),ox=r.left+(r.width-W*sc)/2-wrap.left,oy=r.top+(r.height-H*sc)/2-wrap.top;
+  const [px,py]=t.apply([s.x,s.y]);let x=ox+px*sc+14,y=oy+py*sc-20;
+  const pr=s.people.filter(a=>a.role===2),n=s.people.length+s.d.people.length;
+  const el=document.createElement("div");el.className="card";
+  el.innerHTML=`<button class="x" aria-label="Close">×</button><h3>${esc(s.name)}</h3><div class="sub">${esc(s.d.name)}<br>${esc(s.addr?s.addr+", ":"")}${esc(s.city)}, ${esc(s.abbr)}</div>${pr.length?pr.map(p=>`<div style="margin-top:8px"><b>${esc(p.name)}</b><div class="sub">${esc(p.title||"Principal")}</div></div>`).join(""):`<div class="sub" style="margin-top:8px">No principal on file yet</div>`}<div class="btns"><button class="btn pri" data-all>${n?`See all administrators (${n})`:"Suggest an administrator"}</button>${pr.length?`<button class="btn" data-rate>Rate the principal</button>`:""}</div>`;
+  $("mapwrap").appendChild(el);
+  const cw=el.offsetWidth,ch=el.offsetHeight;
+  if(x+cw>wrap.width-8)x=Math.max(8,ox+px*sc-cw-14);
+  el.style.left=Math.max(8,x)+"px";el.style.top=Math.min(Math.max(8,y),wrap.height-ch-8)+"px";
+  el.onclick=e=>e.stopPropagation();
+  el.querySelector(".x").onclick=()=>{closeCard();render()};
+  el.querySelector("[data-all]").onclick=()=>{showDetail({school:s});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})};
+  el.querySelector("[data-rate]")?.addEventListener("click",()=>toast("Ratings open in the next version of the prototype."));
+  render();
+}
+const ORDER=[0,1,4,2,3];
+function personRow(a){
+  const link=a.url?` <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.host)}</a>`:"";
+  const src=a.src===0?`<span class="tag st">State directory</span>${link}`:a.src===2?`<span class="tag st">County directory</span>${link}`:`<span class="tag web">School website</span>${link}`;
+  return`<div class="person"><div><b>${esc(a.name)}</b><div class="t">${esc(a.title||ROLES[a.role])}</div></div><button class="btn sm" data-rate="${a.i}">Rate</button><div class="src">${src}<span>· found ${esc(a.date)}</span><button class="fix" data-fix="${a.i}">Suggest a correction</button></div></div>`;
+}
+function groupHtml(title,list){return`<div class="group"><h3>${esc(title)} <span>${list.length}</span></h3>${list.map(personRow).join("")}</div>`}
+function byRole(list){const g=d3.group(list,a=>a.role);return ORDER.filter(r=>g.has(r)).map(r=>[r,g.get(r).sort((a,b)=>a.name.localeCompare(b.name))])}
+function showDetail(sel){
+  S.detail=sel;const el=$("detail");
+  if(!sel){el.hidden=true;el.innerHTML="";return}
+  const d=sel.school?sel.school.d:sel.district,sp=sel.school?sel.school.people:[];
+  const dp=d.people,hasSup=sp.concat(dp).some(a=>a.role===4);
+  const plural=r=>r===1?"Central office":r===3?"Assistant principals":ROLES[r]+"s";
+  el.innerHTML=`<div class="dhead"><div><h2>${esc(sel.school?sel.school.name:d.name)}</h2><div class="sub">${sel.school?`${esc(d.name)} · ${esc(sel.school.city)}, ${esc(sel.school.abbr)}`:`${d.n} school${d.n===1?"":"s"}`}${d.web?` · <a href="${esc(/^https?:/i.test(d.web)?d.web:"https://"+d.web)}" target="_blank" rel="noopener" style="color:inherit">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div><button class="btn" data-close>Close</button></div>
+  <div class="groups">${sel.school?(sp.length?byRole(sp).sort((a,b)=>[2,3,4].indexOf(a[0])-[2,3,4].indexOf(b[0])).map(([r,l])=>groupHtml(`${plural(r)} at this school`,l)).join(""):`<div class="group"><h3>At this school <span>0</span></h3><div class="empty">No one listed for this school yet.<button class="btn sm" data-suggest>Suggest someone</button></div></div>`):""}
+  ${byRole(dp).map(([r,l])=>groupHtml(r>=2&&r<=3?`${plural(r)}, school not confirmed`:r===4?"District supervisors":r===0?"Superintendent":"District central office",l)).join("")}</div>
+  ${hasSup?"":`<div class="empty">We haven't found supervisors for ${esc(d.name)} yet. Know who leads a department here?<button class="btn sm" data-suggest>Suggest a supervisor</button></div>`}`;
+  el.hidden=false;
+  el.querySelector("[data-close]").onclick=()=>showDetail(null);
+}
+$("detail").addEventListener("click",e=>{
+  if(e.target.closest("[data-rate]"))toast("Ratings open in the next version of the prototype.");
+  else if(e.target.closest("[data-fix]"))toast("Corrections go to a review queue in the next version.");
+  else if(e.target.closest("[data-suggest]"))toast("Suggestions go to a review queue in the next version.");
+});
+
+Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
+  us=u;index=idx;
+  states=topojson.feature(us,us.objects.states).features;
+  counties=topojson.feature(us,us.objects.counties).features;
+  states.forEach(s=>stateById[s.id]=s);counties.forEach(c=>countyById[c.id]=c);
+  const all=Object.values(index.states),nAdm=all.reduce((a,b)=>a+b.admins,0),nNamed=all.filter(s=>s.admins).length;
+  $("stats").textContent=`${nAdm.toLocaleString()} administrators · ${nNamed} states with names · updated ${index.asOf}`;
+  $("st").innerHTML=`<option value="">All states</option>`+states.filter(s=>info(s.id)).sort((a,b)=>a.properties.name.localeCompare(b.properties.name)).map(s=>`<option value="${esc(s.id)}">${esc(s.properties.name)}${info(s.id).admins?"":" (schools only)"}</option>`).join("");
+  gStates.selectAll("path").data(states).join("path").attr("class",d=>"state"+(info(d.id)?.admins?" has":info(d.id)?" sch":"")).attr("d",path)
+    .on("click",(e,d)=>{e.stopPropagation();if(S.state!==d.id&&info(d.id))setState(d.id)}).append("title").text(d=>`${d.properties.name}${info(d.id)?.admins?` · ${info(d.id).admins.toLocaleString()} administrators`:""}`);
+  gCounty.append("path").datum(topojson.mesh(us,us.objects.counties,(a,b)=>a!==b&&(a.id/1000|0)===(b.id/1000|0))).attr("class","county").attr("d",path);
+  const h=location.hash.slice(1).toUpperCase(),hs=Object.entries(index.states).find(([,v])=>v.st===h);
+  render();
+  if(hs)setState(hs[0]);
+}).catch(err=>{$("stats").textContent="Couldn't load the map data.";console.error(err)});
+
+$("st").onchange=e=>setState(e.target.value);
+$("co").onchange=e=>e.target.value?setCounty(e.target.value):setState(S.state);
+$("di").onchange=e=>setDistrict(e.target.value);
+let tm;$("q").oninput=e=>{S.q=e.target.value;closeCard();clearTimeout(tm);tm=setTimeout(()=>render(true),250)};
+$("crumbs").onclick=e=>{const g=e.target.dataset.go;if(g==="")setState("");else if(g==="s")setState(S.state);else if(g==="c")setCounty(S.county)};
+function goSchool(s){zoomTo([[s.x-1,s.y-1],[s.x+1,s.y+1]],.01,Math.max(S.k,40));$("mapwrap").scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>openCard(s),reduce?50:780)}
+$("list").onclick=e=>{const b=e.target.closest(".item");if(b)goSchool(schools[+b.dataset.i])};
+$("people").onclick=e=>{const b=e.target.closest(".item");if(!b)return;const a=admins[+b.dataset.a];
+  if(a.school){goSchool(a.school);showDetail({school:a.school})}
+  else{const m=schools.filter(s=>s.d===a.d&&isFinite(s.x));if(m.length){const xs=m.map(s=>s.x),ys=m.map(s=>s.y),e2=Math.max(d3.max(xs)-d3.min(xs),d3.max(ys)-d3.min(ys),.05)*.6;zoomTo([[d3.min(xs)-e2,d3.min(ys)-e2],[d3.max(xs)+e2,d3.max(ys)+e2]],.8)}
+    showDetail({district:a.d});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}};
+$("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);
+$("zout").onclick=()=>svg.transition().call(zoom.scaleBy,1/1.8);
+$("zreset").onclick=()=>{S.q="";$("q").value="";setState("")};
+svg.on("click",()=>{if(document.querySelector(".card")){closeCard();render()}});
+}
+</script>
