@@ -17,6 +17,7 @@ jobs:
     timeout-minutes: 330
     steps:
       - uses: actions/checkout@v5
+        with: {ref: main}   # latest main when the job starts, not when it was queued
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: sudo apt-get install -y poppler-utils && pip install -r requirements.txt && python -m playwright install --with-deps chromium
