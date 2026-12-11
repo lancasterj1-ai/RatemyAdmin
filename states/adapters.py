@@ -189,7 +189,7 @@ def tx(ids):
         role = ("principal" if "principal" in low and "assist" not in low and "vice" not in low else
                 "assistant_principal" if "principal" in low else
                 classify(title) or ("central_office" if re.search(r"director|chief|coordinator of|administrator", low)
-                                    and not re.search(r"board|secretary|clerk|athletic|food|transport|maint", low) else None))
+                                    and not re.search(r"board|secretary|clerk|athletic|food|transport|maint|police|security|nurse|health|safety|payroll|purchas", low) else None))
         orgnum = x.get(c_orgnum)
         is_campus = re.search(r"campus|school", x.get(c_type) or "", re.I) and len(re.sub(r"\D", "", orgnum or "")) >= 7
         org = (ids.state("TX", "S", orgnum) if is_campus else None) or ids.state("TX", "L", x.get(c_dist))
