@@ -139,6 +139,9 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
                 if org and school_level and kind == "school" and role not in ("principal", "assistant_principal"):
                     pass
             if not role and not default and org and not c_title:
+                sname, dname = (r.get(c_sname) or "") if c_sname else "", (r.get(c_dname) or "") if c_dname else ""
+                if org[0] == "L" and sname and Ids.norm(sname) != Ids.norm(dname):
+                    continue                     # a school's leader whose school we couldn't place: don't call them superintendent
                 role, title = ("superintendent", "Superintendent") if org[0] == "L" else ("principal", "Principal")
             yield org, name, title, role
 
