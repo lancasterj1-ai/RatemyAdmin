@@ -44,7 +44,7 @@ jobs:
         run: python rma.py export --out out && python rma.py stats
       - name: build the map's per-state data
         if: ${{ !cancelled() }}
-        run: pip install zipcodes && python build_site_data.py out/admins.json site/data
+        run: pip install zipcodes && python build_site_data.py out/admins.json site/data && python build_search.py
       - name: save results
         if: ${{ !cancelled() }}
         run: |

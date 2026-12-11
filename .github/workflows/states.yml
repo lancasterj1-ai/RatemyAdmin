@@ -28,7 +28,7 @@ jobs:
           done < sources/county_directories.csv
       - run: python rma.py export --out out
       - name: build the map's per-state data
-        run: pip install zipcodes && python build_site_data.py out/admins.json site/data
+        run: pip install zipcodes && python build_site_data.py out/admins.json site/data && python build_search.py
       - name: save results
         run: |
           git config user.name "rma-states"

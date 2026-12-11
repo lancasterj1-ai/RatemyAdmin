@@ -140,8 +140,14 @@ for st in sorted(schools):
     for a in out_a:
         if a[2] == 2 and a[3] >= 0:
             plast[a[4]].add(last(a[0]))
+    # a "person" whose name is really a place (some state tables repeat the school name in the name column)
+    INST = re.compile(r"\b(school|schl|sch|elementary|elem|academy|district|program|childhood|campus|preschool|"
+                      r"jr-sr|k-?12|learning center|public schools?)\b", re.I)
+    org_names = {re.sub(r"[^a-z0-9]", "", s[1].lower()) for s in out_s} | {re.sub(r"[^a-z0-9]", "", d[1].lower()) for d in dist}
     kept = []
     for a in out_a:
+        if INST.search(a[0]) or re.sub(r"[^a-z0-9]", "", a[0].lower()) in org_names:
+            continue
         if a[3] < 0 and a[2] in (2, 3, 4):
             if a[2] == 2 and last(a[0]) in plast[a[4]]:
                 continue

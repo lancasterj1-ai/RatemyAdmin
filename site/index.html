@@ -64,6 +64,15 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 .sw{width:14px;height:10px;border-radius:3px;border:1px solid var(--edge);display:inline-block}
 .sw.named{background:color-mix(in srgb,var(--blue) 16%,var(--landon))}.sw.sch{background:color-mix(in srgb,var(--landon) 55%,var(--land))}
 .loading{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--bg);padding:6px 12px;border-radius:99px;font-size:13px;z-index:3}
+.qwrap{position:relative}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:8;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px #0003;padding:6px 0;max-height:min(70vh,460px);overflow:auto}
+.shead{font:600 12px Inter,sans-serif;color:var(--mute);padding:8px 14px 4px;text-transform:uppercase;letter-spacing:.04em}
+.shead.fz{text-transform:none;letter-spacing:0;font-size:13px;color:var(--ink);font-weight:500}
+.sopt{padding:8px 14px;cursor:pointer;display:block}
+.sopt b{display:block;font-weight:500}.sopt b mark{background:none;color:inherit;font-weight:700}
+.sopt small{color:var(--mute);font-size:13px}
+.sopt.on,.sopt:hover{background:var(--soft)}
+.sempty{padding:10px 14px;color:var(--mute);font-size:14px}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
@@ -87,7 +96,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 .item:hover,.item.on{background:var(--soft)}
 .item b{display:block;font-weight:600}
 .item small{color:var(--mute);font-size:13px}
-@media(max-width:820px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters input,.filters #di{grid-column:1/-1}.stats{display:none}}
+@media(max-width:820px){.filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.filters .qwrap,.filters #di{grid-column:1/-1}.stats{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
@@ -97,7 +106,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
   <div class="panel">
     <div><h1 id="title">Find an administrator</h1><div class="sub" id="lede">Pick a state on the map to see its schools and the people who run them.</div></div>
     <div class="filters">
-      <input id="q" type="search" placeholder="Person, school, district or town" aria-label="Search">
+      <div class="qwrap"><input id="q" type="search" placeholder="Person, school, district or town" aria-label="Search" role="combobox" aria-autocomplete="list" aria-controls="sugg" aria-expanded="false" autocomplete="off" spellcheck="false"><div class="sugg" id="sugg" role="listbox" aria-label="Suggestions" hidden></div></div>
       <select id="st" aria-label="State"><option value="">All states</option></select>
       <select id="co" aria-label="County" disabled><option value="">All counties</option></select>
       <select id="di" aria-label="District" disabled><option value="">All districts</option></select>
@@ -122,6 +131,1034 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
+// double-metaphone 2.0.1 by Titus Wormer (MIT), inlined: sound-alike codes for names
+const doubleMetaphone=(()=>{
+// Match vowels (including `Y`).
+const vowels = /[AEIOUY]/
+
+// Match few Slavo-Germanic values.
+const slavoGermanic = /W|K|CZ|WITZ/
+
+// Match few Germanic values.
+const germanic = /^(VAN |VON |SCH)/
+
+// Match initial values of which the first character should be skipped.
+const initialExceptions = /^(GN|KN|PN|WR|PS)/
+
+// Match initial Greek-like values of which the `CH` sounds like `K`.
+const initialGreekCh = /^CH(IA|EM|OR([^E])|YM|ARAC|ARIS)/
+
+// Match Greek-like values of which the `CH` sounds like `K`.
+const greekCh = /ORCHES|ARCHIT|ORCHID/
+
+// Match values which when following `CH`, transform `CH` to sound like `K`.
+const chForKh = /[ BFHLMNRVW]/
+
+// Match values which when preceding a vowel and `UGH`, sound like `F`.
+const gForF = /[CGLRT]/
+
+// Match initial values which sound like either `K` or `J`.
+const initialGForKj = /Y[\s\S]|E[BILPRSY]|I[BELN]/
+
+// Match initial values which sound like either `K` or `J`.
+const initialAngerException = /^[DMR]ANGER/
+
+// Match values which when following `GY`, do not sound like `K` or `J`.
+const gForKj = /[EGIR]/
+
+// Match values which when following `J`, do not sound `J`.
+const jForJException = /[LTKSNMBZ]/
+
+// Match values which might sound like `L`.
+const alle = /AS|OS/
+
+// Match Germanic values preceding `SH` which sound like `S`.
+const hForS = /EIM|OEK|OLM|OLZ/
+
+// Match Dutch values following `SCH` which sound like either `X` and `SK`,
+// or `SK`.
+const dutchSch = /E[DMNR]|UY|OO/
+
+/**
+ * Get the phonetics according to the Double Metaphone algorithm from a value.
+ *
+ * @param {string} value
+ *   Value to use.
+ * @returns {[string, string]}
+ *   Double metaphone codes for `value`.
+ */
+// eslint-disable-next-line complexity
+function doubleMetaphone(value) {
+  let primary = ''
+  let secondary = ''
+  let index = 0
+  const length = value.length
+  const last = length - 1
+  const normalized = String(value).toUpperCase() + '     '
+  const isSlavoGermanic = slavoGermanic.test(normalized)
+  const isGermanic = germanic.test(normalized)
+  const characters = normalized.split('')
+
+  // Skip this at beginning of word.
+  if (initialExceptions.test(normalized)) {
+    index++
+  }
+
+  // Initial X is pronounced Z, which maps to S. Such as `Xavier`.
+  if (characters[0] === 'X') {
+    primary += 'S'
+    secondary += 'S'
+    index++
+  }
+
+  while (index < length) {
+    const previous = characters[index - 1]
+    const next = characters[index + 1]
+    const nextnext = characters[index + 2]
+    /** @type {string} */
+    let subvalue
+
+    switch (characters[index]) {
+      case 'A':
+      case 'E':
+      case 'I':
+      case 'O':
+      case 'U':
+      case 'Y':
+      case 'À':
+      case 'Ê':
+      case 'É':
+        if (index === 0) {
+          // All initial vowels now map to `A`.
+          primary += 'A'
+          secondary += 'A'
+        }
+
+        index++
+
+        break
+      case 'B':
+        primary += 'P'
+        secondary += 'P'
+
+        if (next === 'B') {
+          index++
+        }
+
+        index++
+
+        break
+      case 'Ç':
+        primary += 'S'
+        secondary += 'S'
+        index++
+
+        break
+      case 'C':
+        // Various Germanic:
+        if (
+          previous === 'A' &&
+          next === 'H' &&
+          nextnext !== 'I' &&
+          !vowels.test(characters[index - 2]) &&
+          (nextnext !== 'E' ||
+            ((subvalue = normalized.slice(index - 2, index + 4)) &&
+              (subvalue === 'BACHER' || subvalue === 'MACHER')))
+        ) {
+          primary += 'K'
+          secondary += 'K'
+          index += 2
+
+          break
+        }
+
+        // Special case for `Caesar`.
+        if (index === 0 && normalized.slice(index + 1, index + 6) === 'AESAR') {
+          primary += 'S'
+          secondary += 'S'
+          index += 2
+
+          break
+        }
+
+        // Italian `Chianti`.
+        if (normalized.slice(index + 1, index + 4) === 'HIA') {
+          primary += 'K'
+          secondary += 'K'
+          index += 2
+
+          break
+        }
+
+        if (next === 'H') {
+          // Find `Michael`.
+          if (index > 0 && nextnext === 'A' && characters[index + 3] === 'E') {
+            primary += 'K'
+            secondary += 'X'
+            index += 2
+
+            break
+          }
+
+          // Greek roots such as `chemistry`, `chorus`.
+          if (index === 0 && initialGreekCh.test(normalized)) {
+            primary += 'K'
+            secondary += 'K'
+            index += 2
+
+            break
+          }
+
+          // Germanic, Greek, or otherwise `CH` for `KH` sound.
+          if (
+            isGermanic ||
+            // Such as 'architect' but not 'arch', orchestra', 'orchid'.
+            greekCh.test(normalized.slice(index - 2, index + 4)) ||
+            nextnext === 'T' ||
+            nextnext === 'S' ||
+            ((index === 0 ||
+              previous === 'A' ||
+              previous === 'E' ||
+              previous === 'O' ||
+              previous === 'U') &&
+              // Such as `wachtler`, `weschsler`, but not `tichner`.
+              chForKh.test(nextnext))
+          ) {
+            primary += 'K'
+            secondary += 'K'
+          } else if (index === 0) {
+            primary += 'X'
+            secondary += 'X'
+            // Such as 'McHugh'.
+          } else if (normalized.slice(0, 2) === 'MC') {
+            // Bug? Why matching absolute? what about McHiccup?
+            primary += 'K'
+            secondary += 'K'
+          } else {
+            primary += 'X'
+            secondary += 'K'
+          }
+
+          index += 2
+
+          break
+        }
+
+        // Such as `Czerny`.
+        if (next === 'Z' && normalized.slice(index - 2, index) !== 'WI') {
+          primary += 'S'
+          secondary += 'X'
+          index += 2
+
+          break
+        }
+
+        // Such as `Focaccia`.
+        if (normalized.slice(index + 1, index + 4) === 'CIA') {
+          primary += 'X'
+          secondary += 'X'
+          index += 3
+
+          break
+        }
+
+        // Double `C`, but not `McClellan`.
+        if (next === 'C' && !(index === 1 && characters[0] === 'M')) {
+          // Such as `Bellocchio`, but not `Bacchus`.
+          if (
+            (nextnext === 'I' || nextnext === 'E' || nextnext === 'H') &&
+            normalized.slice(index + 2, index + 4) !== 'HU'
+          ) {
+            subvalue = normalized.slice(index - 1, index + 4)
+
+            // Such as `Accident`, `Accede`, `Succeed`.
+            if (
+              (index === 1 && previous === 'A') ||
+              subvalue === 'UCCEE' ||
+              subvalue === 'UCCES'
+            ) {
+              primary += 'KS'
+              secondary += 'KS'
+              // Such as `Bacci`, `Bertucci`, other Italian.
+            } else {
+              primary += 'X'
+              secondary += 'X'
+            }
+
+            index += 3
+
+            break
+          } else {
+            // Pierce's rule.
+            primary += 'K'
+            secondary += 'K'
+            index += 2
+
+            break
+          }
+        }
+
+        if (next === 'G' || next === 'K' || next === 'Q') {
+          primary += 'K'
+          secondary += 'K'
+          index += 2
+
+          break
+        }
+
+        // Italian.
+        if (
+          next === 'I' &&
+          // Bug: The original algorithm also calls for A (as in CIA), which is
+          // already taken care of above.
+          (nextnext === 'E' || nextnext === 'O')
+        ) {
+          primary += 'S'
+          secondary += 'X'
+          index += 2
+
+          break
+        }
+
+        if (next === 'I' || next === 'E' || next === 'Y') {
+          primary += 'S'
+          secondary += 'S'
+          index += 2
+
+          break
+        }
+
+        primary += 'K'
+        secondary += 'K'
+
+        // Skip two extra characters ahead in `Mac Caffrey`, `Mac Gregor`.
+        if (
+          next === ' ' &&
+          (nextnext === 'C' || nextnext === 'G' || nextnext === 'Q')
+        ) {
+          index += 3
+          break
+        }
+
+        // Bug: Already covered above.
+        // if (
+        //   next === 'K' ||
+        //   next === 'Q' ||
+        //   (next === 'C' && nextnext !== 'E' && nextnext !== 'I')
+        // ) {
+        //   index++;
+        // }
+
+        index++
+
+        break
+      case 'D':
+        if (next === 'G') {
+          // Such as `edge`.
+          if (nextnext === 'E' || nextnext === 'I' || nextnext === 'Y') {
+            primary += 'J'
+            secondary += 'J'
+            index += 3
+            // Such as `Edgar`.
+          } else {
+            primary += 'TK'
+            secondary += 'TK'
+            index += 2
+          }
+
+          break
+        }
+
+        if (next === 'T' || next === 'D') {
+          primary += 'T'
+          secondary += 'T'
+          index += 2
+
+          break
+        }
+
+        primary += 'T'
+        secondary += 'T'
+        index++
+
+        break
+      case 'F':
+        if (next === 'F') {
+          index++
+        }
+
+        index++
+        primary += 'F'
+        secondary += 'F'
+
+        break
+      case 'G':
+        if (next === 'H') {
+          if (index > 0 && !vowels.test(previous)) {
+            primary += 'K'
+            secondary += 'K'
+            index += 2
+
+            break
+          }
+
+          // Such as `Ghislane`, `Ghiradelli`.
+          if (index === 0) {
+            if (nextnext === 'I') {
+              primary += 'J'
+              secondary += 'J'
+            } else {
+              primary += 'K'
+              secondary += 'K'
+            }
+
+            index += 2
+
+            break
+          }
+
+          // Parker's rule (with some further refinements).
+          if (
+            // Such as `Hugh`.  The comma is not a bug.
+            ((subvalue = characters[index - 2]),
+            subvalue === 'B' || subvalue === 'H' || subvalue === 'D') ||
+            // Such as `bough`.  The comma is not a bug.
+            ((subvalue = characters[index - 3]),
+            subvalue === 'B' || subvalue === 'H' || subvalue === 'D') ||
+            // Such as `Broughton`.  The comma is not a bug.
+            ((subvalue = characters[index - 4]),
+            subvalue === 'B' || subvalue === 'H')
+          ) {
+            index += 2
+
+            break
+          }
+
+          // Such as `laugh`, `McLaughlin`, `cough`, `gough`, `rough`, `tough`.
+          if (
+            index > 2 &&
+            previous === 'U' &&
+            gForF.test(characters[index - 3])
+          ) {
+            primary += 'F'
+            secondary += 'F'
+          } else if (index > 0 && previous !== 'I') {
+            primary += 'K'
+            secondary += 'K'
+          }
+
+          index += 2
+
+          break
+        }
+
+        if (next === 'N') {
+          if (index === 1 && vowels.test(characters[0]) && !isSlavoGermanic) {
+            primary += 'KN'
+            secondary += 'N'
+            // Not like `Cagney`.
+          } else if (
+            normalized.slice(index + 2, index + 4) !== 'EY' &&
+            normalized.slice(index + 1) !== 'Y' &&
+            !isSlavoGermanic
+          ) {
+            primary += 'N'
+            secondary += 'KN'
+          } else {
+            primary += 'KN'
+            secondary += 'KN'
+          }
+
+          index += 2
+
+          break
+        }
+
+        // Such as `Tagliaro`.
+        if (
+          normalized.slice(index + 1, index + 3) === 'LI' &&
+          !isSlavoGermanic
+        ) {
+          primary += 'KL'
+          secondary += 'L'
+          index += 2
+
+          break
+        }
+
+        // -ges-, -gep-, -gel- at beginning.
+        if (index === 0 && initialGForKj.test(normalized.slice(1, 3))) {
+          primary += 'K'
+          secondary += 'J'
+          index += 2
+
+          break
+        }
+
+        // -ger-, -gy-.
+        if (
+          (normalized.slice(index + 1, index + 3) === 'ER' &&
+            previous !== 'I' &&
+            previous !== 'E' &&
+            !initialAngerException.test(normalized.slice(0, 6))) ||
+          (next === 'Y' && !gForKj.test(previous))
+        ) {
+          primary += 'K'
+          secondary += 'J'
+          index += 2
+
+          break
+        }
+
+        // Italian such as `biaggi`.
+        if (
+          next === 'E' ||
+          next === 'I' ||
+          next === 'Y' ||
+          ((previous === 'A' || previous === 'O') &&
+            next === 'G' &&
+            nextnext === 'I')
+        ) {
+          // Obvious Germanic.
+          if (normalized.slice(index + 1, index + 3) === 'ET' || isGermanic) {
+            primary += 'K'
+            secondary += 'K'
+          } else {
+            primary += 'J'
+
+            // Always soft if French ending.
+            secondary +=
+              normalized.slice(index + 1, index + 5) === 'IER ' ? 'J' : 'K'
+          }
+
+          index += 2
+
+          break
+        }
+
+        if (next === 'G') {
+          index++
+        }
+
+        index++
+
+        primary += 'K'
+        secondary += 'K'
+
+        break
+      case 'H':
+        // Only keep if first & before vowel or btw. 2 vowels.
+        if (vowels.test(next) && (index === 0 || vowels.test(previous))) {
+          primary += 'H'
+          secondary += 'H'
+
+          index++
+        }
+
+        index++
+
+        break
+      case 'J':
+        // Obvious Spanish, `jose`, `San Jacinto`.
+        if (
+          normalized.slice(index, index + 4) === 'JOSE' ||
+          normalized.slice(0, 4) === 'SAN '
+        ) {
+          if (
+            normalized.slice(0, 4) === 'SAN ' ||
+            (index === 0 && characters[index + 4] === ' ')
+          ) {
+            primary += 'H'
+            secondary += 'H'
+          } else {
+            primary += 'J'
+            secondary += 'H'
+          }
+
+          index++
+
+          break
+        }
+
+        if (
+          index === 0
+          // Bug: unreachable (see previous statement).
+          // && normalized.slice(index, index + 4) !== 'JOSE'.
+        ) {
+          primary += 'J'
+
+          // Such as `Yankelovich` or `Jankelowicz`.
+          secondary += 'A'
+          // Spanish pron. of such as `bajador`.
+        } else if (
+          !isSlavoGermanic &&
+          (next === 'A' || next === 'O') &&
+          vowels.test(previous)
+        ) {
+          primary += 'J'
+          secondary += 'H'
+        } else if (index === last) {
+          primary += 'J'
+        } else if (
+          previous !== 'S' &&
+          previous !== 'K' &&
+          previous !== 'L' &&
+          !jForJException.test(next)
+        ) {
+          primary += 'J'
+          secondary += 'J'
+          // It could happen.
+        } else if (next === 'J') {
+          index++
+        }
+
+        index++
+
+        break
+      case 'K':
+        if (next === 'K') {
+          index++
+        }
+
+        primary += 'K'
+        secondary += 'K'
+        index++
+
+        break
+      case 'L':
+        if (next === 'L') {
+          // Spanish such as `cabrillo`, `gallegos`.
+          if (
+            (index === length - 3 &&
+              ((previous === 'A' && nextnext === 'E') ||
+                (previous === 'I' &&
+                  (nextnext === 'O' || nextnext === 'A')))) ||
+            (previous === 'A' &&
+              nextnext === 'E' &&
+              (characters[last] === 'A' ||
+                characters[last] === 'O' ||
+                alle.test(normalized.slice(last - 1, length))))
+          ) {
+            primary += 'L'
+            index += 2
+
+            break
+          }
+
+          index++
+        }
+
+        primary += 'L'
+        secondary += 'L'
+        index++
+
+        break
+      case 'M':
+        if (
+          next === 'M' ||
+          // Such as `dumb`, `thumb`.
+          (previous === 'U' &&
+            next === 'B' &&
+            (index + 1 === last ||
+              normalized.slice(index + 2, index + 4) === 'ER'))
+        ) {
+          index++
+        }
+
+        index++
+        primary += 'M'
+        secondary += 'M'
+
+        break
+      case 'N':
+        if (next === 'N') {
+          index++
+        }
+
+        index++
+        primary += 'N'
+        secondary += 'N'
+
+        break
+      case 'Ñ':
+        index++
+        primary += 'N'
+        secondary += 'N'
+
+        break
+      case 'P':
+        if (next === 'H') {
+          primary += 'F'
+          secondary += 'F'
+          index += 2
+
+          break
+        }
+
+        // Also account for `campbell` and `raspberry`.
+        subvalue = next
+
+        if (subvalue === 'P' || subvalue === 'B') {
+          index++
+        }
+
+        index++
+
+        primary += 'P'
+        secondary += 'P'
+
+        break
+      case 'Q':
+        if (next === 'Q') {
+          index++
+        }
+
+        index++
+        primary += 'K'
+        secondary += 'K'
+
+        break
+      case 'R':
+        // French such as `Rogier`, but exclude `Hochmeier`.
+        if (
+          index === last &&
+          !isSlavoGermanic &&
+          previous === 'E' &&
+          characters[index - 2] === 'I' &&
+          characters[index - 4] !== 'M' &&
+          characters[index - 3] !== 'E' &&
+          characters[index - 3] !== 'A'
+        ) {
+          secondary += 'R'
+        } else {
+          primary += 'R'
+          secondary += 'R'
+        }
+
+        if (next === 'R') {
+          index++
+        }
+
+        index++
+
+        break
+      case 'S':
+        // Special cases `island`, `isle`, `carlisle`, `carlysle`.
+        if (next === 'L' && (previous === 'I' || previous === 'Y')) {
+          index++
+
+          break
+        }
+
+        // Special case `sugar-`.
+        if (index === 0 && normalized.slice(1, 5) === 'UGAR') {
+          primary += 'X'
+          secondary += 'S'
+          index++
+
+          break
+        }
+
+        if (next === 'H') {
+          // Germanic.
+          if (hForS.test(normalized.slice(index + 1, index + 5))) {
+            primary += 'S'
+            secondary += 'S'
+          } else {
+            primary += 'X'
+            secondary += 'X'
+          }
+
+          index += 2
+          break
+        }
+
+        if (
+          next === 'I' &&
+          (nextnext === 'O' || nextnext === 'A')
+          // Bug: Already covered by previous branch
+          // || normalized.slice(index, index + 4) === 'SIAN'
+        ) {
+          if (isSlavoGermanic) {
+            primary += 'S'
+            secondary += 'S'
+          } else {
+            primary += 'S'
+            secondary += 'X'
+          }
+
+          index += 3
+
+          break
+        }
+
+        // German & Anglicization's, such as `Smith` match `Schmidt`, `snider`
+        // match `Schneider`. Also, -sz- in slavic language although in
+        // hungarian it is pronounced `s`.
+        if (
+          next === 'Z' ||
+          (index === 0 &&
+            (next === 'L' || next === 'M' || next === 'N' || next === 'W'))
+        ) {
+          primary += 'S'
+          secondary += 'X'
+
+          if (next === 'Z') {
+            index++
+          }
+
+          index++
+
+          break
+        }
+
+        if (next === 'C') {
+          // Schlesinger's rule.
+          if (nextnext === 'H') {
+            subvalue = normalized.slice(index + 3, index + 5)
+
+            // Dutch origin, such as `school`, `schooner`.
+            if (dutchSch.test(subvalue)) {
+              // Such as `schermerhorn`, `schenker`.
+              if (subvalue === 'ER' || subvalue === 'EN') {
+                primary += 'X'
+                secondary += 'SK'
+              } else {
+                primary += 'SK'
+                secondary += 'SK'
+              }
+
+              index += 3
+
+              break
+            }
+
+            if (
+              index === 0 &&
+              !vowels.test(characters[3]) &&
+              characters[3] !== 'W'
+            ) {
+              primary += 'X'
+              secondary += 'S'
+            } else {
+              primary += 'X'
+              secondary += 'X'
+            }
+
+            index += 3
+
+            break
+          }
+
+          if (nextnext === 'I' || nextnext === 'E' || nextnext === 'Y') {
+            primary += 'S'
+            secondary += 'S'
+            index += 3
+            break
+          }
+
+          primary += 'SK'
+          secondary += 'SK'
+          index += 3
+
+          break
+        }
+
+        subvalue = normalized.slice(index - 2, index)
+
+        // French such as `resnais`, `artois`.
+        if (index === last && (subvalue === 'AI' || subvalue === 'OI')) {
+          secondary += 'S'
+        } else {
+          primary += 'S'
+          secondary += 'S'
+        }
+
+        if (
+          next === 'S'
+          // Bug: already taken care of by `German & Anglicization's` above:
+          // || next === 'Z'
+        ) {
+          index++
+        }
+
+        index++
+
+        break
+      case 'T':
+        if (next === 'I' && nextnext === 'O' && characters[index + 3] === 'N') {
+          primary += 'X'
+          secondary += 'X'
+          index += 3
+
+          break
+        }
+
+        subvalue = normalized.slice(index + 1, index + 3)
+
+        if (
+          (next === 'I' && nextnext === 'A') ||
+          (next === 'C' && nextnext === 'H')
+        ) {
+          primary += 'X'
+          secondary += 'X'
+          index += 3
+
+          break
+        }
+
+        if (next === 'H' || (next === 'T' && nextnext === 'H')) {
+          // Special case `Thomas`, `Thames` or Germanic.
+          if (
+            isGermanic ||
+            ((nextnext === 'O' || nextnext === 'A') &&
+              characters[index + 3] === 'M')
+          ) {
+            primary += 'T'
+            secondary += 'T'
+          } else {
+            primary += '0'
+            secondary += 'T'
+          }
+
+          index += 2
+
+          break
+        }
+
+        if (next === 'T' || next === 'D') {
+          index++
+        }
+
+        index++
+        primary += 'T'
+        secondary += 'T'
+
+        break
+      case 'V':
+        if (next === 'V') {
+          index++
+        }
+
+        primary += 'F'
+        secondary += 'F'
+        index++
+
+        break
+      case 'W':
+        // Can also be in middle of word (as already taken care of for initial).
+        if (next === 'R') {
+          primary += 'R'
+          secondary += 'R'
+          index += 2
+
+          break
+        }
+
+        if (index === 0) {
+          // `Wasserman` should match `Vasserman`.
+          if (vowels.test(next)) {
+            primary += 'A'
+            secondary += 'F'
+          } else if (next === 'H') {
+            // Need `Uomo` to match `Womo`.
+            primary += 'A'
+            secondary += 'A'
+          }
+        }
+
+        // `Arnow` should match `Arnoff`.
+        if (
+          ((previous === 'E' || previous === 'O') &&
+            next === 'S' &&
+            nextnext === 'K' &&
+            (characters[index + 3] === 'I' || characters[index + 3] === 'Y')) ||
+          // Maybe a bug? Shouldn't this be general Germanic?
+          normalized.slice(0, 3) === 'SCH' ||
+          (index === last && vowels.test(previous))
+        ) {
+          secondary += 'F'
+          index++
+
+          break
+        }
+
+        // Polish such as `Filipowicz`.
+        if (
+          next === 'I' &&
+          (nextnext === 'C' || nextnext === 'T') &&
+          characters[index + 3] === 'Z'
+        ) {
+          primary += 'TS'
+          secondary += 'FX'
+          index += 4
+
+          break
+        }
+
+        index++
+
+        break
+      case 'X':
+        // French such as `breaux`.
+        if (
+          !(
+            index === last &&
+            // Bug: IAU and EAU also match by AU
+            // (/IAU|EAU/.test(normalized.slice(index - 3, index))) ||
+            previous === 'U' &&
+            (characters[index - 2] === 'A' || characters[index - 2] === 'O')
+          )
+        ) {
+          primary += 'KS'
+          secondary += 'KS'
+        }
+
+        if (next === 'C' || next === 'X') {
+          index++
+        }
+
+        index++
+
+        break
+      case 'Z':
+        // Chinese pinyin such as `Zhao`.
+        if (next === 'H') {
+          primary += 'J'
+          secondary += 'J'
+          index += 2
+
+          break
+        } else if (
+          (next === 'Z' &&
+            (nextnext === 'A' || nextnext === 'I' || nextnext === 'O')) ||
+          (isSlavoGermanic && index > 0 && previous !== 'T')
+        ) {
+          primary += 'S'
+          secondary += 'TS'
+        } else {
+          primary += 'S'
+          secondary += 'S'
+        }
+
+        if (next === 'Z') {
+          index++
+        }
+
+        index++
+
+        break
+      default:
+        index++
+    }
+  }
+
+  return [primary, secondary]
+}
+
+return doubleMetaphone})();
+</script>
+<script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -129,7 +1166,7 @@ const svg=d3.select("#map"),W=975,H=610;
 const ROLES=["Superintendent","Central office","Principal","Assistant principal","Supervisor"];
 const S={state:"",county:"",district:"",q:"",k:1,detail:null};
 let us,states,counties,index={states:{}},countyById={},stateById={};
-const schools=[],districts=[],admins=[],loaded={},loading={};
+const schools=[],districts=[],admins=[],loaded={},loading={},off={};
 const path=d3.geoPath(),proj=d3.geoAlbersUsa().scale(1300).translate([487.5,305]);
 const root=svg.append("g");
 const gStates=root.append("g"),gCountyHit=root.append("g"),gCounty=root.append("g"),gSel=root.append("g"),gDist=root.append("g"),gDots=root.append("g");
@@ -156,7 +1193,7 @@ function loadState(id){
   const st=info(id);if(!st)return Promise.resolve();
   $("loading").hidden=false;$("loading").textContent=`Loading ${st.name}…`;
   return loading[id]=d3.json(`data/${encodeURIComponent(st.st)}.json`).then(data=>{
-    const d0=districts.length,s0=schools.length;
+    const d0=districts.length,s0=schools.length,a0=admins.length;off[id]={s0,d0,a0};
     data.districts.forEach(([lid,name,web])=>districts.push({i:districts.length,id:lid,name,web,st:st.st,fips:id,people:[],n:0,cos:new Set()}));
     data.schools.forEach(([nid,name,di,city,co,lat,lon,addr])=>{const p=proj([lon,lat]);const d=districts[d0+di];
       const s={i:schools.length,id:nid,name,d,city,co,addr,st:id,abbr:st.st,x:p?p[0]:NaN,y:p?p[1]:NaN,people:[],hl:false};
@@ -173,12 +1210,160 @@ function loadState(id){
   }).catch(err=>{console.error(err);toast(`Couldn't load ${st.name}.`)}).finally(()=>{$("loading").hidden=true;delete loading[id]});
 }
 
+// ---- smart search: prefix, nicknames, typos, sound-alikes; national, loaded on first use ----
+const STOPW=new Set(["dr","mr","mrs","ms","miss","jr","sr","ii","iii","iv","phd","edd","the","of","and"]);
+const normS=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/['’`.]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const toks=s=>normS(s).split(" ").filter(t=>t&&!STOPW.has(t));
+const SE={ready:false,loading:null,cache:null};
+function loadSearch(){
+  if(SE.loading)return SE.loading;
+  return SE.loading=Promise.all([d3.json("data/search-places.json"),d3.json("data/search-people.json")]).then(([O,P])=>{
+    buildSearch(O,P);SE.ready=true;
+    if(document.activeElement===$("q"))suggest();
+    if(S.q.trim())render(true);
+  }).catch(e=>{console.error(e);SE.loading=null});
+}
+function buildSearch(O,P){
+  const docs=[],tokId=new Map(),tokens=[],post=[],ofs={};
+  const add=(t,doc,f)=>{let id=tokId.get(t);if(id===undefined){id=tokens.length;tokId.set(t,id);tokens.push(t);post.push([])}const p=post[id],v=doc*4+f;if(p[p.length-1]!==v)p.push(v)};
+  O.o.forEach(([name,kind,fips,idx,city])=>{
+    const o=ofs[fips]||(ofs[fips]={s:-1,d:-1});if(kind===0&&o.s<0)o.s=docs.length;if(kind===1&&o.d<0)o.d=docs.length;
+    const i=docs.length;docs.push({id:i,t:"o",name,kind,fips,idx,city});
+    toks(name).forEach(t=>add(t,i,0));toks(city).forEach(t=>add(t,i,2));
+  });
+  P.p.forEach(([name,role,fips,si,di,ai])=>{
+    const i=docs.length,o=ofs[fips]||{},org=si>=0?docs[o.s+si]:docs[o.d+di];
+    docs.push({id:i,t:"p",name,role,fips,si,di,ai,org:org?org.name:""});
+    const nt=toks(name);nt.forEach((t,j)=>add(t,i,j===nt.length-1&&j>0?1:0));
+    if(org)toks(org.name).forEach(t=>add(t,i,2));
+  });
+  const sorted=tokens.map((_,i)=>i).sort((a,b)=>tokens[a]<tokens[b]?-1:tokens[a]>tokens[b]?1:0);
+  const byLen=[];tokens.forEach((t,i)=>(byLen[t.length]||(byLen[t.length]=[])).push(i));
+  const ph=new Map();
+  tokens.forEach((t,i)=>{if(t.length<2||!/^[a-z]+$/.test(t))return;for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)(ph.get(c)||ph.set(c,[]).get(c)).push(i)});
+  const nick=new Map(),link=(a,b)=>(nick.get(a)||nick.set(a,new Set()).get(a)).add(b);
+  O.nick.forEach(([c,...ns])=>ns.forEach(n=>{link(c,n);link(n,c)}));
+  Object.assign(SE,{docs,tokId,tokens,post,ofs,sorted,byLen,ph,nick});
+}
+function lowerBound(t){let lo=0,hi=SE.sorted.length;while(lo<hi){const m=(lo+hi)>>1;if(SE.tokens[SE.sorted[m]]<t)lo=m+1;else hi=m}return lo}
+// edit distance with swaps (Damerau, optimal string alignment); returns k+1 once it's sure the distance is over k
+function editDist(a,b,k){
+  const n=a.length,m=b.length;if(Math.abs(n-m)>k)return k+1;
+  let p2=null,p=Array.from({length:m+1},(_,j)=>j);
+  for(let i=1;i<=n;i++){const c=[i];let mn=i;
+    for(let j=1;j<=m;j++){let v=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));
+      if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,p2[j-2]+1);
+      c.push(v);if(v<mn)mn=v}
+    if(mn>k)return k+1;p2=p;p=c}
+  return p[m];
+}
+// every index word that could stand for one typed word, with how good a match it is
+function candidates(t,typing){
+  const out=new Map(),put=(id,s,fz)=>{const c=out.get(id);if(!c||c.s<s)out.set(id,{s,fz})};
+  const {tokId,tokens,sorted,byLen,ph,nick}=SE,L=t.length;
+  const ex=tokId.get(t);if(ex!==undefined)put(ex,100,false);
+  for(const n of nick.get(t)||[]){const id=tokId.get(n);if(id!==undefined)put(id,90,false)}
+  if(typing||L>=2)for(let i=lowerBound(t),n=0;i<sorted.length&&n<3000;i++,n++){const w=tokens[sorted[i]];if(!w.startsWith(t))break;put(sorted[i],82-Math.min(8,(w.length-L)/2),false)}
+  const k=L>=8?2:L>=4?1:0;   // typo allowance by word length, as Algolia does by default
+  if(k){
+    for(let len=L-k;len<=L+k;len++)for(const id of byLen[len]||[]){const d=editDist(t,tokens[id],k);if(d<=k&&d>0)put(id,72-8*d,true)}
+    if(typing)for(let i=lowerBound(t[0]);i<sorted.length;i++){const w=tokens[sorted[i]];if(w[0]!==t[0])break;if(w.length>L&&editDist(t,w.slice(0,L),1)<=1)put(sorted[i],58,true)}
+  }
+  if(L>=3&&/^[a-z]+$/.test(t))for(const c of new Set(doubleMetaphone(t)))if(c.length>=2)for(const id of ph.get(c)||[])put(id,tokens[id][0]===t[0]?54:50,true);   // sounds alike: weakest signal
+  return out;
+}
+function smartSearch(q){
+  const key=q+"|"+S.state;if(SE.cache&&SE.cache.key===key)return SE.cache;
+  const terms=toks(q);let res=null;
+  if(terms.length&&terms.join("").length>=2){
+    let acc=null;
+    terms.forEach((t,ti)=>{
+      const typing=ti===terms.length-1&&!/\s$/.test(q),m=new Map();
+      for(const [id,c] of candidates(t,typing))for(const v of SE.post[id]){
+        const doc=v>>>2,f=v&3,sc=f===2?c.s*.45:c.s+(f===1&&!c.fz?6:0),cur=m.get(doc);
+        if(!cur||cur.s<sc)m.set(doc,{s:sc,fz:c.fz&&f!==2,nm:f!==2})}
+      if(!acc)acc=new Map([...m].map(([d,v])=>[d,{s:v.s,fz:v.fz,nm:+v.nm}]));
+      else{const n=new Map();for(const [d,v] of m){const a=acc.get(d);if(a)n.set(d,{s:a.s+v.s,fz:a.fz||v.fz,nm:a.nm+v.nm})}acc=n}
+    });
+    const whole=terms.join(" "),people=[],places=[];
+    for(const [i,v] of acc){
+      const d=SE.docs[i];if(d.t==="p"&&!v.nm)continue;   // a person must match on their own name
+      let s=v.s+(d.fips===S.state?12:0)+(toks(d.name).join(" ")===whole?30:0);
+      if(d.t==="p")s+=d.role===0||d.role===2?2:0;
+      (d.t==="p"?people:places).push({d,s,fz:v.fz});
+    }
+    const by=(a,b)=>b.s-a.s||a.d.name.localeCompare(b.d.name);
+    people.sort(by);places.sort(by);
+    const top=[people[0],places[0]].filter(Boolean).sort((a,b)=>b.s-a.s)[0];
+    res={terms,peopleTop:people[0]?.s||0,placesTop:places[0]?.s||0,people:people.slice(0,300).map(x=>x.d),places:places.slice(0,300).map(x=>x.d),morePeople:people.length>300,morePlaces:places.length>300,fuzzy:!!top&&top.fz};
+  }
+  SE.cache={key,...(res||{none:true})};
+  return res&&SE.cache;
+}
+const abbrOf=f=>info(f)?.st||"";
+function docSub(d){return d.t==="p"?`${ROLES[d.role]} · ${d.org}, ${abbrOf(d.fips)}`:`${d.kind?"District":"School"} · ${d.city?d.city+", ":""}${abbrOf(d.fips)}`}
+function markName(name,terms,fuzzy){
+  if(fuzzy)return esc(name);
+  return name.split(/(\s+)/).map(w=>{const n=normS(w);return n&&terms.some(t=>n.startsWith(t))?`<mark>${esc(w)}</mark>`:esc(w)}).join("");
+}
+function scopeOk(d){
+  if(S.state&&d.fips!==S.state)return false;
+  if(!S.county&&!S.district)return true;
+  const o=off[d.fips];if(!o)return false;
+  if(d.t==="o"){if(d.kind===0)return inScope(schools[o.s0+d.idx]);const x=districts[o.d0+d.idx];return(!S.district||x.name===S.district)&&(!S.county||x.cos.has(S.county))}
+  const a=admins[o.a0+d.ai];return(!S.county||(a.school?a.school.co===S.county:a.d.cos.has(S.county)))&&(!S.district||a.d.name===S.district);
+}
+// suggestions under the search box
+let sAct=-1,sItems=[];
+function hideSugg(){$("sugg").hidden=true;$("q").setAttribute("aria-expanded","false");$("q").removeAttribute("aria-activedescendant");sAct=-1}
+function suggest(){
+  const q=$("q").value,box=$("sugg");
+  if(!q.trim()){hideSugg();return}
+  if(!SE.ready){box.innerHTML=`<div class="sempty">Loading search…</div>`;box.hidden=false;loadSearch();return}
+  const r=smartSearch(q);
+  if(!r){hideSugg();return}
+  const ppl=r.people.slice(0,5),pl=r.places.slice(0,4);sItems=[...ppl,...pl];sAct=-1;
+  const row=(d,i)=>`<div class="sopt" role="option" id="so${i}" data-k="${i}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></div>`;
+  box.innerHTML=!sItems.length?`<div class="sempty">No matches for “${esc(q.trim())}”. Try a last name, a school or a town.</div>`
+    :(r.fuzzy?`<div class="shead fz">No exact match for “${esc(q.trim())}”. Did you mean…</div>`:"")
+     +[[r.peopleTop,ppl.length?`<div class="shead">People</div>`+ppl.map((d,i)=>row(d,i)).join(""):""],
+       [r.placesTop,pl.length?`<div class="shead">Schools and districts</div>`+pl.map((d,i)=>row(d,i+ppl.length)).join(""):""]]
+       .sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join("");   // the better-matching group goes first
+  box.hidden=false;$("q").setAttribute("aria-expanded","true");
+}
+function moveSugg(dir){
+  if($("sugg").hidden||!sItems.length)return;
+  const n=sItems.length+1;sAct=((sAct+1+dir)%n+n)%n-1;   // -1 means back in the box
+  $("sugg").querySelectorAll(".sopt").forEach(el=>el.classList.toggle("on",+el.dataset.k===sAct));
+  if(sAct>=0){$("q").setAttribute("aria-activedescendant","so"+sAct);$("so"+sAct).scrollIntoView({block:"nearest"})}else $("q").removeAttribute("aria-activedescendant");
+}
+function goPerson(a){
+  if(a.school&&isFinite(a.school.x)){goSchool(a.school);showDetail({school:a.school})}
+  else goDistrict(a.d);
+}
+function goDistrict(d){
+  const m=schools.filter(s=>s.d===d&&isFinite(s.x));
+  if(m.length){const xs=m.map(s=>s.x),ys=m.map(s=>s.y),e2=Math.max(d3.max(xs)-d3.min(xs),d3.max(ys)-d3.min(ys),.05)*.6;zoomTo([[d3.min(xs)-e2,d3.min(ys)-e2],[d3.max(xs)+e2,d3.max(ys)+e2]],.8)}
+  showDetail({district:d});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+}
+function openDoc(d){
+  hideSugg();
+  const go=()=>{const o=off[d.fips];if(!o)return;
+    if(S.state!==d.fips)setState(d.fips,false);
+    if(d.t==="p")goPerson(admins[o.a0+d.ai]);
+    else if(d.kind===0){const s=schools[o.s0+d.idx];if(isFinite(s.x))goSchool(s);showDetail({school:s});if(!isFinite(s.x))$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}
+    else goDistrict(districts[o.d0+d.idx]);};
+  loaded[d.fips]?go():loadState(d.fips).then(go);
+}
 function inScope(s){return(!S.state||s.st===S.state)&&(!S.county||s.co===S.county)&&(!S.district||s.d.name===S.district)}
+const smartOn=()=>SE.ready&&!!S.q.trim();
 function matches(){
+  if(smartOn()){const r=smartSearch(S.q);return r?r.places.filter(d=>d.t==="o"&&d.kind===0&&off[d.fips]&&scopeOk(d)).map(d=>schools[off[d.fips].s0+d.idx]).filter(s=>isFinite(s.x)):[]}
   const q=S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
   return schools.filter(s=>isFinite(s.x)&&inScope(s)&&(!q.length||q.every(w=>s.text.includes(w))));
 }
 function matchPeople(){
+  if(smartOn()){const r=smartSearch(S.q);return r?r.people.filter(d=>off[d.fips]&&scopeOk(d)).map(d=>admins[off[d.fips].a0+d.ai]):[]}
   const q=S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
   if(!q.length)return[];
   return admins.filter(a=>q.every(w=>a.text.includes(w))&&(!S.state||a.d.fips===S.state)&&(!S.county||(a.school?a.school.co===S.county:a.d.cos.has(S.county)))&&(!S.district||a.d.name===S.district));
@@ -195,20 +1380,30 @@ function render(fit){
     :S.district?`${co?co.properties.name+" County · ":""}${m.length} school${m.length===1?"":"s"}`
     :co?`${m.length.toLocaleString()} schools in this county. Pick a district on the map or in the list.`
     :st?"Pick a county, or search any person, school, district or town."
-    :Object.keys(loaded).length?"Search covers the states you've opened. Pick another state to add it.":"Pick a state on the map to see its schools and the people who run them.";
+    :"Search any person, school, district or town in the country, or pick a state on the map.";
   const c=[`<button data-go="">United States</button>`];
   if(st)c.push(`<span>›</span><button data-go="s">${esc(st.properties.name)}</button>`);
   if(co)c.push(`<span>›</span>`+(S.district?`<button data-go="c">${esc(co.properties.name)} County</button>`:`<span>${esc(co.properties.name)} County</span>`));
   if(S.district)c.push(`<span>›</span><span>${esc(S.district)}</span>`);
   $("crumbs").innerHTML=c.join("");
   const any=Object.keys(loaded).length;
+  if(smartOn()){
+    const r=smartSearch(S.q),pd=r?r.people.filter(scopeOk):[],od=r?r.places.filter(scopeOk):[];
+    const n=(x,more,w,ws)=>`${x.toLocaleString()}${more?"+":""} ${x===1?w:ws}`;
+    $("count").textContent=!r?"":(r.fuzzy?`No exact match for “${S.q.trim()}”. Showing close matches: `:"")+`${n(pd.length,r.morePeople,"person","people")} · ${n(od.length,r.morePlaces,"school or district","schools and districts")}`;
+    $("peopleHead").hidden=!pd.length;$("peopleHead").textContent=`People${pd.length>24?" · best 24":""}`;
+    $("people").innerHTML=pd.slice(0,24).map(d=>`<button class="item" data-p="${d.id}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></button>`).join("");
+    $("schoolHead").hidden=!od.length;$("schoolHead").textContent=`Schools and districts${od.length>60?" · best 60":""}`;
+    $("list").innerHTML=od.slice(0,60).map(d=>`<button class="item" data-o="${d.id}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></button>`).join("");
+  }else{
   $("count").textContent=!any||(S.state&&!loaded[S.state])?"":`${m.length.toLocaleString()} school${m.length===1?"":"s"}${pm.length?` · ${pm.length.toLocaleString()} ${pm.length===1?"person":"people"}`:""}`;
-  $("peopleHead").hidden=!pm.length;
+  $("peopleHead").hidden=!pm.length;$("peopleHead").textContent="People";
   $("people").innerHTML=pm.slice(0,24).map(a=>`<button class="item" data-a="${a.i}"><b>${esc(a.name)}</b><small>${esc(a.title||ROLES[a.role])} · ${esc(a.school?a.school.name:a.d.name)}, ${esc(a.abbr)}</small></button>`).join("");
   const showList=S.state||S.q;
   $("schoolHead").hidden=!showList||!m.length;
   $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;
   $("list").innerHTML=showList?m.slice(0,60).map(s=>{const p=s.people.find(a=>a.role===2);return`<button class="item${s.hl?" on":""}" data-i="${s.i}"><b>${esc(s.name)}</b><small>${p?esc(p.name)+", Principal · ":""}${esc(s.d.name)} · ${esc(s.city)}</small></button>`}).join(""):"";
+  }
   noteFor(S.state);
   if(fit&&S.q&&m.length&&m.length<400){
     const xs=m.map(s=>s.x),ys=m.map(s=>s.y);
@@ -336,14 +1531,22 @@ Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
 $("st").onchange=e=>setState(e.target.value);
 $("co").onchange=e=>e.target.value?setCounty(e.target.value):setState(S.state);
 $("di").onchange=e=>setDistrict(e.target.value);
-let tm;$("q").oninput=e=>{S.q=e.target.value;closeCard();clearTimeout(tm);tm=setTimeout(()=>render(true),250)};
+let tm,ts;
+$("q").oninput=e=>{S.q=e.target.value;closeCard();loadSearch();clearTimeout(ts);ts=setTimeout(suggest,90);clearTimeout(tm);tm=setTimeout(()=>render(true),350)};
+$("q").onfocus=()=>{loadSearch();if($("q").value.trim())suggest()};
+$("q").onblur=()=>setTimeout(hideSugg,150);
+$("q").onkeydown=e=>{
+  if(e.key==="ArrowDown"){e.preventDefault();if($("sugg").hidden)suggest();else moveSugg(1)}
+  else if(e.key==="ArrowUp"){e.preventDefault();moveSugg(-1)}
+  else if(e.key==="Enter"){e.preventDefault();if(sAct>=0&&sItems[sAct])openDoc(sItems[sAct]);else{hideSugg();clearTimeout(tm);render(true)}}
+  else if(e.key==="Escape"){if(!$("sugg").hidden){e.preventDefault();hideSugg()}}
+};
+$("sugg").onmousedown=e=>{const o=e.target.closest(".sopt");if(o){e.preventDefault();openDoc(sItems[+o.dataset.k])}};
 $("crumbs").onclick=e=>{const g=e.target.dataset.go;if(g==="")setState("");else if(g==="s")setState(S.state);else if(g==="c")setCounty(S.county)};
 function goSchool(s){zoomTo([[s.x-1,s.y-1],[s.x+1,s.y+1]],.01,Math.max(S.k,40));$("mapwrap").scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>openCard(s),reduce?50:780)}
-$("list").onclick=e=>{const b=e.target.closest(".item");if(b)goSchool(schools[+b.dataset.i])};
-$("people").onclick=e=>{const b=e.target.closest(".item");if(!b)return;const a=admins[+b.dataset.a];
-  if(a.school){goSchool(a.school);showDetail({school:a.school})}
-  else{const m=schools.filter(s=>s.d===a.d&&isFinite(s.x));if(m.length){const xs=m.map(s=>s.x),ys=m.map(s=>s.y),e2=Math.max(d3.max(xs)-d3.min(xs),d3.max(ys)-d3.min(ys),.05)*.6;zoomTo([[d3.min(xs)-e2,d3.min(ys)-e2],[d3.max(xs)+e2,d3.max(ys)+e2]],.8)}
-    showDetail({district:a.d});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}};
+$("list").onclick=e=>{const b=e.target.closest(".item");if(!b)return;if(b.dataset.o)openDoc(SE.docs[+b.dataset.o]);else goSchool(schools[+b.dataset.i])};
+$("people").onclick=e=>{const b=e.target.closest(".item");if(!b)return;
+  if(b.dataset.p)openDoc(SE.docs[+b.dataset.p]);else goPerson(admins[+b.dataset.a])};
 $("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);
 $("zout").onclick=()=>svg.transition().call(zoom.scaleBy,1/1.8);
 $("zreset").onclick=()=>{S.q="";$("q").value="";setState("")};
