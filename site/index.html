@@ -201,7 +201,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .cando .yes li::before{content:"✓";position:absolute;left:2px;color:var(--state);font-weight:700}
 .cando .no li::before{content:"✕";position:absolute;left:2px;color:var(--mute);font-weight:700}
 .fair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-@media(max-width:560px){header .logo{font-size:17px;gap:7px}header .logo svg{width:24px;height:24px}#navSearch{display:none}.topnav a{font-size:14px}}
+@media(max-width:560px){header .logo{font-size:17px;gap:7px}header .logo svg{width:24px;height:24px}.topnav a{font-size:14px}}
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:600;cursor:pointer}details p{margin-top:8px}
 main a:not(.btn):not(.hop):not(.plink):not(.rsum){color:var(--blue)}
 a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)}a.btn.pri{color:var(--onblue)}
@@ -248,6 +248,7 @@ a.rsum{text-decoration:none}
 .revitem .meta{font-size:13px;color:var(--mute)}
 #navReview{font-size:15px;text-decoration:none;font-weight:600}
 @media(max-width:560px){body.owner #navAdmins{display:none}#navReview{font-size:14px}}
+[hidden]{display:none!important}
 /* people */
 .detail{padding-block:26px 4px}
 .detail h2{font-size:26px}
@@ -275,16 +276,16 @@ a.rsum{text-decoration:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review additions</button><a href="#" id="navSearch">Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review additions</button><a href="#" id="navSearch" hidden>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
 
 <main id="vHome">
 <section class="hero" aria-label="Search">
   <div class="wrap">
     <div class="qwrap big">
       <svg class="qicon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Search a principal, superintendent, school, district or town" aria-label="Search people, schools, districts and towns" role="combobox" aria-autocomplete="list" aria-controls="sugg" aria-expanded="false" autocomplete="off" spellcheck="false"><div class="sugg" id="sugg" role="listbox" aria-label="Suggestions" hidden></div>
+      <input id="q" type="search" placeholder="Search a name, school, district or town" aria-label="Search people, schools, districts and towns" role="combobox" aria-autocomplete="list" aria-controls="sugg" aria-expanded="false" autocomplete="off" spellcheck="false"><div class="sugg" id="sugg" role="listbox" aria-label="Suggestions" hidden></div>
     </div>
-    <div class="stats" id="stats">Loading…</div>
+    <div class="stats" id="stats" hidden>Loading…</div>
   </div>
 </section>
 <section class="wrap tres" id="topResults" aria-labelledby="tresHead" hidden>
@@ -294,22 +295,21 @@ a.rsum{text-decoration:none}
 </section>
 <div class="wrap">
   <div class="panel">
-    <div><h1 id="title">Filter to a school</h1><div class="sub" id="lede">Choose a state, county and district, or click the map.</div></div>
+    <div><h1 id="title">Browse by location</h1><div class="sub" id="lede" hidden></div></div>
     <div class="filters">
       <select id="st" aria-label="State"><option value="">All states</option></select>
       <select id="co" aria-label="County" disabled><option value="">All counties</option></select>
       <select id="di" aria-label="District" disabled><option value="">All districts</option></select>
     </div>
-    <div class="crumbs" id="crumbs"></div>
-    <div class="count" id="count"></div>
+    <div class="crumbs" id="crumbs" hidden></div>
+    <div class="count" id="count" hidden></div>
   </div>
   <div class="mapwrap" id="mapwrap">
     <svg id="map" viewBox="0 0 975 610" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of schools"></svg>
     <div class="ctrls"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zreset" aria-label="Show whole country" style="font-size:13px">US</button></div>
     <div class="loading" id="loading" hidden>Loading schools…</div>
   </div>
-  <div class="legend"><span><i class="sw named"></i>Administrator names loaded</span><span><i class="sw sch"></i>Schools only, names coming</span></div>
-  <div class="note" id="note"></div>
+  <div class="note" id="note" hidden></div>
   <section class="detail" id="detail" hidden></section>
   <div id="homeSlot"><div id="results">
   <div class="rhead" id="peopleHead" hidden>People</div>
@@ -1653,7 +1653,7 @@ function render(fit){
   pm.forEach(a=>{if(a.school)set.add(a.school)});
   gDots.selectAll("circle").classed("dim",d=>!set.has(d)).classed("hl",d=>d.hl);
   const st=stateById[S.state],co=countyById[S.county],si=info(S.state);
-  $("title").textContent=S.district?S.district:co?`${co.properties.name} County`:st?st.properties.name:"Filter to a school";
+  $("title").textContent=S.district?S.district:co?`${co.properties.name} County`:st?st.properties.name:"Browse by location";
   const named=si&&si.admins>0;
   $("lede").textContent=st&&!si?"We don't have this state's schools yet."
     :st&&!named?"Schools are on the map. Administrator names for this state are coming."
@@ -1679,10 +1679,10 @@ function render(fit){
   $("count").textContent=!any||(S.state&&!loaded[S.state])?"":`${m.length.toLocaleString()} school${m.length===1?"":"s"}${pm.length?` · ${pm.length.toLocaleString()} ${pm.length===1?"person":"people"}`:""}`;
   $("peopleHead").hidden=!pm.length;$("peopleHead").textContent="People";
   $("people").innerHTML=pm.slice(0,24).map(a=>`<button class="item" data-a="${a.i}"><b>${esc(a.name)}</b><small>${esc(a.title||ROLES[a.role])} · ${esc(a.school?a.school.name:a.d.name)}, ${esc(a.abbr)}</small></button>`).join("");
-  const showList=S.state||S.q;
+  const showList=S.county||S.district||S.q;
   $("schoolHead").hidden=!showList||!m.length;
-  $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;
-  $("list").innerHTML=showList?m.slice(0,60).map(s=>{const p=s.people.find(a=>a.role===2);return`<button class="item${s.hl?" on":""}" data-i="${s.i}"><b>${esc(s.name)}</b><small>${p?esc(p.name)+", Principal · ":""}${esc(s.d.name)} · ${esc(s.city)}</small></button>`}).join(""):"";
+  $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;$("schoolHead").hidden=$("schoolHead").hidden||!showList;
+  $("list").innerHTML=showList?m.slice(0,60).map(s=>{const p=s.people.find(a=>a.role===2);return`<button class="item${s.hl?" on":""}" data-i="${s.i}"><b>${esc(s.name)}</b><small>${p?esc(p.name)+" · ":""}${esc(s.city)}</small></button>`}).join(""):"";
   }
   placeResults();
   noteFor(S.state);
@@ -2129,7 +2129,7 @@ function renderSchoolPage(){
       ${sups.map(a=>leaderRow(a)).join("")}
       <p style="margin-top:12px"><a class="btn" href="${esc(distHref(d))}">${esc(d.name)} page</a></p></aside>
   </div>
-  <p class="fine" style="margin-top:30px;border-top:1px solid var(--line);padding-top:16px">Ratings are the opinions of the people who post them. Names and titles come from state education directories, county directories and school websites.</p>`;
+`;
 }
 function renderPersonPage(){
   if(!PP||$("vPerson").hidden)return;
@@ -2236,7 +2236,7 @@ function renderDistrictPage(){
   ${crumbs([["State",stName,"#"+st.st],["District",d.name,""]])}
   <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-d="${districts.indexOf(d)}">+ Add an administrator</button><button class="btn pri" data-jump>Rate someone here</button></div></div>
-  <div class="dkpis">
+  <div class="dkpis"${ds.n?"":" hidden"}>
     <div class="dkpi"><b>${ds.n?`<span style="color:var(--star)">★</span> ${ds.o.toFixed(1)}`:"–"}</b><span>${ds.n?`Average across ${rated} rated leader${rated===1?"":"s"}`:"No ratings here yet"}</span></div>
     <div class="dkpi"><b>${ds.n.toLocaleString()}</b><span>Ratings${ds.n?`, ${thisYear} from the last two school years`:""}</span></div>
     <div class="dkpi"><b>${ds.again!=null?ds.again+"%":"–"}</b><span>Would choose their leader again</span></div>
@@ -2263,7 +2263,7 @@ function renderDistrictPage(){
     </tbody></table></div>
     ${rows.length>shown.length?`<p class="sub" style="margin-top:10px">Showing ${shown.length} of ${rows.length} schools · <button class="linkbtn" data-more>Show all</button></p>`:""}`:`<p class="sub">No schools on file for this district.</p>`}
   </section>
-  <p class="fine" style="margin-top:30px;border-top:1px solid var(--line);padding-top:16px">Ratings are the opinions of the people who post them. Leaders with fewer than 3 ratings show as Early. Names and titles come from state education directories, county directories and school websites.</p>`;
+`;
   const sel=$("dsort");if(sel)sel.onchange=()=>{DP.sort=sel.value;renderDistrictPage()};
 }
 $("vDistrict").addEventListener("click",e=>{
