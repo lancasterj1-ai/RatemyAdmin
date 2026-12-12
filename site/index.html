@@ -157,6 +157,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .box{border:1px solid var(--line);border-radius:14px;padding:20px}
 .supbox{flex:999 1 520px}.offbox{flex:1 1 300px}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
+.maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -1471,7 +1472,7 @@ function loadState(id){
     for(let i=s0;i<schools.length;i++){const s=schools[i];s.text=`${s.name} ${s.d.name} ${s.city} ${s.people.map(a=>a.name).join(" ")}`.toLowerCase()}
     loaded[id]=true;injectAdded(id);
     gDots.selectAll("circle").data(schools.filter(s=>isFinite(s.x)),d=>d.i).join("circle").attr("class","dot").attr("cx",d=>d.x).attr("cy",d=>d.y)
-      .on("click",(e,d)=>{e.stopPropagation();openCard(d)}).selectAll("title").data(d=>[d]).join("title").text(d=>d.name);
+      .on("click",(e,d)=>{e.stopPropagation();openCard(d)});
   }).catch(err=>{console.error(err);toast(`Couldn't load ${st.name}.`)}).finally(()=>{$("loading").hidden=true;delete loading[id]});
 }
 
@@ -1746,7 +1747,7 @@ function setCounty(id,zoomIt=true){endSearch();
     gDist.append("clipPath").attr("id","cclip").append("path").attr("d",path(f));
     gDist.attr("clip-path","url(#cclip)").selectAll("path.dist").data(names).join("path").attr("class","dist")
       .attr("d",n=>by.get(n).map(([,i])=>vor.renderCell(i)).join(""))
-      .on("click",(e,n)=>{e.stopPropagation();setDistrict(n)}).append("title").text(n=>n);
+      .on("click",(e,n)=>{e.stopPropagation();setDistrict(n)});
     // swap the guessed areas for real outlines once they load; smaller districts sit on top so they stay clickable
     loadGeo(info(S.state).st).then(m=>{if(!m||S.county!==id)return;
       gDist.selectAll("path.dist").each(function(n){const f=m.get(String(distOf(n)?.id));if(f){d3.select(this).attr("d",gpath(f)).classed("real",true).datum(n);this.__area=gpath.area(f)}});
@@ -2369,7 +2370,7 @@ Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
   $("stats").textContent=`${nAdm.toLocaleString()} administrators · ${nNamed} states with names · updated ${index.asOf}`;
   $("st").innerHTML=`<option value="">All states</option>`+states.filter(s=>info(s.id)).sort((a,b)=>a.properties.name.localeCompare(b.properties.name)).map(s=>`<option value="${esc(s.id)}">${esc(s.properties.name)}${info(s.id).admins?"":" (schools only)"}</option>`).join("");
   gStates.selectAll("path").data(states).join("path").attr("class",d=>"state"+(info(d.id)?.admins?" has":info(d.id)?" sch":"")).attr("d",path)
-    .on("click",(e,d)=>{e.stopPropagation();if(S.state!==d.id&&info(d.id))setState(d.id)}).append("title").text(d=>`${d.properties.name}${info(d.id)?.admins?` · ${info(d.id).admins.toLocaleString()} administrators`:""}`);
+    .on("click",(e,d)=>{e.stopPropagation();if(S.state!==d.id&&info(d.id))setState(d.id)});
   gCounty.append("path").datum(topojson.mesh(us,us.objects.counties,(a,b)=>a!==b&&(a.id/1000|0)===(b.id/1000|0))).attr("class","county").attr("d",path);
   const h=location.hash.slice(1).toUpperCase(),hs=Object.entries(index.states).find(([,v])=>v.st===h);
   render();
@@ -2400,5 +2401,22 @@ $("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);
 $("zout").onclick=()=>svg.transition().call(zoom.scaleBy,1/1.8);
 $("zreset").onclick=()=>{S.q="";$("q").value="";setState("")};
 svg.on("click",()=>{if(document.querySelector(".card")){closeCard();render()}});
+// small label that follows the pointer: state, county, district or school under it (mouse and pen only)
+const tip=Object.assign(document.createElement("div"),{className:"maptip",hidden:true});$("mapwrap").appendChild(tip);
+const coWord=id=>id.startsWith("22")?" Parish":id.startsWith("02")||/city$/i.test(countyById[id]?.properties.name||"")?"":" County";
+function tipText(el){
+  const d=el.__data__,c=el.getAttribute?.("class")||"";if(d==null)return"";
+  if(/\bdot\b/.test(c))return d.name;
+  if(/\bdist\b/.test(c))return d;
+  if(/county-hit/.test(c))return d.properties.name+coWord(d.id);
+  if(/\bstate\b/.test(c))return d.properties.name;
+  return"";
+}
+svg.on("pointermove",e=>{
+  if(e.pointerType==="touch"){tip.hidden=true;return}
+  const t=tipText(e.target);if(!t){tip.hidden=true;return}
+  const w=$("mapwrap").getBoundingClientRect();tip.textContent=t;tip.hidden=false;
+  tip.style.left=Math.min(Math.max(e.clientX-w.left,tip.offsetWidth/2+6),w.width-tip.offsetWidth/2-6)+"px";tip.style.top=(e.clientY-w.top)+"px";
+}).on("pointerleave pointerdown",()=>{tip.hidden=true});
 }
 </script>
