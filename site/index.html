@@ -155,7 +155,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .drow{display:flex;flex-wrap:wrap;gap:20px;margin-top:26px;align-items:flex-start}
 .box{border:1px solid var(--line);border-radius:14px;padding:20px}
 .supbox{flex:999 1 520px}.offbox{flex:1 1 300px}
-.dstack{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 .suphead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start;margin-top:6px}
@@ -2212,7 +2212,9 @@ function renderDistrictPage(){
   const cities=d3.rollups(sch,v=>v.length,s=>s.city).sort((a,b)=>b[1]-a[1]);
   const city=cities[0]?.[0]||"";
   const r0=d.people.filter(a=>a.role===0),main=r0.filter(a=>!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
-  const sups=main.length?main:r0.slice(0,1),office=d.people.filter(a=>!sups.includes(a)).sort((a,b)=>ORDER.indexOf(a.role)-ORDER.indexOf(b.role)||a.name.localeCompare(b.name));
+  const sups=main.length?main:r0.slice(0,1),isPrin=a=>a.role===2||a.role===3||/principal/i.test(a.title||"");
+  const rest=d.people.filter(a=>!sups.includes(a)),loose=rest.filter(isPrin).sort((a,b)=>a.name.localeCompare(b.name));
+  const office=rest.filter(a=>!isPrin(a)).sort((a,b)=>ORDER.indexOf(a.role)-ORDER.indexOf(b.role)||a.name.localeCompare(b.name));
   const everyone=d.people.concat(sch.flatMap(s=>s.people));
   const ds=personStats(everyone),rated=everyone.filter(a=>entries(rkey(a)).length).length;
   const best=ds.dims.map((x,i)=>[x.avg,i]).filter(x=>x[0]!=null).sort((a,b)=>b[0]-a[0])[0];
@@ -2220,7 +2222,7 @@ function renderDistrictPage(){
   const web=d.web?(/^https?:/i.test(d.web)?d.web:"https://"+d.web):"";
   const supCard=a=>{const ps=personStats([a]),top=ps.tags.slice(0,3);
     return`<div class="suphead"><div><h2><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a></h2>${(a.title||"").toLowerCase()!=="superintendent"?`<div class="sub">${esc(a.title)}</div>`:""}</div>
-      <div class="supnum"><div><div class="n">${ps.n?ps.o.toFixed(1):"–"}</div><small>${ps.n?`${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" · Early":""}`:"No ratings yet"}</small></div>${ps.again!=null?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
+      <div class="supnum">${ps.n?`<div><div class="n"><span style="color:var(--star)">★</span> ${ps.o.toFixed(1)}</div><small>${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" · Early":""}</small></div>`:`<small style="margin:0">No ratings yet</small>`}${ps.again!=null?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
       ${ps.n?`<div class="minibars">${ps.dims.map((x,i)=>`<div><div><span>${esc(DIMS[i][0])}</span><b>${fmt1(x.avg)}</b></div><i><em style="width:${x.avg?x.avg/5*100:0}%"></em></i></div>`).join("")}</div>`:""}
       ${top.length?`<div class="tagc" style="margin:14px 0 0">${top.map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
       <div class="btns" style="margin-top:16px">${ps.n?`<button class="btn" data-prof="${a.i}">${ps.n===1?"See the rating":`See all ${ps.n} ratings`}</button>`:""}<button class="btn pri" data-rate="${a.i}">${myEntry(a)?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div>`};
@@ -2239,15 +2241,13 @@ function renderDistrictPage(){
     ${ds.again!=null?`<div class="dkpi"><b>${ds.again}%</b><span>Would choose their leader again</span></div>`:""}
     ${best?`<div class="dkpi"><b style="font-size:20px;line-height:1.3">${esc(DIMS[best[1]][0])}</b><span>Highest-rated area</span></div>`:""}
   </div>`:""}
-  <div class="dstack">
-    <section class="box" aria-label="Superintendent"><div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>
-      ${sups.length?sups.map(supCard).join(`<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet.</p><button class="btn sm pri" data-add-d="${districts.indexOf(d)}" data-add-role="0">Add the superintendent</button>`}
-    </section>
-    <section class="box" aria-labelledby="offh"><h2 id="offh" style="font-size:18px;margin-bottom:4px">District office</h2>
-      <div class="offgrid">${office.length?office.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join(""):`<p class="sub">No one listed yet.</p>`}
-      </div>${addCta({d},"Add someone at the district office")}
-    </section>
-  </div>
+  <section class="box" style="margin-top:24px" aria-label="District leadership">
+    <div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>
+    ${sups.length?sups.map(supCard).join(`<hr class="dhr">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet. <button class="linkbtn" data-add-d="${districts.indexOf(d)}" data-add-role="0">Add the superintendent</button></p>`}
+    ${office.length?`<hr class="dhr"><div class="eyebrow">District office</div>
+    <div class="offgrid">${office.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div>`:""}
+    <p style="margin:14px 0 0"><button class="linkbtn" data-add-d="${districts.indexOf(d)}">+ Add someone at the district office</button></p>
+  </section>
   <section class="dsec" id="dschools" aria-labelledby="schh">
     <div class="bar2"><h2 id="schh">Schools and principals</h2>
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
@@ -2257,6 +2257,7 @@ function renderDistrictPage(){
         <td>${lead.length?(ps.n?`<button class="rsum" data-prof="${lead[0].i}" style="padding:0">${ratingCell(ps)}</button>`:ratingCell(ps)):"–"}</td>
         <td>${lead.length?`<button class="linkbtn" data-rate="${lead[0].i}">${myEntry(lead[0])?"Edit":"Rate"}</button>`:"<br>"}</td></tr>`}).join("")}
     </tbody></table></div>
+    ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div></div>`:""}
     ${rows.length>shown.length?`<p class="sub" style="margin-top:10px">Showing ${shown.length} of ${rows.length} schools · <button class="linkbtn" data-more>Show all</button></p>`:""}`:`<p class="sub">No schools on file for this district.</p>`}
   </section>
 `;
