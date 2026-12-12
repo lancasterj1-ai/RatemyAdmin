@@ -2201,7 +2201,7 @@ function renderPersonPage(){
     <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
   <section class="box pbody" style="margin-top:24px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>
-  <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Something wrong?</button></p>`;
+  <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
 }
 function showOnMap(d,s){
