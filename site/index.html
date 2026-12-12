@@ -273,7 +273,9 @@ button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
 .cando .yes li::before{content:"✓";position:absolute;left:2px;color:var(--state);font-weight:700}
 .cando .no li::before{content:"✕";position:absolute;left:2px;color:var(--mute);font-weight:700}
 .fair{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-@media(max-width:560px){header .logo{font-size:17px;gap:7px}header .logo svg{width:24px;height:24px}.topnav a{font-size:14px}}
+@media(max-width:560px){header .logo{font-size:17px;gap:7px}header .logo svg{width:24px;height:24px}.topnav a{font-size:14px}.topnav{gap:12px;flex-wrap:nowrap}#navAdmins{display:none}header .wrap{flex-wrap:nowrap}
+  .stars.sm span{font-size:28px;padding:4px 3px}.toast{border-radius:14px;bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+.dupw{border:1.5px solid var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--bg))}
 details{border-bottom:1px solid var(--line);padding:14px 0}summary{font-weight:600;cursor:pointer}details p{margin-top:8px}
 main a:not(.btn):not(.hop):not(.plink):not(.rsum){color:var(--blue)}
 a.btn{text-decoration:none;display:inline-flex;align-items:center;color:var(--ink)}a.btn.pri{color:var(--onblue)}
@@ -1655,6 +1657,9 @@ function smartSearch(q){
     const top=[people[0],places[0]].filter(Boolean).sort((a,b)=>b.s-a.s)[0];
     res={inState,terms,peopleTop:people[0]?.s||0,placesTop:places[0]?.s||0,people:people.slice(0,300).map(x=>x.d),places:places.slice(0,300).map(x=>x.d),morePeople:people.length>300,morePlaces:places.length>300,fuzzy:!!top&&top.fz};
   }
+  if((!res||!res.people.length&&!res.places.length)&&terms.length>=3&&!SE.retry){   // "Julie Fahey Colorado Springs": try without the town
+    SE.retry=true;let r2=null;try{for(let k=terms.length-1;k>=2&&!r2;k--){const t=smartSearch(terms.slice(0,k).join(" ")+(inState?" "+stateById[inState].properties.name:""));if(t&&(t.people.length||t.places.length))r2=t}}finally{SE.retry=false}
+    if(r2){SE.cache={...r2,key};return SE.cache}}
   SE.cache={key,...(res||{none:true})};
   return res&&SE.cache;
 }
@@ -1683,7 +1688,8 @@ function suggest(){
   if(r.stateOnly){sItems=[r.stateOnly];sAct=-1;
     box.innerHTML=`<div class="shead">State</div><div class="sopt" role="option" id="so0" data-k="0"><b>${esc(r.stateOnly.name)}</b><small>Open the state on the map</small></div>`;
     box.hidden=false;$("q").setAttribute("aria-expanded","true");return}
-  const ppl=r.people.slice(0,5),pl=r.places.slice(0,4);sItems=[...ppl,...pl];sAct=-1;
+  const weakPeople=r.places.length&&!r.fuzzy&&r.placesTop>=r.terms.length*80&&r.peopleTop<r.placesTop*.75;
+  const ppl=weakPeople?[]:r.people.slice(0,5),pl=r.places.slice(0,4);sItems=[...ppl,...pl];sAct=-1;
   const row=(d,i)=>`<div class="sopt" role="option" id="so${i}" data-k="${i}"><b>${markName(d.name,r.terms,r.fuzzy)}</b><small>${esc(docSub(d))}</small></div>`;
   const inSt=r.inState?` in ${stateById[r.inState].properties.name}`:"";
   // a name-like search (two or more words) gets an "add them" row when no person matches well
@@ -1691,10 +1697,10 @@ function suggest(){
   const strongPerson=ppl.length&&!r.fuzzy&&r.peopleTop>=r.terms.length*80;
   const strongPlace=pl.length&&!r.fuzzy&&r.placesTop>=r.terms.length*80;
   const mineHit=nameLike?MINE.find(m=>samePerson(m.name,r.terms.join(" "))):null;
-  const addRow=mineHit?`<button type="button" class="sadd" data-mineq="1"><span class="plus" aria-hidden="true">★</span><span><b>${esc(mineHit.name)}</b><small>You sent them for review · ${esc(mineHit.where||"")} · Rate them now</small></span></button>`
+  const addRow=mineHit?`<button type="button" class="sadd" data-mineq="1"><span class="plus" aria-hidden="true">★</span><span><b>${esc(mineHit.name)}</b><small>You added them · waiting for review · ${esc(mineHit.where||"")} · ${mineHit._a&&myEntry(mineHit._a)?"Edit your rating":"Rate them now"}</small></span></button>`
     :nameLike&&!strongPerson&&!strongPlace?`<button type="button" class="sadd" data-addq="1"><span class="plus" aria-hidden="true">+</span><span><b>Can't find ${esc(titleName(r.terms.join(" ")))}?</b><small>Add them as an administrator. We review every addition.</small></span></button>`:"";
   box.innerHTML=(inSt?`<div class="shead fz">Showing results${esc(inSt)}</div>`:"")
-    +(!sItems.length?`<div class="sempty">No matches for “${esc(toksDisplay(r))}”${esc(inSt)}.${addRow?"":" Try a last name, a school or a town."}</div>`
+    +(!sItems.length&&mineHit?"":!sItems.length?`<div class="sempty">No matches for “${esc(toksDisplay(r))}”${esc(inSt)}.${addRow?"":" Try a last name, a school or a town."}</div>`
     :(r.fuzzy?`<div class="shead fz">No exact match for “${esc(q.trim())}”. Did you mean…</div>`:"")
      +[[r.peopleTop,ppl.length?`<div class="shead">People</div>`+ppl.map((d,i)=>row(d,i)).join(""):""],
        [r.placesTop,pl.length?`<div class="shead">Schools and districts</div>`+pl.map((d,i)=>row(d,i+ppl.length)).join(""):""]]
@@ -1982,7 +1988,7 @@ function starInputs(name,val,label,sm){
 // contact details and links are sent back to fix; likely rule breaks are held for a person to review; everything else posts.
 // The same rules move to the server at launch, so they can't be skipped by editing the page.
 const MOD=[
-  ["hold","an accusation of a crime or misconduct",/\b(arrest(ed)?|crim(e|inal)|illegal(ly)?|steal(s|ing)?|stole|theft|embezzl\w*|fraud\w*|brib\w*|kickbacks?|drunk|alcoholic|high on|drugs?|dui|dwi|affair|cheat(s|ed|ing)? on|sexual(ly)?|harass\w*|assault\w*|abus(e|ed|ive|ing)|molest\w*|rap(e|ed|ist)|groom(ed|ing)|pedo\w*|inappropriate(ly)? (touch\w*|relationship|with (a )?students?)|fired for|lawsuit|su(e|ed|ing) (the|him|her|them)|police|investigat\w*|cover(ed)?[- ]up|racist|sexist|homophob\w*|discriminat\w*|retaliat\w*)\b/i],
+  ["hold","an accusation of a crime or misconduct",/\b(arrest(ed)?|crim(e|inal)|illegal(ly)?|steal(s|ing)?|stole|theft|embezzl\w*|fraud\w*|brib\w*|kickbacks?|drunk|alcoholic|high on|li(e|ed|es|ar|ars)|lying|hung ?over|booze|drinks? (at|during|on|before)( the)? (work|school|lunch|job)|drinking (at|during|on)( the)? (work|school|lunch|job)|smell(s|ed|ing)? (of|like) (alcohol|booze|liquor|beer|weed|pot)|drugs?|dui|dwi|affair|cheat(s|ed|ing)? on|sexual(ly)?|harass\w*|assault\w*|abus(e|ed|ive|ing)|molest\w*|rap(e|ed|ist)|groom(ed|ing)|pedo\w*|inappropriate(ly)? (touch\w*|relationship|with (a )?students?)|fired for|lawsuit|su(e|ed|ing) (the|him|her|them)|police|investigat\w*|cover(ed)?[- ]up|racist|sexist|homophob\w*|discriminat\w*|retaliat\w*)\b/i],
   ["hold","details about health, family or private life",/\b(pregnan\w*|divorc\w*|cancer|rehab|mental(ly)? ill\w*|bipolar|depress(ed|ion)|anxiety|medicat\w*|diagnos\w*|disorder|his wife|her husband|their (wife|husband|spouse)|girlfriend|boyfriend|dating|religio\w*|church|mosque|synagogue|immigra\w*|fat|obese|ugly)\b/i],
   ["hold","threatening or violent language",/\b(kill(ed|ing)?|shoot\w*|guns?|bomb\w*|stab\w*|beat (him|her|them) up|hurt (him|her|them)|watch (your|his|her) back|should die|hope (he|she|they) dies?)\b/i],
   ["hold","slurs or hateful language",/\b(n[i1!]gg\w*|f[a@]gg?\w*|r[e3]tard\w*|tr[a@]nn(y|ies)|sp[i1]c|ch[i1]nk|k[i1]ke|wetback|dyke)\b/i],
@@ -2015,12 +2021,13 @@ async function openRate(a,pre){
   const key=rkey(a),dlg=$("rateDlg");
   let cur=myEntry(a);
   if(!cur&&RT.dk!==distKey(a.d)){try{const sn=await RT.db.collection("ratings").doc(key).get();if(sn.exists){RT.docs.set(key,sn.data());cur=myEntry(a)}}catch(e){}}
-  const v=cur||{o:pre||0,d:[0,0,0,0,0],rel:-1,len:null,tx:"",yr:thisYear()};
+  let lastRel=-1;try{lastRel=+(localStorage.getItem("rma-rel")??-1)}catch(e){}
+  const v=cur||{o:pre||0,d:[0,0,0,0,0],rel:Number.isInteger(lastRel)&&lastRel>=0&&lastRel<REL.length?lastRel:-1,len:null,tx:"",yr:thisYear()};
   const where=a.school?a.school.name:a.d.name;
   dlg.innerHTML=`<form method="dialog" novalidate>
   <div class="shd"><div><h2 id="rateTitle">${cur?"Edit your rating of":"Rate"} ${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
   <div class="sbody">
-    ${a.pend?`<div class="where">They'll appear on the site once we've checked the addition. Your rating is saved now and shows up with them.</div>`:""}
+    ${a.pend?`<div class="where">Only you can see them for now. Once we approve the addition they appear on the site, with your rating.</div>`:""}
     <fieldset class="q"><legend>How do you know them?</legend><div class="chips">${REL.map((r,i)=>`<label><input type="radio" name="rel" value="${i}"${v.rel===i?" checked":""}><span>${esc(r)}</span></label>`).join("")}</div></fieldset>
     <fieldset class="q"><legend>Overall</legend>${starInputs("o",v.o,"Overall rating")}</fieldset>
     <fieldset class="q"><legend>By area <span style="font-weight:400;color:var(--mute)">(optional)</span></legend>
@@ -2053,6 +2060,7 @@ async function openRate(a,pre){
     const val=n=>{const c=form.querySelector(`input[name="${n}"]:checked`);return c?+c.value:null};
     const rel=val("rel"),o=val("o");
     if(rel===null){$("rerr").textContent="Choose how you know them.";return}
+    try{localStorage.setItem("rma-rel",String(rel))}catch(e){}
     if(!o){$("rerr").textContent="Give an overall rating.";return}
     const tx=$("cm").value.trim().slice(0,500),mod=moderate(tx,a);
     if(mod.act==="fix"){$("rerr").textContent=`Please remove ${mod.why.filter(w=>w[0]==="fix").map(w=>w[1]).join(" and ")} from your comment.`;$("cm").focus();return}
@@ -2064,7 +2072,7 @@ async function openRate(a,pre){
         await RT.db.doc(`held/${RT.uid}`).set({at});
         await RT.db.doc(`held/${RT.uid}/items/${id}`).set({key:rkey(a),rid:ridFor(rkey(a)),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at})}
       const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
-      dlg.close();toast(held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list}.`:a.pend?"Saved. Your rating will show once they're added.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
+      dlg.close();toast(held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list}.`:a.pend?"Saved. Only you can see them and your rating until we approve the addition.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
     finally{btn.disabled=false}
   };
@@ -2095,7 +2103,7 @@ function profileBody(a,rel){
    ${rels.length>1?`<div class="chips" style="margin-bottom:14px" role="group" aria-label="Show ratings from">${[[-1,"Everyone"],...rels.map(r=>[r,REL[r]])].map(([r,t])=>`<label><input type="radio" name="pf" value="${r}"${r===rel?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div>`:""}
    ${!st.n?`<p class="sub" style="margin:0">No ratings ${rel>=0?"from this group ":""}yet.</p>`:`
    ${st.n<3?``:""}
-   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">${st.n} rating${st.n===1?"":"s"}${st.n<3?" · early, averages settle at 3":""}</div></div>
+   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">${st.n} rating${st.n===1?"":"s"}${st.n<3?" so far":""}</div></div>
 </div>
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
@@ -2141,6 +2149,8 @@ function addCta(ctx,label){
   return`<button class="addcta" type="button" ${attr}><span class="plus" aria-hidden="true">+</span><span><b>${esc(label||"Add an administrator")}</b></span></button>`;
 }
 document.addEventListener("click",e=>{
+  const fx=e.target.closest("[data-fixs],[data-fixd]");
+  if(fx){e.preventDefault();e.stopPropagation();if(fx.dataset.fixs!=null){const s=schools[+fx.dataset.fixs];openFixPlace(s,s.d)}else openFixPlace(null,districts[+fx.dataset.fixd]);return}
   const b=e.target.closest("[data-add-s],[data-add-d],[data-add-r]");if(!b)return;
   e.preventDefault();e.stopPropagation();
   const role=b.dataset.addRole!=null?+b.dataset.addRole:null;
@@ -2186,6 +2196,22 @@ function openFix(a){
   };
   dlg.showModal();dlg.scrollTop=0;
 }
+// a school's or district's own details are wrong (name, town, closed): a short note for the owner
+function openFixPlace(s,d){
+  if(!needDb())return;
+  const dlg=$("addDlg"),place=s?s.name:d.name;
+  dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">What needs fixing?</h2><div class="sub">${esc(place)}${s?" · "+esc(d.name):""}</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody"><div class="fld"><label for="fpIn">Tell us what's wrong</label><textarea id="fpIn" maxlength="300" placeholder="e.g. The official name is Osage City USD 420, or this school closed in 2025"></textarea></div></div>
+  <div class="sfoot"><span class="err" id="fpErr" role="alert"></span><button type="submit" class="btn pri">Send</button></div></form>`;
+  const form=dlg.querySelector("form");form.querySelector("[data-x]").onclick=()=>dlg.close();
+  form.onsubmit=async e=>{e.preventDefault();const v=$("fpIn").value.replace(/\s+/g," ").trim().slice(0,300);
+    if(v.length<4){$("fpErr").textContent="Add a few words so we can fix it.";return}
+    const at=new Date().toISOString(),id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+    const item={kind:"note",name:place,role:-1,title:s?"School":"District",note:v,fips:d.fips,lid:d.id,nces:s?s.id:"",st:info(d.fips).st,where:place,dname:d.name,replaces:"",replacesName:"",how:-1,url:"",status:"pending",at,label:"School or district details"};
+    try{await RT.db.doc(`suggestions/${RT.uid}`).set({at});await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);dlg.close();toast("Thanks. We'll check it.")}
+    catch(err){$("fpErr").textContent=writeErr(err)}};
+  dlg.showModal();$("fpIn").focus();
+}
 function openAdd(ctx){
   if(!needDb())return;
   if(!ctx.s&&!ctx.d&&!ctx.replaces)return pickPlace(ctx);
@@ -2196,6 +2222,7 @@ function openAdd(ctx){
   dlg.innerHTML=`<form method="dialog" novalidate>
   <div class="shd"><div><h2 id="addTitle">${rep?"Suggest an update":"Add an administrator"}</h2><div class="sub">We review every addition before it appears on the site.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
   <div class="sbody">
+    <div id="adDup" class="where dupw" hidden></div>
     <div class="where"><b>${esc(s?s.name:d.name)}</b><div class="sub">${s?esc(d.name)+" · ":""}${esc((s?s.abbr:info(d.fips).st))}</div></div>
     ${here.length?`<div class="fld"><label for="adRep">Does this replace someone listed here?</label><select id="adRep"><option value="">No, this is someone new</option>${here.map(a=>`<option value="${a.i}"${rep===a?" selected":""}>${esc(a.name)} · ${esc(a.title||ROLES[a.role])} (has left or is wrong)</option>`).join("")}</select></div>`:""}
     <div class="fld"><label for="adName">Full name</label><input id="adName" autocomplete="off" maxlength="80" placeholder="First and last name" value="${esc(ctx.name||"")}"></div>
@@ -2206,7 +2233,6 @@ function openAdd(ctx){
     <div class="fld"><label for="adNote">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label><textarea id="adNote" maxlength="300"></textarea></div>
     ${s?"":`<p class="fine">Works for a co-op or shared service that covers several districts, like special education? Add them here and put the co-op's name in the title.</p>`}
     <p class="fine">Add school and district staff by their public role only. No students, and nothing private.</p>
-    <div id="adDup" class="where" hidden></div>
   </div>
   <div class="sfoot"><span class="err" id="adErr" role="alert"></span><button type="submit" class="btn pri">Send for review</button></div></form>`;
   const form=dlg.querySelector("form");
@@ -2230,7 +2256,7 @@ function openAdd(ctx){
         box.innerHTML=`<b>Is this ${esc(hit.name)}?</b><div class="sub">${hit.pend?"You already sent them for review":"Already listed"}: ${esc(hit.title||ROLES[hit.role])} · ${esc(hit.school?hit.school.name:d.name)}</div><div class="btns"><button type="button" class="btn go sm" data-duprate>Yes, rate ${esc(hit.name.split(" ")[0])}</button><button type="button" class="btn sm" data-dupok>No, someone else</button></div>`;
         box.querySelector("[data-duprate]").onclick=()=>{dlg.close();openRate(hit)};
         box.querySelector("[data-dupok]").onclick=()=>{form.dataset.dupok="1";box.hidden=true;form.requestSubmit()};
-        box.scrollIntoView({block:"nearest"});return}
+        dlg.scrollTop=0;box.querySelector("[data-duprate]").focus({preventScroll:true});return}
     }
     const item={kind:name?"add":"left",name,role:ADD_ROLES[ri][1],title:($("adTitle").value.trim()||ADD_ROLES[ri][2]).slice(0,80),how:+how.value,url:url.slice(0,300),note:$("adNote").value.trim().slice(0,300),
       fips:d.fips,lid:d.id,nces:s?s.id:"",st:s?s.abbr:info(d.fips).st,where:s?s.name:d.name,dname:d.name,replaces:repA?rkey(repA):"",replacesName:repA?repA.name:"",status:"pending",at:new Date().toISOString()};
@@ -2437,6 +2463,7 @@ function renderSchoolPage(){
   $("schoolPage").innerHTML=`${crumbs([["State",stName(s.st),"#"+s.abbr],...(s.name!==d.name?[["District",d.name,distHref(d)]]:[]),["School",s.name,""]])}
   <div class="dtop"><div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-s="${s.i}">+ Add an administrator</button></div></div>
+  <p class="fine" style="margin:6px 0 0"><button class="linkbtn" data-fixs="${s.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>
   <div class="drow">
     <section class="box supbox" aria-labelledby="slh"><h2 id="slh" style="font-size:20px;margin-bottom:4px">School leaders</h2>
       ${ppl.length?ppl.map(a=>leaderRow(a)).join(""):`<p class="sub">We don't have this school's leaders yet.</p>`}
@@ -2451,6 +2478,7 @@ function renderPersonPage(){
   <div class="dtop"><div><h1>${esc(a.name)}</h1>
     <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
+  ${mine?.pend?`<p class="where" style="margin-top:16px">Your stars are posted. Your comment is waiting for a quick review. <button class="linkbtn" data-rate="${a.i}">Edit it</button></p>`:""}
   ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · takes about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
     <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
   ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
@@ -2697,6 +2725,7 @@ function renderDistrictPage(){
   ${crumbs([["State",stName,"#"+st.st],["District",d.name,""]])}
   <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"} · ${everyone.length} administrator${everyone.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div>${ds.n>=3?`<div class="dsum"><span class="st" aria-hidden="true">★</span><b>${ds.o.toFixed(1)}</b><span>across ${ds.n.toLocaleString()} ratings of district leaders</span></div>`:""}</div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-d="${districts.indexOf(d)}">+ Add an administrator</button></div></div>
+  <p class="fine" style="margin:6px 0 0"><button class="linkbtn" data-fixd="${districts.indexOf(d)}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>
   <section class="box" style="margin-top:24px" aria-label="District leadership">
     <div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>
     ${sups.length?sups.map(supCard).join(`<hr class="dhr">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet. <button class="linkbtn" data-add-d="${districts.indexOf(d)}" data-add-role="0">Add the superintendent</button></p>`}
