@@ -34,7 +34,4 @@ jobs:
         run: |
           git config user.name "rma-states"
           git config user.email "actions@users.noreply.github.com"
-          git add rma.sqlite out/admins.json out/domains.json site/data
-          git diff --cached --quiet || git commit -m "state directories $(date -u +%F)"
-          git pull --rebase origin main
-          git push
+          bash save_results.sh "state directories $(date -u +%F)"   # merges with anything pushed meanwhile instead of failing
