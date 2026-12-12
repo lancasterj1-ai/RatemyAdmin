@@ -3,7 +3,8 @@
   python build_site_data.py out/admins.json site/data
 
 Inputs (in sources/): ccd_schools.csv.gz, ccd_districts.csv.gz (NCES Common Core of Data), us.json (map shapes).
-School positions are ZIP-code centers, spread a little where schools share a ZIP, until NCES geocodes are added.
+School positions come from NCES EDGE geocodes (sources/school_geo.csv.gz, made by fetch_geo.py);
+schools missing from that file fall back to their ZIP code's center, spread a little where they share one.
 """
 import collections, csv, gzip, json, math, re, sys
 from pathlib import Path
@@ -29,6 +30,13 @@ def cnorm(s):
 counties = collections.defaultdict(dict)
 for g in us["objects"]["counties"]["geometries"]:
     counties[g["id"][:2]][cnorm(g["properties"]["name"])] = g["id"]
+
+
+county_ids = {g["id"] for g in us["objects"]["counties"]["geometries"]}
+geo = {}
+if (SRC / "school_geo.csv.gz").exists():
+    for r in csv.DictReader(gzip.open(SRC / "school_geo.csv.gz", "rt")):
+        geo[r["nces"]] = (float(r["lat"]), float(r["lon"]), r["county"] if r["county"] in county_ids else "")
 
 
 def county_of(fips, zrec):
@@ -97,6 +105,12 @@ for st in sorted(schools):
     out_s, six, by_zip, later = [], {}, collections.defaultdict(list), []
     for r in sorted(schools[st], key=lambda r: r["name"]):
         z = zipinfo(r["zip"])
+        g = geo.get(r["nces"])
+        if g:                           # the school's real location
+            six["S" + r["nces"]] = len(out_s)
+            out_s.append([r["nces"], fix_chars(tc(r["name"])), d_index(r["leaid"]), tc(r["city"]),
+                          g[2] or (county_of(fips, z) if z else ""), g[0], g[1], tc(r["street"])])
+            continue
         if not z:
             later.append(r); continue
         six["S" + r["nces"]] = len(out_s)

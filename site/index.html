@@ -41,7 +41,9 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 .county-hit{fill:transparent;cursor:pointer}
 .county-hit:hover{fill:color-mix(in srgb,var(--blue) 8%,transparent)}
 .dist{fill:transparent;stroke:none;cursor:pointer}
-/* district areas are guesses drawn from school locations, so they stay invisible: click targets only */
+/* guessed district areas stay invisible (click targets only); real outlines show on hover and when chosen */
+.dist.real:hover{fill:color-mix(in srgb,var(--blue) 7%,transparent);stroke:var(--blue);stroke-width:1px;vector-effect:non-scaling-stroke}
+.dist-out{fill:color-mix(in srgb,var(--blue) 8%,transparent);stroke:var(--blue);stroke-width:2.5px;vector-effect:non-scaling-stroke;pointer-events:none}
 .county-sel{fill:color-mix(in srgb,var(--blue) 6%,transparent);stroke:var(--blue);stroke-width:2px;vector-effect:non-scaling-stroke;pointer-events:none}
 .dot{fill:var(--blue);fill-opacity:.8;stroke:var(--bg);stroke-width:.8px;vector-effect:non-scaling-stroke;pointer-events:none}.dot.pick{pointer-events:auto;cursor:pointer}
 .dot.dim{fill:var(--mute);fill-opacity:.18}
@@ -256,7 +258,7 @@ a.rsum{text-decoration:none}
 .detail h2{font-size:26px}
 .dhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-bottom:6px}
 .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px 28px;margin-top:14px}
-.group h3{font-size:15px;font-family:Inter,sans-serif;letter-spacing:0;font-weight:600;padding-bottom:6px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between}
+.group{margin-top:16px}.group h3{font-size:12px;font-family:Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--mute);margin-bottom:2px}
 .group h3 span{color:var(--mute);font-weight:500}
 .person{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
 .person b{font-weight:600}
@@ -1423,9 +1425,15 @@ const ROLES=["Superintendent","Central office","Principal","Assistant principal"
 const S={state:"",county:"",district:"",q:"",k:1,detail:null};
 let us,states,counties,index={states:{}},countyById={},stateById={};
 const schools=[],districts=[],admins=[],loaded={},loading={},off={};
-const path=d3.geoPath(),proj=d3.geoAlbersUsa().scale(1300).translate([487.5,305]);
+const path=d3.geoPath(),proj=d3.geoAlbersUsa().scale(1300).translate([487.5,305]),gpath=d3.geoPath(proj);  // us.json is pre-projected; district outlines are lon/lat
 const root=svg.append("g");
-const gStates=root.append("g"),gCountyHit=root.append("g"),gCounty=root.append("g"),gSel=root.append("g"),gDist=root.append("g"),gDots=root.append("g");
+const gStates=root.append("g"),gCountyHit=root.append("g"),gCounty=root.append("g"),gSel=root.append("g"),gDist=root.append("g"),gOut=root.append("g"),gDots=root.append("g");
+// real school district outlines (Census TIGER, by NCES district id), one file per state, loaded when a county is opened
+const geoCache={},geoReady={};
+function loadGeo(st){if(!(st in geoCache))geoCache[st]=d3.json(`geo/${encodeURIComponent(st)}.json`).then(t=>{const m=new Map();topojson.feature(t,t.objects.d).features.forEach(f=>{if(d3.geoArea(f)>2*Math.PI)rewind(f);m.set(String(f.id),f)});return geoReady[st]=m}).catch(()=>null);return geoCache[st]}
+// d3 wants outer rings clockwise; flip any shape that came out inside-out
+function rewind(f){const g=f.geometry,r=p=>p.forEach(x=>x.reverse());if(g.type==="Polygon")r(g.coordinates);else if(g.type==="MultiPolygon")g.coordinates.forEach(r)}
+const distOf=n=>districts.find(d=>d.name===n&&d.fips===S.state);
 const zoom=d3.zoom().scaleExtent([1,160]).on("zoom",e=>{root.attr("transform",e.transform);S.k=e.transform.k;restyle()});
 svg.call(zoom).on("dblclick.zoom",null);
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -1720,7 +1728,7 @@ function setState(id,zoomIt=true){endSearch();
   render();
   if(id&&!loaded[id])loadState(id).then(()=>{if(S.state===id)render()});
 }
-function clearDist(){gDist.selectAll("*").remove();$("di").innerHTML=`<option value="">All districts</option>`;$("di").disabled=true}
+function clearDist(){gDist.selectAll("*").remove();gOut.selectAll("*").remove();$("di").innerHTML=`<option value="">All districts</option>`;$("di").disabled=true}
 function setCounty(id,zoomIt=true){endSearch();
   const st=id.slice(0,2);
   if(!loaded[st])return loadState(st).then(()=>{if(S.state!==st)setState(st,false);setCounty(id,zoomIt)});
@@ -1738,6 +1746,11 @@ function setCounty(id,zoomIt=true){endSearch();
     gDist.attr("clip-path","url(#cclip)").selectAll("path.dist").data(names).join("path").attr("class","dist")
       .attr("d",n=>by.get(n).map(([,i])=>vor.renderCell(i)).join(""))
       .on("click",(e,n)=>{e.stopPropagation();setDistrict(n)}).append("title").text(n=>n);
+    // swap the guessed areas for real outlines once they load; smaller districts sit on top so they stay clickable
+    loadGeo(info(S.state).st).then(m=>{if(!m||S.county!==id)return;
+      gDist.selectAll("path.dist").each(function(n){const f=m.get(String(distOf(n)?.id));if(f){d3.select(this).attr("d",gpath(f)).classed("real",true).datum(n);this.__area=gpath.area(f)}});
+      const ps=gDist.selectAll("path.dist").nodes().sort((a,b)=>(b.__area||0)-(a.__area||0));ps.forEach(p=>p.parentNode.appendChild(p));
+      if(S.district)outline(S.district)});
     $("di").innerHTML=`<option value="">All districts (${names.length})</option>`+names.map(n=>`<option>${esc(n)}</option>`).join("");
     $("di").disabled=false;
   }
@@ -1748,12 +1761,18 @@ function setDistrict(n){endSearch();
   if(!n)return setCounty(S.county);
   S.district=n;closeCard();$("di").value=n;
   gDist.selectAll("path.dist").classed("sel",d=>d===n);
-  const m=matches(),xs=m.map(s=>s.x),ys=m.map(s=>s.y);
-  if(m.length){const x0=d3.min(xs),x1=d3.max(xs),y0=d3.min(ys),y1=d3.max(ys),e=Math.max(x1-x0,y1-y0,.05)*.6;
+  const m=matches(),xs=m.map(s=>s.x),ys=m.map(s=>s.y),f=outline(n);
+  if(f)zoomTo(gpath.bounds(f),.8);
+  else if(m.length){const x0=d3.min(xs),x1=d3.max(xs),y0=d3.min(ys),y1=d3.max(ys),e=Math.max(x1-x0,y1-y0,.05)*.6;
     zoomTo([[x0-e,y0-e],[x1+e,y1+e]],.8)}
   const d=districts.find(d=>d.name===n&&d.fips===S.state);
   if(d)showDetail({district:d});
   render();
+}
+function outline(n){
+  gOut.selectAll("*").remove();
+  const d=distOf(n),f=d&&geoReady[info(S.state)?.st]?.get(String(d.id));if(!f)return null;
+  gOut.append("path").attr("class","dist-out").attr("d",gpath(f));return f;
 }
 function closeCard(){document.querySelector(".card")?.remove();schools.forEach(s=>s.hl=false)}
 function openCard(s){
@@ -1763,14 +1782,13 @@ function openCard(s){
   const [px,py]=t.apply([s.x,s.y]);let x=ox+px*sc+14,y=oy+py*sc-20;
   const pr=s.people.filter(a=>a.role===2),n=s.people.length+s.d.people.length;
   const el=document.createElement("div");el.className="card";
-  el.innerHTML=`<button class="x" aria-label="Close">×</button><h3>${esc(s.name)}</h3><div class="sub">${esc(s.d.name)}<br>${esc(s.addr?s.addr+", ":"")}${esc(s.city)}, ${esc(s.abbr)}</div>${pr.length?pr.map(p=>`<div style="margin-top:8px"><b>${esc(p.name)}</b><div class="sub">${esc(p.title||"Principal")}</div></div>`).join(""):`<div class="sub" style="margin-top:8px">No principal on file yet</div>`}<div class="btns"><button class="btn pri" data-all>${n?`See all administrators (${n})`:"Suggest an administrator"}</button>${pr.length?`<button class="btn" data-rate>Rate the principal</button>`:""}</div>`;
+  el.innerHTML=`<button class="x" aria-label="Close">×</button><h3>${esc(s.name)}</h3><div class="sub">${esc(s.city)} · ${esc(s.d.name)}</div>${pr.length?`<div style="margin-top:10px">${pr.map(p=>`<b>${esc(p.name)}</b>`).join("<br>")}<div class="sub" style="font-size:13px">Principal</div></div>`:""}<div class="btns"><a class="btn pri" href="${esc(schoolHref(s))}">Open school</a>${pr.length?`<button class="btn" data-rate>Rate</button>`:""}</div>`;
   $("mapwrap").appendChild(el);
   const cw=el.offsetWidth,ch=el.offsetHeight;
   if(x+cw>wrap.width-8)x=Math.max(8,ox+px*sc-cw-14);
   el.style.left=Math.max(8,x)+"px";el.style.top=Math.min(Math.max(8,y),wrap.height-ch-8)+"px";
   el.onclick=e=>e.stopPropagation();
   el.querySelector(".x").onclick=()=>{closeCard();render()};
-  el.querySelector("[data-all]").onclick=()=>{showDetail({school:s});$("detail").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})};
   el.querySelector("[data-rate]")?.addEventListener("click",()=>openRate(pr[0]));
   render();
 }
@@ -1833,7 +1851,7 @@ function stats(list){
 function rsumHtml(a){
   if(!RT.ready)return"";
   const st=stats(entries(rkey(a)));
-  return st.n?`<button class="rsum" data-prof="${a.i}" aria-label="See ratings for ${esc(a.name)}: ${st.o.toFixed(1)} out of 5 from ${st.n}"><span class="st" aria-hidden="true">★</span>${st.o.toFixed(1)}<span>· ${st.n} rating${st.n===1?"":"s"}${st.again!==null?` · ${st.again}% would again`:""}</span></button>`
+  return st.n?`<button class="rsum" data-prof="${a.i}" aria-label="See ratings for ${esc(a.name)}: ${st.o.toFixed(1)} out of 5 from ${st.n}"><span class="st" aria-hidden="true">★</span>${st.o.toFixed(1)}<span>(${st.n})</span></button>`
     :`<span class="rsum none">No ratings yet</span>`;
 }
 function refreshRatings(){
@@ -1928,10 +1946,10 @@ function profileBody(a,rel){
   const shown=(RT.owner?all.filter(v=>rel<0||v.rel===rel):list).filter(v=>v.tx||v.hid).sort((x,y)=>(y.at||"").localeCompare(x.at||""));
   return`
    ${rels.length>1?`<div class="chips" style="margin-bottom:14px" role="group" aria-label="Show ratings from">${[[-1,"Everyone"],...rels.map(r=>[r,REL[r]])].map(([r,t])=>`<label><input type="radio" name="pf" value="${r}"${r===rel?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div>`:""}
-   ${!st.n?`<p class="sub" style="margin:0">No ratings ${rel>=0?"from this group ":""}yet. Ratings are anonymous to other visitors and take about 30 seconds.</p>`:`
-   ${st.n<3?`<div class="early">Early: based on ${st.n} rating${st.n===1?"":"s"}. Averages settle as more people rate.</div>`:""}
-   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">out of 5 · ${st.n} rating${st.n===1?"":"s"}</div></div>
-     ${st.again!==null?`<div class="kpi"><b>${st.again}%</b><span>would choose again (${st.agN})</span></div>`:""}</div>
+   ${!st.n?`<p class="sub" style="margin:0">No ratings ${rel>=0?"from this group ":""}yet.</p>`:`
+   ${st.n<3?``:""}
+   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">${st.n} rating${st.n===1?"":"s"}${st.n<3?" · early":""}</div></div>
+     ${st.again!==null?`<div class="kpi"><b>${st.again}%</b><span>would choose again</span></div>`:""}</div>
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
    ${st.tags.length?`<div class="sh3">What people say</div><div class="tagc">${st.tags.slice(0,8).map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
@@ -1967,7 +1985,7 @@ const HOW=["I work there","I'm a parent or student there","It's on the school or
 let ADDED=[];
 function addCta(ctx,label){
   const attr=ctx.s?`data-add-s="${ctx.s.i}"`:`data-add-d="${districts.indexOf(ctx.d)}"`;
-  return`<button class="addcta" type="button" ${attr}><span class="plus" aria-hidden="true">+</span><span><b>${esc(label||"Add an administrator")}</b><small>Know a principal, assistant principal or supervisor we're missing? Takes a minute.</small></span></button>`;
+  return`<button class="addcta" type="button" ${attr}><span class="plus" aria-hidden="true">+</span><span><b>${esc(label||"Add an administrator")}</b></span></button>`;
 }
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-add-s],[data-add-d],[data-add-r]");if(!b)return;
@@ -2144,7 +2162,7 @@ function renderPersonPage(){
     <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
   <section class="box pbody" style="margin-top:24px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>
-  <p class="fine" style="margin-top:14px">Ratings are the opinions of the people who posted them. Has ${esc(a.name.split(" ")[0])} left, or is something wrong? <button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit">Suggest an update</button></p>`;
+  <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit">Suggest a correction</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
 }
 function showOnMap(d,s){
@@ -2287,24 +2305,17 @@ $("claimForm").onsubmit=async e=>{
   catch(err){console.error(err);$("clErr").textContent=writeErr(err);b.disabled=false}
 };
 
-function personRow(a){
-  const link=a.url?` <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.host)}</a>`:"";
-  const src=a.src===0?`<span class="tag st">State directory</span>${link}`:a.src===2?`<span class="tag st">County directory</span>${link}`:a.src===3?`<span class="tag vis">Added by a visitor · reviewed</span>`:`<span class="tag web">School website</span>${link}`;
-  return`<div class="person"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="t">${esc(a.title||ROLES[a.role])}</div><div class="rline" data-rk="${esc(rkey(a))}" data-ai="${a.i}">${rsumHtml(a)}</div></div><button class="btn sm" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate"}</button><div class="src">${src}<span>· found ${esc(a.date)}</span><button class="fix" data-fix="${a.i}">Out of date? Suggest an update</button></div></div>`;
-}
-function groupHtml(title,list){return`<div class="group"><h3>${esc(title)} <span>${list.length}</span></h3>${list.map(personRow).join("")}</div>`}
-function byRole(list){const g=d3.group(list,a=>a.role);return ORDER.filter(r=>g.has(r)).map(r=>[r,g.get(r).sort((a,b)=>a.name.localeCompare(b.name))])}
 function showDetail(sel){
   S.detail=sel;const el=$("detail");
   if(!sel){el.hidden=true;el.innerHTML="";return}
-  const d=sel.school?sel.school.d:sel.district,sp=sel.school?sel.school.people:[];
-  const dp=d.people,hasSup=sp.concat(dp).some(a=>a.role===4);
-  const plural=r=>r===1?"Central office":r===3?"Assistant principals":ROLES[r]+"s";
-  el.innerHTML=`<div class="dhead"><div><h2>${sel.school?`<a class="plink" href="${esc(schoolHref(sel.school))}">${esc(sel.school.name)}</a>`:esc(d.name)}</h2><div class="sub">${sel.school?`${esc(d.name)} · ${esc(sel.school.city)}, ${esc(sel.school.abbr)}`:`${d.n} school${d.n===1?"":"s"}`}${d.web?` · <a href="${esc(/^https?:/i.test(d.web)?d.web:"https://"+d.web)}" target="_blank" rel="noopener" style="color:inherit">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div><div class="btns" style="margin:0"><a class="btn" href="${esc(distHref(d))}">District page</a><button class="btn" data-close>Close</button></div></div>
-  <div class="groups">${sel.school?(sp.length?byRole(sp).sort((a,b)=>[2,3,4].indexOf(a[0])-[2,3,4].indexOf(b[0])).map(([r,l])=>groupHtml(`${plural(r)} at this school`,l)).join(""):`<div class="group"><h3>At this school <span>0</span></h3><div class="empty">No one listed for this school yet.<button class="btn sm pri" data-add-s="${sel.school.i}">Add an administrator</button></div></div>`):""}
-  ${byRole(dp).map(([r,l])=>groupHtml(r>=2&&r<=3?`${plural(r)}, school not confirmed`:r===4?"District supervisors":r===0?"Superintendent":"District central office",l)).join("")}</div>
-  ${hasSup?"":`<div class="empty">We haven't found supervisors for ${esc(d.name)} yet. Know who leads a department here?<button class="btn sm" data-add-d="${districts.indexOf(d)}" data-add-role="4">Add a supervisor</button></div>`}
-  ${addCta(sel.school?{s:sel.school}:{d})}`;
+  const sc=sel.school,d=sc?sc.d:sel.district,ord=l=>l.slice().sort((a,b)=>ORDER.indexOf(a.role)-ORDER.indexOf(b.role)||a.name.localeCompare(b.name));
+  const isPrin=a=>a.role===2||a.role===3||/principal/i.test(a.title||"");
+  const sec=(h,l)=>l.length?`<div class="group"><h3>${esc(h)}</h3><div class="offgrid">${ord(l).map(a=>leaderRow(a)).join("")}</div></div>`:"";
+  const body=sc?(sc.people.length?sec("Administrators",sc.people):`<p class="sub" style="margin-top:12px">No one listed yet.</p>`)
+    :sec("District office",d.people.filter(a=>!isPrin(a)))+sec("Principals not yet matched to a school",d.people.filter(isPrin))||`<p class="sub" style="margin-top:12px">No one listed yet.</p>`;
+  el.innerHTML=`<div class="dhead"><div><h2>${esc(sc?sc.name:d.name)}</h2><div class="sub">${sc?`${esc(sc.city)}, ${esc(sc.abbr)} · ${esc(d.name)}`:`${d.n} school${d.n===1?"":"s"}`}</div></div><div class="btns" style="margin:0"><a class="btn pri" href="${esc(sc?schoolHref(sc):distHref(d))}">${sc?"School page":"District page"}</a><button class="btn" data-close>Close</button></div></div>
+  ${body}
+  <p style="margin:12px 0 0"><button class="linkbtn" ${sc?`data-add-s="${sc.i}"`:`data-add-d="${districts.indexOf(d)}"`}>+ Add someone</button></p>`;
   el.hidden=false;
   el.querySelector("[data-close]").onclick=()=>showDetail(null);
   watchDistrict(d);
@@ -2313,7 +2324,6 @@ $("detail").addEventListener("click",e=>{
   const rb=e.target.closest("[data-rate]"),pb=e.target.closest("[data-prof]");
   if(rb)openRate(admins[+rb.dataset.rate]);
   else if(pb)openProfile(admins[+pb.dataset.prof]);
-  else if(e.target.closest("[data-fix]"))openAdd({replaces:admins[+e.target.closest("[data-fix]").dataset.fix]});
 });
 
 Promise.all([d3.json("us.json"),d3.json("data/index.json")]).then(([u,idx])=>{
