@@ -180,7 +180,11 @@ header .logo{color:var(--ink);text-decoration:none}
 .lact .nr{font-size:13.5px;color:var(--mute);white-space:nowrap}
 .lact .btn.go{min-height:42px;padding:8px 18px;font-size:14.5px}
 .lnone{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14.5px;padding:10px 2px}
-.lmore{font-size:13.5px;font-weight:600;padding-left:4px}
+.schip .stx{flex:1}
+.crowd{display:flex;flex:none;padding-left:8px}
+.cav{width:34px;height:34px;margin-left:-6px;border-radius:99px;border:2px solid var(--bg);background:color-mix(in srgb,var(--blue) 12%,var(--bg));color:var(--blue);display:flex;align-items:center;justify-content:center;font:700 11.5px Inter,sans-serif}
+.cav.more{background:var(--blue);color:var(--onblue)}
+.schip:hover .cav{border-color:var(--bg)}
 @media(max-width:720px){.srow{grid-template-columns:minmax(0,1fr)}}.offbox{flex:1 1 300px}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
@@ -2645,11 +2649,11 @@ function renderDistrictPage(){
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
     ${sch.length?`<div class="srows">
       ${shown.map(({s,ps})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,4),others=s.people.filter(a=>!top.includes(a));return`<div class="srow">
-        <a class="schip" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><b>${esc(s.name)}</b><small>View school ›</small></span></a>
+        <a class="schip" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><b>${esc(s.name)}</b><small>View school ›</small></span>${others.length?`<span class="crowd" aria-label="${others.length} more ${others.length===1?"person":"people"} at this school">${others.slice(0,3).map(o=>`<span class="cav" aria-hidden="true">${esc(initials(o.name))}</span>`).join("")}${others.length>3?`<span class="cav more" aria-hidden="true">+${others.length-3}</span>`:""}</span>`:""}</a>
         <div class="leads">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="lcard"><a class="lmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}</small><em>View profile ›</em></span></a>
           <div class="lact">${pa.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(pa)}</button>`:`<span class="nr">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")
           :`<div class="lnone">Principal not listed yet <button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}
-          ${others.length?`<a class="lmore" href="${esc(schoolHref(s))}">+ ${others.length} more at this school</a>`:""}</div>
+</div>
       </div>`}).join("")}
     </div>
     ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div></div>`:""}
