@@ -86,6 +86,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 .person .acts{display:flex;gap:6px;align-items:center}
 dialog.sheet{width:min(560px,calc(100% - 24px));max-height:min(88vh,860px);padding:0;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0005}
 dialog.sheet::backdrop{background:#0007}
+dialog.sheet a{color:var(--blue)}
 .shd{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:18px 20px 12px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:1}
 .shd h2{font-size:20px;line-height:1.25}.shd .sub{font-size:13.5px;color:var(--mute);margin-top:2px}
 .sbody{padding:16px 20px 20px;overflow:auto}
@@ -244,6 +245,7 @@ button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
 .t thead th{background:var(--soft);font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 .t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
 .t tbody th{font-weight:600}.t tbody th small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.pill.pend{background:color-mix(in srgb,var(--gold) 22%,var(--bg));color:var(--ink)}
 .pill{font-size:12px;font-weight:600;color:var(--mute);background:var(--soft);border-radius:99px;padding:3px 9px;white-space:nowrap}
 .linkbtn{background:none;border:0;color:var(--blue);font:600 14px Inter,sans-serif;cursor:pointer;padding:4px 0;text-decoration:underline}
 .ahero{display:flex;flex-wrap:wrap;gap:32px;align-items:center;padding:28px 0 8px}
@@ -347,7 +349,7 @@ a.rsum{text-decoration:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review</button><a href="#" id="navSearch" hidden>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review</button><a href="#" id="navSearch" hidden><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
 
 <main id="vHome">
 <section class="hero" aria-label="Search">
@@ -1524,7 +1526,7 @@ function restyle(){
   gCounty.selectAll("path").attr("opacity",k>2.2?1:0);
   gDots.selectAll("circle").attr("r",d=>(d.hl?7:k<3?1.4:k<12?2.6:k<40?4.2:5.5)/k);
 }
-let tt;function toast(msg){document.querySelector(".toast")?.remove();const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);clearTimeout(tt);tt=setTimeout(()=>t.remove(),2800)}
+let tt;function toast(msg){document.querySelector(".toast")?.remove();const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.appendChild(t);clearTimeout(tt);tt=setTimeout(()=>t.remove(),Math.max(2800,String(msg).length*55))}
 
 // ---- loading one state's data on demand ----
 function loadState(id){
@@ -1544,7 +1546,7 @@ function loadState(id){
       a.text=`${name} ${title} ${ROLES[role]} ${a.school?a.school.name:""} ${a.d.name}`.toLowerCase();
       (a.school?a.school.people:a.d.people).push(a);admins.push(a)});
     for(let i=s0;i<schools.length;i++){const s=schools[i];s.text=`${s.name} ${s.d.name} ${s.city} ${s.people.map(a=>a.name).join(" ")}`.toLowerCase()}
-    loaded[id]=true;injectAdded(id);
+    loaded[id]=true;injectAdded(id);injectMine(id);
     gDots.selectAll("circle").data(schools.filter(s=>isFinite(s.x)),d=>d.i).join("circle").attr("class","dot").attr("cx",d=>d.x).attr("cy",d=>d.y)
       .on("click",(e,d)=>{e.stopPropagation();openCard(d)});
   }).catch(err=>{console.error(err);toast(`Couldn't load ${st.name}.`)}).finally(()=>{$("loading").hidden=true;delete loading[id]});
@@ -1632,7 +1634,7 @@ function smartSearch(q){
   if(terms.length&&terms.join("").length>=2){
     let acc=null;
     terms.forEach((t,ti)=>{
-      const typing=ti===terms.length-1&&!/\s$/.test(q),m=new Map();
+      const typing=(ti===terms.length-1&&!/\s$/.test(q))||t.length===1,m=new Map();
       for(const [id,c] of candidates(t,typing))for(const v of SE.post[id]){
         const doc=v>>>2,f=v&3,sc=f===2?c.s*.45:c.s+(f===1&&!c.fz?6:0),cur=m.get(doc);
         if(!cur||cur.s<sc)m.set(doc,{s:sc,fz:c.fz&&f!==2,nm:f!==2})}
@@ -1688,7 +1690,9 @@ function suggest(){
   const nameLike=r.terms.length>=2&&/^[a-z' .-]+$/i.test(r.terms.join(" "));
   const strongPerson=ppl.length&&!r.fuzzy&&r.peopleTop>=r.terms.length*80;
   const strongPlace=pl.length&&!r.fuzzy&&r.placesTop>=r.terms.length*80;
-  const addRow=nameLike&&!strongPerson&&!strongPlace?`<button type="button" class="sadd" data-addq="1"><span class="plus" aria-hidden="true">+</span><span><b>Can't find ${esc(titleName(r.terms.join(" ")))}?</b><small>Add them as an administrator. We review every addition.</small></span></button>`:"";
+  const mineHit=nameLike?MINE.find(m=>samePerson(m.name,r.terms.join(" "))):null;
+  const addRow=mineHit?`<button type="button" class="sadd" data-mineq="1"><span class="plus" aria-hidden="true">★</span><span><b>${esc(mineHit.name)}</b><small>You sent them for review · ${esc(mineHit.where||"")} · Rate them now</small></span></button>`
+    :nameLike&&!strongPerson&&!strongPlace?`<button type="button" class="sadd" data-addq="1"><span class="plus" aria-hidden="true">+</span><span><b>Can't find ${esc(titleName(r.terms.join(" ")))}?</b><small>Add them as an administrator. We review every addition.</small></span></button>`:"";
   box.innerHTML=(inSt?`<div class="shead fz">Showing results${esc(inSt)}</div>`:"")
     +(!sItems.length?`<div class="sempty">No matches for “${esc(toksDisplay(r))}”${esc(inSt)}.${addRow?"":" Try a last name, a school or a town."}</div>`
     :(r.fuzzy?`<div class="shead fz">No exact match for “${esc(q.trim())}”. Did you mean…</div>`:"")
@@ -1698,6 +1702,7 @@ function suggest(){
     +addRow
     +(sItems.length?`<button type="button" class="sall" data-all="1">See all results for “${esc(q.trim())}”</button>`:"");
   const all=box.querySelector("[data-all]");if(all)all.onmousedown=e=>{e.preventDefault();hideSugg();S.committed=true;clearTimeout(tm);render(true);$("q").blur();$("topResults").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})};
+  const mb=box.querySelector("[data-mineq]");if(mb)mb.onmousedown=e=>{e.preventDefault();hideSugg();loadState(mineHit.fips).then(()=>{injectMine(mineHit.fips);if(mineHit._a)openRate(mineHit._a)})};
   const ab=box.querySelector("[data-addq]");if(ab)ab.onmousedown=e=>{e.preventDefault();hideSugg();openAdd({name:titleName(r.terms.join(" "))})};
   box.hidden=false;$("q").setAttribute("aria-expanded","true");
 }
@@ -1914,7 +1919,7 @@ const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
     if(!db)return;
     RT.db=db;
     if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
-    RT.ready=true;loadAdded();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
+    RT.ready=true;loadAdded();loadMine();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
       const h=await RT.db.collection("held").get();let m=0;for(const x of h.docs){const it=await RT.db.collection(`held/${x.id}/items`).where("status","==","pending").get();m+=it.size}REVN.held=m;revCount()}catch(e){}}
     if(DP&&!$("vDistrict").hidden)watchDistrict(DP.d);
     else if(PP&&!$("vPerson").hidden)watchDistrict(PP.a.d);
@@ -2015,14 +2020,15 @@ async function openRate(a,pre){
   dlg.innerHTML=`<form method="dialog" novalidate>
   <div class="shd"><div><h2 id="rateTitle">${cur?"Edit your rating of":"Rate"} ${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
   <div class="sbody">
+    ${a.pend?`<div class="where">They'll appear on the site once we've checked the addition. Your rating is saved now and shows up with them.</div>`:""}
     <fieldset class="q"><legend>How do you know them?</legend><div class="chips">${REL.map((r,i)=>`<label><input type="radio" name="rel" value="${i}"${v.rel===i?" checked":""}><span>${esc(r)}</span></label>`).join("")}</div></fieldset>
     <fieldset class="q"><legend>Overall</legend>${starInputs("o",v.o,"Overall rating")}</fieldset>
-    <fieldset class="q"><legend>By area</legend>
+    <fieldset class="q"><legend>By area <span style="font-weight:400;color:var(--mute)">(optional)</span></legend>
       ${DIMS.map(([t,h],i)=>`<div class="dimrow"><b>${esc(t)}</b><small>${esc(h)}</small>${starInputs("d"+i,v.d[i],t,true)}</div>`).join("")}
     </fieldset>
     <fieldset class="q"><legend id="lenq">${esc(lenQuestion(v.rel))}</legend><div class="chips">${LEN.map((t,i)=>`<label><input type="radio" name="len" value="${i}"${v.len===i?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
     <div class="q"><label class="lab" for="cm">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label>
-      <div class="hint">Your own experience with their work. Leave out names of others, private matters and accusations. <a href="#guidelines" target="_blank">Guidelines</a></div>${cur?.pend?`<div class="hint" style="color:var(--blue)">Your last comment is waiting for review.</div>`:""}
+      <div class="hint">Your own experience with their work. Leave out names of others, private matters and accusations. <a href="#guidelines" target="_blank">Guidelines</a></div>${cur?.pend?`<div class="hint" style="color:var(--blue)">Your last comment is waiting for review. Edit it below and save to send the new version instead.</div>`:""}
       <textarea class="cm" id="cm" maxlength="500">${esc(v.tx)}</textarea><div class="count" id="cmn">${v.tx.length}/500</div></div>
     <div class="q"><label class="lab" for="yr">School year</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||thisYear())?" selected":""}>${y}</option>`).join("")}</select></div>
     <p class="fine">Ratings are anonymous to other visitors and are the opinions of the people who post them. One rating per person; you can edit or delete yours.</p>
@@ -2057,11 +2063,16 @@ async function openRate(a,pre){
       if(held){const id="c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),at=new Date().toISOString();
         await RT.db.doc(`held/${RT.uid}`).set({at});
         await RT.db.doc(`held/${RT.uid}/items/${id}`).set({key:rkey(a),rid:ridFor(rkey(a)),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at})}
-      dlg.close();toast(held?"Your stars are posted. Your comment will appear after a quick review.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
+      const why=held?mod.why.map(w=>w[1]):[],list=why.length>1?why.slice(0,-1).join(", ")+" or "+why[why.length-1]:why[0];
+      dlg.close();toast(held?`Your stars are posted. Your comment will appear after a quick review, because it may include ${list}.`:a.pend?"Saved. Your rating will show once they're added.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
     finally{btn.disabled=false}
   };
   dlg.showModal();dlg.scrollTop=0;form.querySelector("[data-x]").focus({preventScroll:true});
+  if(cur?.pend&&!cur.tx)(async()=>{try{   // bring back their held comment so they can fix it
+    const sn=await RT.db.collection(`held/${RT.uid}/items`).where("key","==",key).get();
+    const last=sn.docs.map(x=>x.data()).filter(x=>x.status==="pending").sort((p,q)=>String(q.at).localeCompare(String(p.at)))[0];
+    if(last&&typeof last.tx==="string"&&!$("cm").value){$("cm").value=last.tx.slice(0,500);$("cmn").textContent=$("cm").value.length+"/500"}}catch(e){}})();
 }
 function writeErr(e){
   return e?.code==="invalid_argument"?"You don't have permission to rate here. Ask the owner for Contributor access."
@@ -2084,7 +2095,7 @@ function profileBody(a,rel){
    ${rels.length>1?`<div class="chips" style="margin-bottom:14px" role="group" aria-label="Show ratings from">${[[-1,"Everyone"],...rels.map(r=>[r,REL[r]])].map(([r,t])=>`<label><input type="radio" name="pf" value="${r}"${r===rel?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div>`:""}
    ${!st.n?`<p class="sub" style="margin:0">No ratings ${rel>=0?"from this group ":""}yet.</p>`:`
    ${st.n<3?``:""}
-   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">${st.n} rating${st.n===1?"":"s"}${st.n<3?" · early":""}</div></div>
+   <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">${st.n} rating${st.n===1?"":"s"}${st.n<3?" · early, averages settle at 3":""}</div></div>
 </div>
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
@@ -2191,9 +2202,11 @@ function openAdd(ctx){
     <div class="fld"><label for="adRole">Role</label><select id="adRole">${ADD_ROLES.map((r,i)=>`<option value="${i}"${i===roleIdx?" selected":""}>${esc(r[0])}</option>`).join("")}</select></div>
     <div class="fld"><label for="adTitle">Exact title <span style="font-weight:400;color:var(--mute)">(optional)</span></label><input id="adTitle" maxlength="80" placeholder="e.g. Director of Special Education"></div>
     <fieldset class="q"><legend>How do you know?</legend><div class="chips">${HOW.map((h,i)=>`<label><input type="radio" name="adHow" value="${i}"><span>${esc(h)}</span></label>`).join("")}</div></fieldset>
-    <div class="fld"><label for="adUrl">Link where we can check it <span style="font-weight:400;color:var(--mute)">(optional, speeds up review)</span></label><input id="adUrl" type="url" inputmode="url" maxlength="300" placeholder="https://"></div>
+    <div class="fld"><label for="adUrl">Link where we can check it <span style="font-weight:400;color:var(--mute)">(optional, speeds up review)</span></label><input id="adUrl" type="url" inputmode="url" maxlength="300" placeholder="e.g. the school or district staff page"></div>
     <div class="fld"><label for="adNote">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label><textarea id="adNote" maxlength="300"></textarea></div>
+    ${s?"":`<p class="fine">Works for a co-op or shared service that covers several districts, like special education? Add them here and put the co-op's name in the title.</p>`}
     <p class="fine">Add school and district staff by their public role only. No students, and nothing private.</p>
+    <div id="adDup" class="where" hidden></div>
   </div>
   <div class="sfoot"><span class="err" id="adErr" role="alert"></span><button type="submit" class="btn pri">Send for review</button></div></form>`;
   const form=dlg.querySelector("form");
@@ -2202,12 +2215,23 @@ function openAdd(ctx){
   form.onsubmit=async e=>{
     e.preventDefault();
     const name=$("adName").value.replace(/\s+/g," ").trim(),repSel=$("adRep")?$("adRep").value:"",ri=+$("adRole").value;
-    const how=form.querySelector("input[name=adHow]:checked"),url=$("adUrl").value.trim();
+    const how=form.querySelector("input[name=adHow]:checked");let url=$("adUrl").value.trim();
+    if(url&&!/^https?:\/\//i.test(url))url="https://"+url.replace(/^\/+/,"");
     if(!name&&!repSel){$("adErr").textContent="Add the person's name.";return}
     if(name&&(!/\s/.test(name)||name.length<4)){$("adErr").textContent="Use a first and last name.";return}
     if(!how){$("adErr").textContent="Choose how you know.";return}
-    if(url&&!/^https:\/\/[^\s]+\.[^\s]+/i.test(url)){$("adErr").textContent="Links need to start with https://";return}
+    if(url&&!/^https?:\/\/[^\s.]+\.[^\s]+/i.test(url)){$("adErr").textContent="That link doesn't look complete. Paste the whole web address.";return}
     const repA=repSel?admins[+repSel]:null;
+    // already on the site under this name, a nickname or a near spelling? offer to rate them instead
+    if(name&&!form.dataset.dupok){
+      const pool=[...d.people,...schools.filter(x=>x.d===d).flatMap(x=>x.people)].filter(a=>a!==repA&&!a.gone);
+      const hit=pool.find(a=>samePerson(a.name,name));
+      if(hit){const box=$("adDup");box.hidden=false;
+        box.innerHTML=`<b>Is this ${esc(hit.name)}?</b><div class="sub">${hit.pend?"You already sent them for review":"Already listed"}: ${esc(hit.title||ROLES[hit.role])} · ${esc(hit.school?hit.school.name:d.name)}</div><div class="btns"><button type="button" class="btn go sm" data-duprate>Yes, rate ${esc(hit.name.split(" ")[0])}</button><button type="button" class="btn sm" data-dupok>No, someone else</button></div>`;
+        box.querySelector("[data-duprate]").onclick=()=>{dlg.close();openRate(hit)};
+        box.querySelector("[data-dupok]").onclick=()=>{form.dataset.dupok="1";box.hidden=true;form.requestSubmit()};
+        box.scrollIntoView({block:"nearest"});return}
+    }
     const item={kind:name?"add":"left",name,role:ADD_ROLES[ri][1],title:($("adTitle").value.trim()||ADD_ROLES[ri][2]).slice(0,80),how:+how.value,url:url.slice(0,300),note:$("adNote").value.trim().slice(0,300),
       fips:d.fips,lid:d.id,nces:s?s.id:"",st:s?s.abbr:info(d.fips).st,where:s?s.name:d.name,dname:d.name,replaces:repA?rkey(repA):"",replacesName:repA?repA.name:"",status:"pending",at:new Date().toISOString()};
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("adErr").textContent="";
@@ -2215,7 +2239,10 @@ function openAdd(ctx){
       const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
       await RT.db.doc(`suggestions/${RT.uid}`).set({at:item.at});
       await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
-      dlg.close();toast("Thanks. We'll review it and add it to the site.");
+      dlg.close();
+      if(item.kind==="add"){const r={id,...item};MINE.push(r);injectMine(item.fips);refreshAll();
+        if(r._a&&r._a.pend){openRate(r._a);toast("Sent for review. You can rate them now.")}else toast("Thanks. We'll review it and add it to the site.")}
+      else toast("Thanks. We'll review it and add it to the site.");
     }catch(err){console.error(err);$("adErr").textContent=writeErr(err)}finally{btn.disabled=false}
   };
   dlg.showModal();dlg.scrollTop=0;$("adName").focus({preventScroll:true});
@@ -2241,6 +2268,38 @@ function pickPlace(ctx){
   dlg.showModal();$("pkQ").focus();
 }
 // approved additions are public; read them once and fold them into every state as it loads
+// the same person under a nickname, a short form or a one-letter slip ("Mike"/"Michael", "Eull"/"Euell", "Giuer"/"Guier")
+function samePerson(x,y){
+  const p=s=>normS(s).split(" ").filter(w=>w.length>1&&!/^(jr|sr|ii|iii|iv|dr|mr|mrs|ms|miss)$/.test(w));
+  const a=p(x),b=p(y);if(a.length<2||b.length<2)return false;
+  const f1=a[0],l1=a[a.length-1],f2=b[0],l2=b[b.length-1],nk=SE.nick||new Map();
+  if(!(f1===f2||nk.get(f1)?.has(f2)||(Math.min(f1.length,f2.length)>=3&&(f1.startsWith(f2)||f2.startsWith(f1)))))return false;
+  if(l1===l2)return true;
+  if(Math.min(l1.length,l2.length)<4||Math.abs(l1.length-l2.length)>1)return false;
+  let i=0;while(i<Math.min(l1.length,l2.length)&&l1[i]===l2[i])i++;
+  if(l1.slice(i+1)===l2.slice(i+1)||l1.slice(i+1)===l2.slice(i)||l1.slice(i)===l2.slice(i+1))return true;
+  return l1.length===l2.length&&l1[i]===l2[i+1]&&l1[i+1]===l2[i]&&l1.slice(i+2)===l2.slice(i+2);   // two letters swapped
+}
+// additions this visitor sent that are still waiting: shown to them alone, marked "Pending review", and rateable now
+let MINE=[];
+async function loadMine(){
+  try{if(!RT.uid)return;const sn=await RT.db.collection(`suggestions/${RT.uid}/items`).get();
+    MINE=sn.docs.map(x=>({id:x.id,...x.data()})).filter(r=>r&&r.kind==="add"&&r.status==="pending"&&typeof r.name==="string"&&r.name&&typeof r.fips==="string"&&typeof r.lid==="string");
+    Object.keys(loaded).forEach(injectMine);refreshAll();
+  }catch(e){console.error(e)}
+}
+function injectMine(fips){
+  if(!loaded[fips])return;
+  MINE.filter(r=>r.fips===fips&&!r._in).forEach(r=>{
+    r._in=true;const d=districts.find(x=>x.fips===fips&&x.id===r.lid);if(!d)return;
+    const s=r.nces?schools.find(x=>x.st===fips&&x.id===r.nces)||null:null,list=s&&isFinite(s.x)?s.people:d.people;
+    const there=list.find(a=>samePerson(a.name,r.name));if(there){r._a=there;return}   // already on the site
+    const role=Number.isInteger(r.role)&&r.role>=0&&r.role<=4?r.role:2;
+    const a={i:admins.length,name:r.name.slice(0,80),title:typeof r.title==="string"?r.title.slice(0,80):ROLES[role],role,school:s&&isFinite(s.x)?s:null,d,src:4,url:"",host:"",date:"",abbr:info(fips).st,pend:true};
+    a.text=`${a.name} ${a.title} ${ROLES[role]} ${s?s.name:""} ${d.name}`.toLowerCase();
+    list.push(a);admins.push(a);r._a=a;
+  });
+}
 async function loadAdded(){
   try{const snap=await RT.db.collection("added").get();
     ADDED=snap.docs.map(x=>({id:x.id,...x.data()})).filter(r=>typeof r.fips==="string"&&typeof r.lid==="string");
@@ -2369,7 +2428,7 @@ function openPersonPage(fips,key){
 }
 function leaderRow(a,here){
   const ps=personStats([a]);
-  return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a>${a===here?` <span class="pill">This profile</span>`:""}<div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<a class="rsum" href="${esc(personHref(a))}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></a>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`;
+  return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a>${a===here?` <span class="pill">This profile</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}<div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<a class="rsum" href="${esc(personHref(a))}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></a>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`;
 }
 function renderSchoolPage(){
   if(!SP||$("vSchool").hidden)return;
@@ -2390,9 +2449,9 @@ function renderPersonPage(){
   const a=PP.a,d=a.d,s=a.school,mine=myEntry(a);
   $("personPage").innerHTML=`${crumbs([["State",stName(d.fips),"#"+a.abbr],["District",d.name,distHref(d)],...(s&&s.name!==d.name?[["School",s.name,schoolHref(s)]]:[]),[ROLES[a.role],a.name,""]])}
   <div class="dtop"><div><h1>${esc(a.name)}</h1>
-    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}</div></div>
+    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}${a.pend?` <span class="pill pend">Pending review</span>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
-  ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
+  ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Anonymous · takes about 30 seconds</span><br><button type="button" class="go">Rate ${esc(a.name.split(" ")[0])} →</button></div>
     <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
   ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
   <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
@@ -2574,9 +2633,10 @@ function openPage(k){
       f.innerHTML=`<h2>Thanks${name?", "+esc(name.split(" ")[0]):""}.</h2><p class="sub">We got your message and will reply to ${esc(email)}.</p>`}
     catch(err){console.error(err);$("ctErr").textContent=writeErr(err);b.disabled=false}};
 }
+document.addEventListener("click",e=>{if(e.target.closest("#navSearch"))setTimeout(()=>{$("q").focus();window.scrollTo(0,0)},80)});
 function showView(id){
   ["vHome","vDistrict","vSchool","vPerson","vAdmins","vPage"].forEach(v=>$(v).hidden=v!==id);
-  $("navSearch").toggleAttribute("aria-current",id==="vHome");if(id==="vHome")$("navSearch").setAttribute("aria-current","page");
+  $("navSearch").hidden=id==="vHome";
   $("navAdmins").toggleAttribute("aria-current",id==="vAdmins");if(id==="vAdmins")$("navAdmins").setAttribute("aria-current","page");
   hideSugg();closeCard();
 }
@@ -2607,13 +2667,13 @@ function openDistrictPage(fips,lid){
 }
 const fmt1=x=>x==null?"–":x.toFixed(1);
 function personStats(list){return stats(list.flatMap(a=>entries(rkey(a))))}
-function ratingCell(st){return st.n>=3?`<b><span style="color:var(--star)">★</span> ${st.o.toFixed(1)}</b> <span class="sub">(${st.n})</span>`:st.n?`<span class="pill">Early · ${st.n}</span>`:`<span class="sub">–</span>`}
+function ratingCell(st){return st.n>=3?`<b><span style="color:var(--star)">★</span> ${st.o.toFixed(1)}</b> <span class="sub">(${st.n})</span>`:st.n?`<span class="pill" title="Fewer than 3 ratings so far">${st.n} rating${st.n===1?"":"s"} so far</span>`:`<span class="sub">–</span>`}
 function renderDistrictPage(){
   if(!DP||$("vDistrict").hidden)return;
   const d=DP.d,st=info(d.fips),stName=stateById[d.fips]?.properties.name||st.name;
   const sch=schools.filter(s=>s.d===d).sort((a,b)=>a.name.localeCompare(b.name));
   const cities=d3.rollups(sch,v=>v.length,s=>s.city).sort((a,b)=>b[1]-a[1]);
-  const city=cities[0]?.[0]||"";
+  const city=(cities.find(c=>c[0]&&normS(d.name).includes(normS(c[0])))||cities[0])?.[0]||"";   // "Richardson ISD" is in Richardson, even if most schools mail from Dallas
   const r0=d.people.filter(a=>a.role===0),main=r0.filter(a=>!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
   const sups=main.length?main:r0.slice(0,1),isPrin=a=>a.role===2||a.role===3||/principal/i.test(a.title||"");
   const rest=d.people.filter(a=>!sups.includes(a)),loose=rest.filter(isPrin).sort((a,b)=>a.name.localeCompare(b.name));
@@ -2625,7 +2685,7 @@ function renderDistrictPage(){
   const web=d.web?(/^https?:/i.test(d.web)?d.web:"https://"+d.web):"";
   const supCard=a=>{const ps=personStats([a]),top=ps.tags.slice(0,3);
     return`<div class="suphead"><div><h2><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a></h2>${(a.title||"").toLowerCase()!=="superintendent"?`<div class="sub">${esc(a.title)}</div>`:""}</div>
-      <div class="supnum">${ps.n?`<div><div class="n"><span style="color:var(--star)">★</span> ${ps.o.toFixed(1)}</div><small>${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" · Early":""}</small></div>`:`<small style="margin:0">No ratings yet</small>`}${false?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
+      <div class="supnum">${ps.n?`<div><div class="n"><span style="color:var(--star)">★</span> ${ps.o.toFixed(1)}</div><small>${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" so far":""}</small></div>`:`<small style="margin:0">No ratings yet</small>`}${false?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
       ${ps.n?`<div class="minibars">${ps.dims.map((x,i)=>`<div><div><span>${esc(DIMS[i][0])}</span><b>${fmt1(x.avg)}</b></div><i><em style="width:${x.avg?x.avg/5*100:0}%"></em></i></div>`).join("")}</div>`:""}
       <div class="btns" style="margin-top:16px">${ps.n?`<button class="btn" data-prof="${a.i}">${ps.n===1?"See the rating":`See all ${ps.n} ratings`}</button>`:""}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])} →</button></div>`};
   const rows=sch.map(s=>{const pr=s.people.filter(a=>a.role===2),lead=pr.length?pr:s.people.filter(a=>a.role===3).slice(0,1);const ps=personStats(lead);return{s,lead,ps}});
@@ -2651,7 +2711,7 @@ function renderDistrictPage(){
     <div class="sblocks">
       ${shown.map(({s})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,6),others=s.people.filter(a=>!top.includes(a)),sp=personStats(s.people);return`<div class="sblock">
         <a class="sbar" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><span class="sname"><b>${esc(s.name)}</b>${sp.n>=3?`<span class="savg" aria-label="School average ${sp.o.toFixed(1)} out of 5 from ${sp.n} ratings"><span class="st" aria-hidden="true">★</span>${sp.o.toFixed(1)}<span class="cnt">· ${sp.n} ratings</span></span>`:""}</span><small>View school ›</small></span>${others.length?`<span class="crowd" aria-label="${others.length} more ${others.length===1?"person":"people"} at this school">${others.slice(0,3).map(o=>`<span class="cav" aria-hidden="true">${esc(initials(o.name))}</span>`).join("")}${others.length>3?`<span class="cav more" aria-hidden="true">+${others.length-3}</span>`:""}</span>`:""}</a>
-        <div class="tiles">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="tile"><a class="tmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}</small><em>View profile ›</em></span></a>
+        <div class="tiles">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="tile"><a class="tmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}${a.pend?` <span class="pill pend">Pending review</span>`:""}</small><em>View profile ›</em></span></a>
           <div class="tact">${pa.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(pa)}</button>`:`<span class="nr">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")
           :`<div class="tile tnone"><span>Principal not listed yet</span><button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}</div>
       </div>`}).join("")}

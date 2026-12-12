@@ -56,6 +56,22 @@ def tc(s):
     return re.sub(r"(?<=[a-z])'S\b", "'s", re.sub(r"\bMc([a-z])", lambda m: "Mc" + m.group(1).upper(), t))
 
 
+SCHOOL_ABBR = [   # state files abbreviate: "Mohawk El", "Berkner H S", "Bainbridge El Sch", "Apollo J H"
+    (r"\bSr\.? H\.? ?S\.?$", "Senior High School"), (r"\bJr\.? H\.? ?S\.?$", "Junior High School"),
+    (r"\bH\.? ?S\.?$", "High School"), (r"\bJ\.? ?H\.? ?S\.?$", "Junior High School"), (r"\bJ\.? ?H\.?$", "Junior High"),
+    (r"\bM\.? ?S\.?$", "Middle School"), (r"\bSr\.? High\b", "Senior High"), (r"\bJr\.? High\b", "Junior High"),
+    (r"\bEl\b(?=\s*$|\s+Sch(ool)?\b|\s*[-/(])", "Elementary"), (r"\bElem\b\.?", "Elementary"),
+    (r"\bSch\b\.?", "School"), (r"\bCtr\b\.?", "Center"), (r"\bAcad\b\.?", "Academy"), (r"\bInt\b\.?(?=\s*$)", "Intermediate"),
+    (r"\bMid\b\.?(?=\s*$|\s+Sch)", "Middle"), (r"\bLrng\b\.?|\bLrn\b\.?", "Learning"), (r"\bAlt\b\.?", "Alternative"),
+]
+SCHOOL_ABBR += [(r"\bJ\.?H\.?S\.?$", "Junior High School"), (r"\bE\.? ?S\.?$", "Elementary School"), (r"\bH\.?S\.?$", "High School"), (r"\bM\.?S\.?$", "Middle School")]
+_ABBR = [(re.compile(rx, re.I if rx.endswith("$") else 0), full) for rx, full in SCHOOL_ABBR]
+def expand_school(n):
+    for rx, full in _ABBR:
+        n = rx.sub(full, n)
+    return " ".join(n.split())
+
+
 def fix_chars(t):
     t = re.sub(r"(?<=[a-z])�(?=[a-z])", "ñ", t or "")
     return " ".join(t.replace("�", " ").split())
@@ -108,14 +124,14 @@ for st in sorted(schools):
         g = geo.get(r["nces"])
         if g:                           # the school's real location
             six["S" + r["nces"]] = len(out_s)
-            out_s.append([r["nces"], fix_chars(tc(r["name"])), d_index(r["leaid"]), tc(r["city"]),
+            out_s.append([r["nces"], expand_school(fix_chars(tc(r["name"]))), d_index(r["leaid"]), tc(r["city"]),
                           g[2] or (county_of(fips, z) if z else ""), g[0], g[1], tc(r["street"])])
             continue
         if not z:
             later.append(r); continue
         six["S" + r["nces"]] = len(out_s)
         by_zip[z["zip_code"]].append(len(out_s))
-        out_s.append([r["nces"], fix_chars(tc(r["name"])), d_index(r["leaid"]), tc(r["city"]), county_of(fips, z),
+        out_s.append([r["nces"], expand_school(fix_chars(tc(r["name"]))), d_index(r["leaid"]), tc(r["city"]), county_of(fips, z),
                       float(z["lat"]), float(z["long"]), tc(r["street"])])
     for r in later:                     # no usable ZIP: place at the district's other schools
         sib = [s for s in out_s if s[2] == dix.get(r["leaid"])]
@@ -123,7 +139,7 @@ for st in sorted(schools):
             continue
         six["S" + r["nces"]] = len(out_s)
         by_zip["d" + r["leaid"]].append(len(out_s))
-        out_s.append([r["nces"], fix_chars(tc(r["name"])), dix[r["leaid"]], tc(r["city"]),
+        out_s.append([r["nces"], expand_school(fix_chars(tc(r["name"]))), dix[r["leaid"]], tc(r["city"]),
                       collections.Counter(s[4] for s in sib).most_common(1)[0][0],
                       sum(s[5] for s in sib) / len(sib), sum(s[6] for s in sib) / len(sib), tc(r["street"])])
     for ids in by_zip.values():         # spread schools that share a ZIP on a small spiral
