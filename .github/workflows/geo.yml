@@ -18,13 +18,13 @@ jobs:
         with: {python-version: "3.12"}
       - uses: actions/setup-node@v5
         with: {node-version: "22"}
-      - run: npm install -g mapshaper@0.6 && pip install pyshp
+      - run: npm install -g mapshaper@0.6 && pip install pyshp openpyxl
       - run: python fetch_geo.py | tee geo-report.txt
       - name: save results
         run: |
           git config user.name "rma-geo"
           git config user.email "actions@users.noreply.github.com"
-          git add sources/school_geo.csv.gz site/geo   # the next crawl rebuilds site/data with these locations
+          git add -A site/geo; [ -f sources/school_geo.csv.gz ] && git add sources/school_geo.csv.gz   # the next crawl rebuilds site/data with these locations
           git diff --cached --quiet || git commit -m "school locations and district outlines $(date -u +%F)"
           git pull --rebase origin main
           git push

@@ -26,27 +26,64 @@ def get(url):
         return r.read()
 
 
+def members(z):
+    """Every file in a zip, opening zips inside zips: [(name, bytes)]."""
+    out = []
+    for n in z.namelist():
+        b = z.read(n)
+        if n.lower().endswith(".zip"):
+            out += members(zipfile.ZipFile(io.BytesIO(b)))
+        else:
+            out.append((n, b))
+    return out
+
+
+def rows_from(files):
+    """Rows as dicts from whatever the EDGE zip holds: a shapefile's .dbf, a CSV/TXT, or an .xlsx."""
+    by = {n.lower(): b for n, b in files}
+    for n, b in by.items():
+        if n.endswith(".dbf"):
+            rd = shapefile.Reader(dbf=io.BytesIO(b))
+            f = [x[0] for x in rd.fields[1:]]
+            return (dict(zip(f, rec)) for rec in rd.iterRecords())
+    for n, b in by.items():
+        if n.endswith((".csv", ".txt")) and b"NCESSCH" in b[:4000].upper():
+            text = b.decode("utf-8-sig", "replace")
+            dial = csv.Sniffer().sniff(text[:4000], delimiters=",|\t")
+            return csv.DictReader(io.StringIO(text), dialect=dial)
+    for n, b in by.items():
+        if n.endswith(".xlsx"):
+            import openpyxl
+            ws = openpyxl.load_workbook(io.BytesIO(b), read_only=True).active
+            it = ws.iter_rows(values_only=True)
+            head = [str(h or "") for h in next(it)]
+            return (dict(zip(head, r)) for r in it)
+    return None
+
+
 def schools():
     for url in EDGE:
         try:
-            z = zipfile.ZipFile(io.BytesIO(get(url)))
+            files = members(zipfile.ZipFile(io.BytesIO(get(url))))
         except Exception as e:
             print("skip", url, e); continue
-        dbf = next(n for n in z.namelist() if n.lower().endswith(".dbf"))
-        rd = shapefile.Reader(dbf=io.BytesIO(z.read(dbf)))
-        f = [x[0] for x in rd.fields[1:]]
-        i = {k: f.index(k) for k in ("NCESSCH", "LAT", "LON", "CNTY")}
+        print("files in", url, [n for n, _ in files])
+        rows = rows_from(files)
+        if rows is None:
+            print("no table found in", url); continue
         n = 0
         with gzip.open(SRC / "school_geo.csv.gz", "wt", newline="") as out:
             w = csv.writer(out); w.writerow(["nces", "lat", "lon", "county"])
-            for rec in rd.iterRecords():
+            for r in rows:
+                r = {str(k).upper(): v for k, v in r.items()}
                 try:
-                    w.writerow([rec[i["NCESSCH"]], round(float(rec[i["LAT"]]), 5), round(float(rec[i["LON"]]), 5), rec[i["CNTY"]]]); n += 1
-                except (TypeError, ValueError):
+                    w.writerow([str(r["NCESSCH"]).strip(), round(float(r["LAT"]), 5), round(float(r["LON"]), 5), str(r.get("CNTY") or "").strip()]); n += 1
+                except (KeyError, TypeError, ValueError):
                     pass
         print(f"school locations: {n} from {url}")
-        return
-    sys.exit("no school location file could be downloaded")
+        if n:
+            return
+    print("WARNING: no school location file could be read; keeping ZIP-code positions")
 
 
 def districts():
