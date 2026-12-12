@@ -34,11 +34,14 @@ def db():
         role text, email_domain text, source_url text, found_at real,
         unique(org_id, name, role));
     create table if not exists pages(url text primary key, org_id text, fetched_at real, status int);
+    create index if not exists orgs_district on orgs(district_id, kind);
     """)
-    try:
-        con.execute("alter table admins add column source text default 'scrape'")
-    except sqlite3.OperationalError:
-        pass
+    for sql in ("alter table admins add column source text default 'scrape'",
+                "alter table orgs add column sup_at real"):   # when the supervisor pass last visited a district
+        try:
+            con.execute(sql)
+        except sqlite3.OperationalError:
+            pass
     return con
 
 # ---------- step 1: NCES CCD ----------
@@ -186,7 +189,15 @@ GUESS_PATHS = ["/administration", "/staff", "/staff-directory", "/district/admin
                "/about/administration", "/our-district/administration", "/departments/administration",
                "/leadership", "/about-us/administration", "/apps/staff/"]
 
-def candidate_links(html, base, limit=6):
+# the supervisor pass looks for department and curriculum pages instead of the front office
+SUP_LINK = re.compile(r"\b(departments?|curriculum|instruction|academics|programs|fine arts|performing arts|athletics|"
+                      r"guidance|counseling|special services|student services|pupil services|bilingual|esl|ell|"
+                      r"gifted|world languages|stem|administration|administrators|central office|staff directory|directory)\b", re.I)
+SUP_HREF = re.compile(r"(department|curriculum|instruction|academic|program|arts|athletic|guidance|counsel|services|admin|directory|staff)", re.I)
+SUP_PATHS = ["/departments", "/curriculum", "/curriculum-instruction", "/curriculum-and-instruction", "/academics",
+             "/district/departments", "/our-district/departments", "/administration", "/staff-directory", "/athletics"]
+
+def candidate_links(html, base, limit=6, sup=False):
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(html, "html.parser")
     site = site_key(urllib.parse.urlparse(base).netloc)
@@ -199,7 +210,8 @@ def candidate_links(html, base, limit=6):
                 continue
         except ValueError:
             continue
-        score = (2 if STAFF_LINK.search(txt) else 0) + (1 if STAFF_HREF.search(href) else 0)
+        lk, hr = (SUP_LINK, SUP_HREF) if sup else (STAFF_LINK, STAFF_HREF)
+        score = (2 if lk.search(txt) else 0) + (1 if hr.search(href) else 0)
         if score:
             links.append((score, href))
     links.sort(key=lambda x: -x[0])
@@ -210,8 +222,9 @@ def candidate_links(html, base, limit=6):
     return uniq[:limit]
 
 class Crawler:
-    def __init__(self, con, concurrency, per_host_delay, browser=False):
+    def __init__(self, con, concurrency, per_host_delay, browser=False, sup=False):
         import httpx
+        self.sup = sup
         self.con, self.sem = con, asyncio.Semaphore(concurrency)
         self.delay, self.last = per_host_delay, defaultdict(float)
         self.robots = {}
@@ -297,7 +310,10 @@ class Crawler:
             return await self._org(oid, url)
         except Exception as e:   # a bad site is recorded and skipped, never fatal
             print(f"  skipped org {oid}: {type(e).__name__}: {str(e)[:120]}", flush=True)
-            self.con.execute("update orgs set crawled_at=?, status='error' where id=?", (time.time(), oid))
+            if self.sup:
+                self.con.execute("update orgs set sup_at=? where id=?", (time.time(), oid))
+            else:
+                self.con.execute("update orgs set crawled_at=?, status='error' where id=?", (time.time(), oid))
             self.con.commit()
             return 0
 
@@ -307,26 +323,31 @@ class Crawler:
             home, base = await self.home(url, oid)
             if home:
                 pages = [(base, home)]
-                links = candidate_links(home, base)
+                cap = 12 if self.sup else 8
+                links = candidate_links(home, base, limit=8 if self.sup else 6, sup=self.sup)
                 if len(links) < 2:   # menu built by JavaScript or hidden: try the usual addresses
                     root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlparse(base))
-                    links += [root + g for g in GUESS_PATHS]
+                    links += [root + g for g in (SUP_PATHS if self.sup else GUESS_PATHS)]
                 fetched = 0
                 for link in links:
-                    if fetched >= 8:
+                    if fetched >= cap:
                         break
                     h, final = await self.get(link, oid)
                     if h:
                         fetched += 1
                         pages.append((final, h))
-                        for sub in candidate_links(h, final, limit=3):   # one level deeper: Administration -> Staff
-                            if sub not in links and fetched < 8 and "admin" in sub.lower():
+                        for sub in candidate_links(h, final, limit=4 if self.sup else 3, sup=self.sup):   # one level deeper: Administration -> Staff
+                            if sub not in links and fetched < cap and (self.sup or "admin" in sub.lower()):
                                 links.append(sub)
                 for purl, h in pages:
                     for name, title, role, dom in extract_people(h, purl):
                         self.con.execute("insert or ignore into admins(org_id,name,title,role,email_domain,source_url,found_at) values(?,?,?,?,?,?,?)",
                                          (oid, name, title, role, dom, purl, time.time()))
                         found += 1
+            if self.sup:   # leave the main crawl's status alone; just note the visit
+                self.con.execute("update orgs set sup_at=? where id=?", (time.time(), oid))
+                self.con.commit()
+                return found
             status = "ok" if found else ("empty" if home else "unreachable")
             if self.br and not found:
                 status += "_browser"   # already retried with a real browser: --retry skips it next time
@@ -336,20 +357,25 @@ class Crawler:
 
 async def crawl(a):
     con = db()
-    q = "select id, website from orgs where website!='' and status in ('new'" + (",'unreachable','empty'" if a.retry else "") + ")"
+    if a.supervisors:   # districts the supervisor pass hasn't visited, biggest first
+        q = ("select o.id, o.website from orgs o where o.kind='district' and o.website!='' and o.sup_at is null"
+             " and coalesce(o.status,'') not like 'unreachable%'")
+    else:
+        q = "select id, website from orgs where website!='' and status in ('new'" + (",'unreachable','empty'" if a.retry else "") + ")"
     if a.name:
         q += " and (name like ? or district like ?)"
     args = [f"%{a.name}%", f"%{a.name}%"] if a.name else []
     if a.states:
         st = a.states.upper().split(",")
         q += f" and state in ({','.join('?'*len(st))})"; args += st
-    q += " order by kind='school', id limit ?"; args.append(a.limit)
+    q += (" order by (select count(*) from orgs s where s.kind='school' and s.district_id=o.district_id) desc limit ?"
+          if a.supervisors else " order by kind='school', id limit ?"); args.append(a.limit)
     rows = con.execute(q, args).fetchall()
     if not rows:
         print("Nothing to crawl. Run `python rma.py ccd` first so the school list is loaded.")
         return
     print(f"crawling {len(rows)} schools and districts…", flush=True)
-    c = Crawler(con, 4 if a.browser else a.concurrency, a.delay, a.browser)
+    c = Crawler(con, 4 if a.browser else a.concurrency, a.delay, a.browser, sup=a.supervisors)
     if a.browser:
         await c.start_browser()
     t0, total = time.time(), 0
@@ -496,6 +522,7 @@ if __name__ == "__main__":
     c.add_argument("--retry", action="store_true", help="also re-crawl sites that came back empty or unreachable")
     c.add_argument("--browser", action="store_true", help="run each page's JavaScript (slower; needs: pip install playwright && playwright install chromium)")
     c.add_argument("--max-minutes", type=float, default=0, help="stop starting new batches after this many minutes")
+    c.add_argument("--supervisors", action="store_true", help="revisit districts for department and curriculum pages, largest first")
     c.add_argument("--name", help="only orgs whose name or district contains this text, e.g. Ramsey")
     c = s.add_parser("export"); c.add_argument("--out", default="out")
     s.add_parser("stats")

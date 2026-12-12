@@ -174,9 +174,13 @@ for st in sorted(schools):
               open(OUT / f"{st}.json", "w"), separators=(",", ":"))
     index["states"][fips] = {"st": st, "name": state_name.get(fips, st), "schools": len(out_s), "admins": len(kept),
                              "roles": [roles.get(i, 0) for i in range(5)],
-                             "sources": sorted({k for k, v in SOURCE.items() if any(a[5] == v for a in kept)})}
+                             "sources": sorted({k for k, v in SOURCE.items() if any(a[5] == v for a in kept)}),
+                             "supDistricts": len({a[4] for a in kept if a[2] == 4}), "districts": len(dist)}
 json.dump(index, open(OUT / "index.json", "w"), separators=(",", ":"))
 tot = sum(v["admins"] for v in index["states"].values())
 print(f"{len(index['states'])} states, {sum(v['schools'] for v in index['states'].values())} schools, {tot} administrators")
 for v in sorted(index["states"].values(), key=lambda v: -v["admins"])[:10]:
     print(" ", v["st"], v["schools"], v["admins"], v["roles"])
+sd, nd = sum(v["supDistricts"] for v in index["states"].values()), sum(v["districts"] for v in index["states"].values())
+print(f"supervisors: {sum(v['roles'][4] for v in index['states'].values())} people in {sd} of {nd} districts ({100 * sd / max(nd, 1):.1f}%)")
+print("  by state:", " ".join(f"{v['st']}:{v['supDistricts']}/{v['districts']}" for v in sorted(index["states"].values(), key=lambda v: v["st"])))

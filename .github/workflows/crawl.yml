@@ -1,6 +1,7 @@
 name: crawl
 # Visits school and district websites to find administrators where no official directory exists
-# (mode "new"), or retries sites that came back empty with a real browser (mode "retry").
+# (mode "new"), retries sites that came back empty with a real browser (mode "retry"), or revisits
+# districts for supervisors on department and curriculum pages (mode "supervisors", daily at noon UTC).
 # Runs every 6 hours and picks up where the last run stopped, then saves rma.sqlite and out/admins.json.
 on:
   schedule:
@@ -8,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       states: {description: "States, e.g. NJ or NJ,NY (blank = the 31 states without a directory file)", default: ""}
-      mode: {description: "new = sites never crawled; retry = empty/unreachable sites with a browser", default: "new"}
+      mode: {description: "new = sites never crawled; retry = empty/unreachable sites with a browser; supervisors = revisit districts for department pages", default: "new"}
 concurrency: {group: crawl, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -25,7 +26,12 @@ jobs:
         run: |
           # scheduled runs work through the states that publish no usable directory file
           STATES="${{ inputs.states || 'AK,AL,AZ,CO,CT,DC,DE,FL,GA,HI,ID,LA,MA,MD,ME,MN,MO,MS,MT,NC,ND,NH,NM,NY,OH,OR,RI,SC,UT,WI,WV,WY' }}"
-          if [ "${{ inputs.mode || 'new' }}" = "new" ]; then
+          MODE="${{ inputs.mode }}"
+          # once a day (the noon UTC run) revisits districts for department and curriculum pages, biggest first
+          if [ -z "$MODE" ]; then [ "$(date -u +%H)" = "12" ] && MODE=supervisors || MODE=new; fi
+          if [ "$MODE" = "supervisors" ]; then
+            python rma.py crawl --supervisors --limit 100000 --max-minutes 280
+          elif [ "$MODE" = "new" ]; then
             python seed_sites.py || true   # fill district websites federal data lacks (Idaho)
             python rma.py crawl --states "$STATES" --limit 100000 --max-minutes 280
           else

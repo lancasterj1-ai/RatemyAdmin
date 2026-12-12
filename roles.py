@@ -1,6 +1,18 @@
 """Title -> role classification and name/title cleanup helpers."""
 import re
 
+# subjects and programs a supervisor or director leads ("Director of Fine Arts", "Athletic Director").
+# Coordinators, department chairs, coaches and deans are left out on purpose: often teachers with extra duties.
+SUBJ = (r"athletics?|guidance|(school\s+)?counseling( services)?|fine (and performing )?arts|performing arts|visual arts|arts?|"
+        r"music|band|choral|mathematics|math|science|stem|steam|english( language arts)?|ela|language arts|literacy|reading|"
+        r"humanities|social studies|history|world languages?|foreign languages?|bilingual( education)?|esl|ell|"
+        r"english (language )?learners?|multilingual( learners)?|gifted( and talented)?|advanced academics|"
+        r"career( and technical)?( education)?|cte|career technical education|physical education|health( and physical education)?|"
+        r"student activities|activities|early childhood|pre-?k|special programs|federal programs|title i|"
+        r"assessment|testing|accountability|library( services)?|media services|nursing|health services|"
+        r"school improvement|professional (learning|development)|elementary (education|curriculum)|secondary (education|curriculum)|"
+        r"instructional technology|educational technology|dual language|equity|community education|adult education|summer school")
+
 ROLE_PATTERNS = [
     ("superintendent", r"\b(assistant|associate|deputy|interim|acting)?\s*superintendent\b"),
     ("principal", r"^(?!.*\bassistant\b)(?!.*\bvice\b).*\bprincipal\b"),
@@ -10,8 +22,9 @@ ROLE_PATTERNS = [
                        r"pupil personnel|student services|technology|operations|finance|instruction|"
                        r"secondary education|elementary education)|"
                        r"human resources director|chief academic officer|chief financial officer)\b"),
-    ("supervisor", r"\b(supervisor|department (chair|head|coordinator)|chairperson|"
-                   r"director of (athletics|guidance|counseling))\b"),
+    ("supervisor", r"\bsupervisor\b|"
+                   r"\bdirector\s*(of|for|,|-|\u2013)\s*(the\s+)?(" + SUBJ + r")\b|"
+                   r"\b(" + SUBJ + r")\s+(program\s+)?director\b"),
 ]
 _COMPILED = [(r, re.compile(p, re.I)) for r, p in ROLE_PATTERNS]
 

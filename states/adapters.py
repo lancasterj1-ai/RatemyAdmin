@@ -214,7 +214,8 @@ def tx(ids):
     from bs4 import BeautifulSoup
     soup = BeautifulSoup(get(url).text, "html.parser")
     staff = [o.get("value", o.get_text()) for o in soup.select("#lstDistrictStaff option")
-             if re.search(r"superintend|director|principal|curriculum|instruction|chief", o.get_text(), re.I)
+             if re.search(r"superintend|director|principal|curriculum|instruction|chief|supervisor|fine arts|athletic|"
+                         r"guidance|counsel|bilingual|esl|gifted|career|cte|special programs|federal programs|assessment", o.get_text(), re.I)
              and not re.search(r"board|secretary|clerk", o.get_text(), re.I)]
     r, _ = aspnet_post(url, {"chkPrin": "on", "chkSuper": "on", "lstDistrictStaff": staff},
                        {"btnDownloadFile": "Download File"})
