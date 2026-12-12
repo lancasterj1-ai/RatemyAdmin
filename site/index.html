@@ -161,6 +161,9 @@ header .logo{color:var(--ink);text-decoration:none}
 .supbox{flex:999 1 520px}.offbox{flex:1 1 300px}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
+.ccard{left:12px;top:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 24px);display:flex;flex-direction:column;padding:14px 6px 6px 14px}
+.ccard .clist{overflow:auto;margin-top:8px;padding-right:8px}
+.citem{display:block;padding:9px 10px;margin:0 -10px;border-radius:9px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}.citem:last-child{border-bottom:0}.citem:hover{background:var(--soft)}.citem b{display:block;font-weight:600;font-size:15px;color:var(--ink)}.cfind{margin:10px 8px 0 0;padding:8px 10px;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}.citem small{color:var(--mute);font-size:13px}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -1698,7 +1701,7 @@ function render(fit){
   $("count").textContent=!any||(S.state&&!loaded[S.state])?"":`${m.length.toLocaleString()} school${m.length===1?"":"s"}${pm.length?` · ${pm.length.toLocaleString()} ${pm.length===1?"person":"people"}`:""}`;
   $("peopleHead").hidden=!pm.length;$("peopleHead").textContent="People";
   $("people").innerHTML=pm.slice(0,24).map(a=>`<button class="item" data-a="${a.i}"><b>${esc(a.name)}</b><small>${esc(a.title||ROLES[a.role])} · ${esc(a.school?a.school.name:a.d.name)}, ${esc(a.abbr)}</small></button>`).join("");
-  const showList=S.county||S.district||S.q;
+  const showList=S.district||S.q;
   $("schoolHead").hidden=!showList||!m.length;
   $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;$("schoolHead").hidden=$("schoolHead").hidden||!showList;
   $("list").innerHTML=showList?m.slice(0,60).map(s=>{const p=s.people.find(a=>a.role===2);return`<button class="item${s.hl?" on":""}" data-i="${s.i}"><b>${esc(s.name)}</b><small>${p?esc(p.name)+" · ":""}${esc(s.city)}</small></button>`}).join(""):"";
@@ -1750,7 +1753,7 @@ function setCounty(id,zoomIt=true){endSearch();
     gDist.append("clipPath").attr("id","cclip").append("path").attr("d",path(f));
     gDist.attr("clip-path","url(#cclip)").selectAll("path.dist").data(names).join("path").attr("class","dist")
       .attr("d",n=>by.get(n).map(([,i])=>vor.renderCell(i)).join(""))
-      .on("click",(e,n)=>{e.stopPropagation();setDistrict(n)});
+      .on("click",(e,n)=>{e.stopPropagation();const d=distOf(n);if(d)location.hash=distHref(d)});
     // swap the guessed areas for real outlines once they load; smaller districts sit on top so they stay clickable
     loadGeo(info(S.state).st).then(m=>{if(!m||S.county!==id)return;
       gDist.selectAll("path.dist").each(function(n){const f=m.get(String(distOf(n)?.id));if(f){d3.select(this).attr("d",gpath(f)).classed("real",true).datum(n);this.__area=gpath.area(f)}});
@@ -1761,6 +1764,7 @@ function setCounty(id,zoomIt=true){endSearch();
   }
   if(zoomIt)zoomTo(f?path.bounds(f):path.bounds(stateById[S.state]));
   render();
+  if(f)setTimeout(()=>{if(S.county===id&&!S.district)countyCard(id)},reduce?0:400);
 }
 function setDistrict(n){endSearch();
   if(!n)return setCounty(S.county);
@@ -1778,6 +1782,19 @@ function outline(n){
   gOut.selectAll("*").remove();
   const d=distOf(n),f=d&&geoReady[info(S.state)?.st]?.get(String(d.id));if(!f)return null;
   gOut.append("path").attr("class","dist-out").attr("d",gpath(f));return f;
+}
+// choosing a county opens a card over the map listing its school districts; each opens its district page
+function countyCard(id){
+  closeCard();
+  const f=countyById[id],cs=schools.filter(s=>s.co===id),g=d3.rollups(cs,v=>v.length,s=>s.d).sort((a,b)=>a[0].name.localeCompare(b[0].name));
+  const el=document.createElement("div");el.className="card ccard";
+  el.innerHTML=`<button class="x" aria-label="Close">×</button><h3>${esc(f.properties.name+coWord(id))}</h3><div class="sub">${g.length} school district${g.length===1?"":"s"}</div>
+    ${g.length>12?`<input class="cfind" type="search" placeholder="Find a district or town" aria-label="Find a district or town">`:""}
+    <div class="clist">${g.map(([d,n])=>`<a class="citem" href="${esc(distHref(d))}" data-k="${esc((d.name+" "+[...new Set(cs.filter(s=>s.d===d).map(s=>s.city))].join(" ")).toLowerCase())}"><b>${esc(d.name)}</b><small>${n} school${n===1?"":"s"}</small></a>`).join("")||`<p class="sub">No schools on file here.</p>`}</div>`;
+  $("mapwrap").appendChild(el);
+  el.onclick=e=>e.stopPropagation();el.onpointerenter=()=>{tip.hidden=true};
+  el.querySelector(".x").onclick=()=>closeCard();
+  const fi=el.querySelector(".cfind");if(fi)fi.oninput=()=>{const q=fi.value.trim().toLowerCase();el.querySelectorAll(".citem").forEach(a=>a.hidden=!!q&&!a.dataset.k.includes(q))};
 }
 function closeCard(){document.querySelector(".card")?.remove();schools.forEach(s=>s.hl=false)}
 function openCard(s){
