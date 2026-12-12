@@ -20340,21 +20340,6 @@
 "id": "nj-3406390-john-miller-central-office"
 },
 {
-"name": "Lindsey Murphy",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "Haddonfield School District",
-"schoolId": "",
-"districtId": "3406390",
-"city": "HADDONFIELD",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "https://high.haddonfieldschools.org/staff-directory-2/",
-"scrapedAt": "2026-12-01",
-"id": "nj-3406390-lindsey-murphy-principal"
-},
-{
 "name": "Inez Serrano",
 "title": "Assistant Principal",
 "role": "assistant_principal",
@@ -24210,21 +24195,6 @@
 "id": "nj-3411220-georgette-gonzalez-lugo-principal"
 },
 {
-"name": "Daisy Rodriguez",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "New Brunswick School District",
-"schoolId": "",
-"districtId": "3411220",
-"city": "NEW BRUNSWICK",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "http://ms.nbpschools.net/contactus",
-"scrapedAt": "2026-12-01",
-"id": "nj-3411220-daisy-rodriguez-principal"
-},
-{
 "name": "Nicholas Bozza",
 "title": "Vice Principal",
 "role": "assistant_principal",
@@ -26070,36 +26040,6 @@
 "id": "nj-3411340-lenon-myers-assistant-principal"
 },
 {
-"name": "Select Departments",
-"title": "Business Administrator's Secretary",
-"role": "central_office",
-"school": "",
-"district": "North Brunswick Township School District",
-"schoolId": "",
-"districtId": "3411490",
-"city": "North Brunswick",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "http://www.nbtschools.org/staff",
-"scrapedAt": "2026-12-01",
-"id": "nj-3411490-departments-select-central-office"
-},
-{
-"name": "Eva Aloia",
-"title": "Business Administrator's Secretary",
-"role": "central_office",
-"school": "",
-"district": "North Brunswick Township School District",
-"schoolId": "",
-"districtId": "3411490",
-"city": "North Brunswick",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "http://www.nbtschools.org/staff",
-"scrapedAt": "2026-12-01",
-"id": "nj-3411490-aloia-eva-central-office"
-},
-{
 "name": "Jennifer Aschettino",
 "title": "Supervisor of STEAM Integration & Future Ready Programs (K-12)",
 "role": "supervisor",
@@ -26113,21 +26053,6 @@
 "sourceUrl": "https://linwood.nbtschools.org/o/linwood/staff",
 "scrapedAt": "2026-12-11",
 "id": "nj-3411490-aschettino-jennifer-supervisor"
-},
-{
-"name": "Donna Baginski",
-"title": "Director of Curriculum & Instruction's Secretary",
-"role": "central_office",
-"school": "",
-"district": "North Brunswick Township School District",
-"schoolId": "",
-"districtId": "3411490",
-"city": "North Brunswick",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "http://www.nbtschools.org/staff",
-"scrapedAt": "2026-12-01",
-"id": "nj-3411490-baginski-donna-central-office"
 },
 {
 "name": "Elizabeth Barrett",
@@ -34695,21 +34620,6 @@
 "id": "nj-3407710-craig-lorentzen-central-office"
 },
 {
-"name": "Stephanie Klecka",
-"title": "Asst. Board Secretary/BA-CSA Secretary",
-"role": "central_office",
-"school": "",
-"district": "Hope Township School District",
-"schoolId": "",
-"districtId": "3407470",
-"city": "Hope",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "https://www.hope-elem.org/staff",
-"scrapedAt": "2026-12-02",
-"id": "nj-3407470-klecka-stephanie-central-office"
-},
-{
 "name": "Mark Bruscino",
 "title": "Director of Operations",
 "role": "central_office",
@@ -36765,36 +36675,6 @@
 "id": "nj-3412090-ariane-phillips-superintendent"
 },
 {
-"name": "Elaine Chiarella",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "Ocean Township School District",
-"schoolId": "",
-"districtId": "3412090",
-"city": "Waretown",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "https://otsdk6.org/contact/",
-"scrapedAt": "2026-12-02",
-"id": "nj-3412090-chiarella-elaine-principal"
-},
-{
-"name": "Carol Widmer",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "Ocean Township School District",
-"schoolId": "",
-"districtId": "3412090",
-"city": "Waretown",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "https://otsdk6.org/contact/",
-"scrapedAt": "2026-12-02",
-"id": "nj-3412090-carol-widmer-principal"
-},
-{
 "name": "Steve Soletto",
 "title": "Director of Technology",
 "role": "central_office",
@@ -38488,21 +38368,6 @@
 "sourceUrl": "https://wctech.org/faculty/staff/",
 "scrapedAt": "2026-12-02",
 "id": "nj-3417920-horn-william-assistant-principal"
-},
-{
-"name": "Patti Harper",
-"title": "Administrative Secretary / Principal",
-"role": "principal",
-"school": "",
-"district": "Warren County Vocational Technical School",
-"schoolId": "",
-"districtId": "3417920",
-"city": "Washington",
-"state": "NJ",
-"source": "scrape",
-"sourceUrl": "https://wctech.org/faculty/staff/",
-"scrapedAt": "2026-12-02",
-"id": "nj-3417920-harper-patti-principal"
 },
 {
 "name": "Stacy McCoy",
@@ -40498,21 +40363,6 @@
 "sourceUrl": "https://homeroom6.doe.state.nj.us/directory/",
 "scrapedAt": "2026-12-03",
 "id": "nj-3404500-thomas-toohey-central-office"
-},
-{
-"name": "Jonathan Toth",
-"title": "Business Administrator",
-"role": "central_office",
-"school": "",
-"district": "Edison Township School District",
-"schoolId": "",
-"districtId": "3404500",
-"city": "Edison",
-"state": "NJ",
-"source": "state",
-"sourceUrl": "https://homeroom6.doe.state.nj.us/directory/",
-"scrapedAt": "2026-12-03",
-"id": "nj-3404500-jonathan-toth-central-office"
 },
 {
 "name": "Heather Daniel",
@@ -46875,21 +46725,6 @@
 "id": "al-0101730-holly-sutherland-superintendent"
 },
 {
-"name": "Nicole Corbin",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "Houston County",
-"schoolId": "",
-"districtId": "0101770",
-"city": "Dothan",
-"state": "AL",
-"source": "scrape",
-"sourceUrl": "https://www.hcboe.us/22602_2",
-"scrapedAt": "2026-12-11",
-"id": "al-0101770-corbin-nicole-superintendent"
-},
-{
 "name": "Judy Thomas",
 "title": "Assistant Superintendent/Human Resources Director",
 "role": "superintendent",
@@ -49065,21 +48900,6 @@
 "id": "az-0400047-barbara-wilkinson-principal"
 },
 {
-"name": "LaRue Jackson",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "Salt River Pima-Maricopa  Community Schools (4320)",
-"schoolId": "",
-"districtId": "0400047",
-"city": "SCOTTSDALE",
-"state": "AZ",
-"source": "scrape",
-"sourceUrl": "https://saltriverschools.org/about/salt_river_schools_leadership",
-"scrapedAt": "2026-12-11",
-"id": "az-0400047-jackson-larue-superintendent"
-},
-{
 "name": "Sheryl Houston",
 "title": "Superintendent",
 "role": "superintendent",
@@ -49843,21 +49663,6 @@
 "sourceUrl": "https://excaliburschools.org/who-we-are/teachers-administration/",
 "scrapedAt": "2026-12-11",
 "id": "az-0400235-mccord-michael-superintendent"
-},
-{
-"name": "Select Page",
-"title": "Principal",
-"role": "principal",
-"school": "Avalon Elementary",
-"district": "Excalibur Charter Schools Inc. (79214)",
-"schoolId": "S040023503157",
-"districtId": "0400235",
-"city": "Apache Junction",
-"state": "AZ",
-"source": "scrape",
-"sourceUrl": "https://excaliburschools.org/who-we-are/principal/",
-"scrapedAt": "2026-12-11",
-"id": "az-0400235-page-select-principal"
 },
 {
 "name": "Brad Henry",
@@ -52648,21 +52453,6 @@
 "sourceUrl": "https://www.ajoschools.org/staff-awards-recognition",
 "scrapedAt": "2026-12-11",
 "id": "az-0400520-roman-soltero-superintendent"
-},
-{
-"name": "Angelina Valenzuela",
-"title": "District Office & Superintendent\u2019s Secretary",
-"role": "superintendent",
-"school": "",
-"district": "Ajo Unified District (4409)",
-"schoolId": "",
-"districtId": "0400520",
-"city": "AJO",
-"state": "AZ",
-"source": "scrape",
-"sourceUrl": "https://www.ajoschools.org/superintendents-office",
-"scrapedAt": "2026-12-11",
-"id": "az-0400520-angelina-valenzuela-superintendent"
 },
 {
 "name": "Mercy Arancon",
@@ -63585,21 +63375,6 @@
 "id": "co-0806600-david-robinson-superintendent"
 },
 {
-"name": "Danni Hankins",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "Big Sandy School District No. 100J",
-"schoolId": "",
-"districtId": "0806600",
-"city": "SIMLA",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://bigsandy100j.com/staff/",
-"scrapedAt": "2026-12-11",
-"id": "co-0806600-danni-hankins-superintendent"
-},
-{
 "name": "Brian Nienhuis",
 "title": "8-12 Principal. Activities Director",
 "role": "principal",
@@ -67588,21 +67363,6 @@
 "sourceUrl": "https://www.reg4.k12.ct.us/central-office",
 "scrapedAt": "2026-12-11",
 "id": "ct-0903630-brian-white-superintendent"
-},
-{
-"name": "Select Page",
-"title": "The Superintendent of Schools",
-"role": "superintendent",
-"school": "",
-"district": "Regional School District 01",
-"schoolId": "",
-"districtId": "0903600",
-"city": "Falls Village",
-"state": "CT",
-"source": "scrape",
-"sourceUrl": "https://region1schools.org/superintendent-of-schools/",
-"scrapedAt": "2026-12-11",
-"id": "ct-0903600-page-select-superintendent"
 },
 {
 "name": "Andrew Deacon",
@@ -87555,21 +87315,6 @@
 "id": "ma-2503310-erin-orcutt-central-office"
 },
 {
-"name": "Jill Mullen",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "Cape Cod Regional Vocational Technical",
-"schoolId": "",
-"districtId": "2503310",
-"city": "Harwich",
-"state": "MA",
-"source": "scrape",
-"sourceUrl": "https://www.capetech.us/about/staff-directory",
-"scrapedAt": "2026-12-11",
-"id": "ma-2503310-jill-mullen-superintendent"
-},
-{
 "name": "Robert Sanborn III",
 "title": "Superintendent",
 "role": "superintendent",
@@ -105930,21 +105675,6 @@
 "id": "mo-2910260-copeland-matt-superintendent"
 },
 {
-"name": "Mindi Voltmer",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "CRAIG R-III",
-"schoolId": "",
-"districtId": "2910260",
-"city": "CRAIG",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://sites.google.com/craigr3school.org/craigr-3schooldistrict/staff-directory",
-"scrapedAt": "2026-12-11",
-"id": "mo-2910260-mindi-voltmer-superintendent"
-},
-{
 "name": "Matt Searson",
 "title": "Superintendent",
 "role": "superintendent",
@@ -106483,21 +106213,6 @@
 "sourceUrl": "https://www.ecarter.k12.mo.us/",
 "scrapedAt": "2026-12-11",
 "id": "mo-2911100-matt-stahl-principal"
-},
-{
-"name": "Rhonda Scott",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "EXETER R-VI",
-"schoolId": "",
-"districtId": "2911670",
-"city": "EXETER",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.exeter.k12.mo.us/staff.html",
-"scrapedAt": "2026-12-11",
-"id": "mo-2911670-rhonda-scott-superintendent"
 },
 {
 "name": "Tracy Eaton",
@@ -108090,21 +107805,6 @@
 "id": "mo-2916200-caden-farnan-principal"
 },
 {
-"name": "Emily Hilsabeck",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "JEFFERSON C-123",
-"schoolId": "",
-"districtId": "2916200",
-"city": "CONCEPTION JCT",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.jeffersonc123.org/vnews/display.v/StaffDirectory",
-"scrapedAt": "2026-12-11",
-"id": "mo-2916200-emily-hilsabeck-superintendent"
-},
-{
 "name": "Tyler Pedersen",
 "title": "HS Principal, Athletic Director",
 "role": "principal",
@@ -108133,21 +107833,6 @@
 "sourceUrl": "https://www.lamonte.k12.mo.us/contact-information",
 "scrapedAt": "2026-12-11",
 "id": "mo-2916920-frank-james-superintendent"
-},
-{
-"name": "Mallory Knight",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "LA MONTE R-IV",
-"schoolId": "",
-"districtId": "2916920",
-"city": "LA MONTE",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.lamonte.k12.mo.us/contact-information",
-"scrapedAt": "2026-12-11",
-"id": "mo-2916920-knight-mallory-superintendent"
 },
 {
 "name": "Todd Misenhelter",
@@ -109515,21 +109200,6 @@
 "id": "mo-2920820-blaine-zech-principal"
 },
 {
-"name": "Lisa Filtingberger",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "MIAMI R-I",
-"schoolId": "",
-"districtId": "2920820",
-"city": "AMORET",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.miamir1.net/administrative-team.html",
-"scrapedAt": "2026-12-11",
-"id": "mo-2920820-filtingberger-lisa-superintendent"
-},
-{
 "name": "Tracey Bieri",
 "title": "Superintendent; Principal",
 "role": "superintendent",
@@ -109873,21 +109543,6 @@
 "sourceUrl": "https://nenr5.com/284278_2",
 "scrapedAt": "2026-12-11",
 "id": "mo-2921660-jackson-rory-assistant-principal"
-},
-{
-"name": "Faith Baxter",
-"title": "Superintendent's Secretary and School Board Secretary",
-"role": "superintendent",
-"school": "",
-"district": "NEW BLOOMFIELD R-III",
-"schoolId": "",
-"districtId": "2921875",
-"city": "NEW BLOOMFIELD",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.nb.k12.mo.us/vnews/display.v/SEC/Departments%7CAdministration",
-"scrapedAt": "2026-12-11",
-"id": "mo-2921875-baxter-faith-superintendent"
 },
 {
 "name": "Jason Hannam",
@@ -110505,21 +110160,6 @@
 "id": "mo-2923530-matt-smith-superintendent"
 },
 {
-"name": "Ashley Kendrick",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "PARIS R-II",
-"schoolId": "",
-"districtId": "2923530",
-"city": "PARIS",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.pariscoyotes.com/district/administration",
-"scrapedAt": "2026-12-11",
-"id": "mo-2923530-ashley-kendrick-superintendent"
-},
-{
 "name": "Ashley Crow",
 "title": "Junior High & High School Principal",
 "role": "principal",
@@ -110653,21 +110293,6 @@
 "sourceUrl": "https://www.pattonsburg.k12.mo.us/vnews/display.v/SEC/Elementary%7CStaff",
 "scrapedAt": "2026-12-11",
 "id": "mo-2923670-lisa-yost-principal"
-},
-{
-"name": "Mary Burkhead",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "PATTONSBURG R-II",
-"schoolId": "",
-"districtId": "2923670",
-"city": "PATTONSBURG",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.pattonsburg.k12.mo.us/vnews/display.v/SEC/Elementary%7CStaff",
-"scrapedAt": "2026-12-11",
-"id": "mo-2923670-burkhead-mary-superintendent"
 },
 {
 "name": "Donovan Harris",
@@ -111120,21 +110745,6 @@
 "id": "mo-2925410-eilers-jay-principal"
 },
 {
-"name": "Dawn Myers",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "POLO R-VII",
-"schoolId": "",
-"districtId": "2925410",
-"city": "POLO",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.polo.k12.mo.us/high-school/sports-information/grc-directory",
-"scrapedAt": "2026-12-11",
-"id": "mo-2925410-dawn-myers-superintendent"
-},
-{
 "name": "Braya Qualman",
 "title": "PK-6 Principal",
 "role": "principal",
@@ -111253,21 +110863,6 @@
 "sourceUrl": "https://ccr3.k12.mo.us/directory/",
 "scrapedAt": "2026-12-11",
 "id": "mo-2925290-tarah-turner-central-office"
-},
-{
-"name": "Cassandra Davis",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "CLINTON CO. R-III",
-"schoolId": "",
-"districtId": "2925290",
-"city": "PLATTSBURG",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://ccr3.k12.mo.us/directory/",
-"scrapedAt": "2026-12-11",
-"id": "mo-2925290-cassandra-davis-superintendent"
 },
 {
 "name": "Lori Burbee",
@@ -111960,36 +111555,6 @@
 "id": "mo-2928470-harlow-rob-principal"
 },
 {
-"name": "Brittanie Dunn",
-"title": "Bookkeeper/BOE & Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "SOUTH IRON CO. R-I",
-"schoolId": "",
-"districtId": "2928470",
-"city": "ANNAPOLIS",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.sipanthers.k12.mo.us/home/faculty",
-"scrapedAt": "2026-12-11",
-"id": "mo-2928470-brittanie-dunn-superintendent"
-},
-{
-"name": "Kinsey Jackson",
-"title": "Bookkeeper/BOE & Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "SOUTH IRON CO. R-I",
-"schoolId": "",
-"districtId": "2928470",
-"city": "ANNAPOLIS",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.sipanthers.k12.mo.us/home/faculty",
-"scrapedAt": "2026-12-11",
-"id": "mo-2928470-jackson-kinsey-superintendent"
-},
-{
 "name": "Kendra Berkbuegler",
 "title": "7-12 Grade Principal",
 "role": "principal",
@@ -112080,21 +111645,6 @@
 "id": "mo-2928740-eric-russell-superintendent"
 },
 {
-"name": "Becky Foster-Bookkeeper",
-"title": "Lisa Morgan-Superintendent\u2019s Secretary",
-"role": "superintendent",
-"school": "",
-"district": "SOUTHERN REYNOLDS CO. R-II",
-"schoolId": "",
-"districtId": "2928590",
-"city": "ELLINGTON",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.ewhippets.com/district-adminstration",
-"scrapedAt": "2026-12-11",
-"id": "mo-2928590-becky-foster-bookkeeper-superintendent"
-},
-{
 "name": "Paula King",
 "title": "Superintendent",
 "role": "superintendent",
@@ -112108,21 +111658,6 @@
 "sourceUrl": "https://www.ewhippets.com/district-adminstration",
 "scrapedAt": "2026-12-11",
 "id": "mo-2928590-king-paula-superintendent"
-},
-{
-"name": "Lisa Morgan",
-"title": "Superintendent\u2019s Secretary",
-"role": "superintendent",
-"school": "",
-"district": "SOUTHERN REYNOLDS CO. R-II",
-"schoolId": "",
-"districtId": "2928590",
-"city": "ELLINGTON",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.ewhippets.com/district-adminstration",
-"scrapedAt": "2026-12-11",
-"id": "mo-2928590-lisa-morgan-superintendent"
 },
 {
 "name": "Dusty Feather",
@@ -112770,36 +112305,6 @@
 "id": "mo-2929170-johnson-tammy-superintendent"
 },
 {
-"name": "Renae Briddle",
-"title": "Superintendent Secretary & Bookkeeper",
-"role": "superintendent",
-"school": "",
-"district": "TINA-AVALON R-II",
-"schoolId": "",
-"districtId": "2930300",
-"city": "TINA",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.tinaavalon.k12.mo.us/team",
-"scrapedAt": "2026-12-11",
-"id": "mo-2930300-briddle-renae-superintendent"
-},
-{
-"name": "Lacy Bowling",
-"title": "Superintendent Secretary & Bookkeeper",
-"role": "superintendent",
-"school": "",
-"district": "TINA-AVALON R-II",
-"schoolId": "",
-"districtId": "2930300",
-"city": "TINA",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.tinaavalon.k12.mo.us/team",
-"scrapedAt": "2026-12-11",
-"id": "mo-2930300-bowling-lacy-superintendent"
-},
-{
 "name": "Seth Johnson",
 "title": "Superintendent",
 "role": "superintendent",
@@ -112978,21 +112483,6 @@
 "sourceUrl": "https://success.k12.mo.us/our-staff/",
 "scrapedAt": "2026-12-11",
 "id": "mo-2929730-elliott-melanie-superintendent"
-},
-{
-"name": "Danielle Johnson",
-"title": "Please contact the Superintendent's Office at or email the Board of Education Secretary",
-"role": "superintendent",
-"school": "",
-"district": "MORGAN CO. R-II",
-"schoolId": "",
-"districtId": "2930840",
-"city": "VERSAILLES",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.versaillestigers.org/contact",
-"scrapedAt": "2026-12-11",
-"id": "mo-2930840-danielle-johnson-superintendent"
 },
 {
 "name": "Bryan Pettengill",
@@ -113400,21 +112890,6 @@
 "id": "mo-2931500-allison-pope-superintendent"
 },
 {
-"name": "Danika Chitwood",
-"title": "Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "VAN BUREN R-I",
-"schoolId": "",
-"districtId": "2930750",
-"city": "VAN BUREN",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.vanburen.k12.mo.us/central-office",
-"scrapedAt": "2026-12-11",
-"id": "mo-2930750-chitwood-danika-superintendent"
-},
-{
 "name": "Amy Jackson",
 "title": "Superintendent",
 "role": "superintendent",
@@ -113578,21 +113053,6 @@
 "sourceUrl": "https://www.henrycountyr1.k12.mo.us/contact",
 "scrapedAt": "2026-12-11",
 "id": "mo-2932110-bowers-whitney-central-office"
-},
-{
-"name": "Lora Howard",
-"title": "Central Office Secretary/Board Secretary",
-"role": "central_office",
-"school": "",
-"district": "HENRY CO. R-I",
-"schoolId": "",
-"districtId": "2932110",
-"city": "WINDSOR",
-"state": "MO",
-"source": "scrape",
-"sourceUrl": "https://www.henrycountyr1.k12.mo.us/contact",
-"scrapedAt": "2026-12-11",
-"id": "mo-2932110-howard-lora-central-office"
 },
 {
 "name": "Brad Forrest",
@@ -127035,21 +126495,6 @@
 "id": "ny-3601006-smith-tamara-principal"
 },
 {
-"name": "Select Page",
-"title": "Principal 6-12",
-"role": "principal",
-"school": "ALBANY LEADERSHIP CHARTER SCHOOL FOR GIRLS",
-"district": "ALBANY LEADERSHIP CHARTER SCHOOL FOR GIRLS",
-"schoolId": "S360100606202",
-"districtId": "3601006",
-"city": "ALBANY",
-"state": "NY",
-"source": "scrape",
-"sourceUrl": "https://www.albanyleadership.org/school-leadership/",
-"scrapedAt": "2026-12-11",
-"id": "ny-3601006-page-select-principal"
-},
-{
 "name": "Joi Culler",
 "title": "K-4 Principal",
 "role": "principal",
@@ -135480,21 +134925,6 @@
 "id": "ny-3607080-breault-dale-principal"
 },
 {
-"name": "Philicia Carter",
-"title": "High School Office/High School Principal & Guidance Secretary",
-"role": "principal",
-"school": "",
-"district": "CHATEAUGAY CENTRAL SCHOOL DISTRICT",
-"schoolId": "",
-"districtId": "3607080",
-"city": "CHATEAUGAY",
-"state": "NY",
-"source": "scrape",
-"sourceUrl": "https://www.chateaugaycsd.org/district-contacts-employees/district-staff",
-"scrapedAt": "2026-12-11",
-"id": "ny-3607080-carter-philicia-principal"
-},
-{
 "name": "Katie Jarvis",
 "title": "Middle School & High School Principal",
 "role": "principal",
@@ -135508,21 +134938,6 @@
 "sourceUrl": "https://www.chateaugaycsd.org/district-contacts-employees/district-staff",
 "scrapedAt": "2026-12-11",
 "id": "ny-3607080-jarvis-katie-principal"
-},
-{
-"name": "Courtney King",
-"title": "High School Office/High School Principal & Guidance Secretary",
-"role": "principal",
-"school": "",
-"district": "CHATEAUGAY CENTRAL SCHOOL DISTRICT",
-"schoolId": "",
-"districtId": "3607080",
-"city": "CHATEAUGAY",
-"state": "NY",
-"source": "scrape",
-"sourceUrl": "https://www.chateaugaycsd.org/district-contacts-employees/district-staff",
-"scrapedAt": "2026-12-11",
-"id": "ny-3607080-courtney-king-principal"
 },
 {
 "name": "Robert Mcauliffe",
@@ -147405,21 +146820,6 @@
 "id": "ny-3629040-debellis-scott-assistant-principal"
 },
 {
-"name": "Lenia Lopes",
-"title": "SECRETARY DIRECTOR OF SPECIAL EDUCATION",
-"role": "central_office",
-"school": "",
-"district": "TUCKAHOE UNION FREE SCHOOL DISTRICT",
-"schoolId": "",
-"districtId": "3629040",
-"city": "EASTCHESTER",
-"state": "NY",
-"source": "scrape",
-"sourceUrl": "https://www.tuckahoeschools.org/apps/staff/",
-"scrapedAt": "2026-12-11",
-"id": "ny-3629040-lenia-lopes-central-office"
-},
-{
 "name": "Peter Kilgallen",
 "title": "Assistant Principal, William E. Cottle Elementary School",
 "role": "assistant_principal",
@@ -148933,21 +148333,6 @@
 "sourceUrl": "https://www.hfmboces.org/contact/",
 "scrapedAt": "2026-12-11",
 "id": "ny-3680400-aaron-bochniak-superintendent"
-},
-{
-"name": "Christine Eaton",
-"title": "District Superintendent Secretary",
-"role": "superintendent",
-"school": "",
-"district": "HAMILTON-FULTON-MONTGOMERY BOCES",
-"schoolId": "",
-"districtId": "3680400",
-"city": "JOHNSTOWN",
-"state": "NY",
-"source": "scrape",
-"sourceUrl": "https://www.hfmboces.org/contact/",
-"scrapedAt": "2026-12-11",
-"id": "ny-3680400-christine-eaton-superintendent"
 },
 {
 "name": "Dan Salvagni",
@@ -151890,21 +151275,6 @@
 "id": "nc-3700001-adam-levinson-central-office"
 },
 {
-"name": "Lawrence Greenblatt",
-"title": "Deputy Secretary of Health, State Health Director and Chief Medical Officer",
-"role": "central_office",
-"school": "",
-"district": "NC Health and Human Services",
-"schoolId": "",
-"districtId": "3700001",
-"city": "Raleigh",
-"state": "NC",
-"source": "scrape",
-"sourceUrl": "https://www.ncdhhs.gov/about/leadership",
-"scrapedAt": "2026-12-11",
-"id": "nc-3700001-greenblatt-lawrence-central-office"
-},
-{
 "name": "Stephanie Olson",
 "title": "Chief Financial Officer",
 "role": "central_office",
@@ -154468,21 +153838,6 @@
 "sourceUrl": "https://cpcsnc.org/our-team/",
 "scrapedAt": "2026-12-11",
 "id": "nc-3700452-james-montgomery-assistant-principal"
-},
-{
-"name": "Select Page",
-"title": "Meet Our New Principal!",
-"role": "principal",
-"school": "",
-"district": "Tillery Charter Academy",
-"schoolId": "",
-"districtId": "3700447",
-"city": "Biscoe",
-"state": "NC",
-"source": "scrape",
-"sourceUrl": "https://tillerycharteracademy.org/",
-"scrapedAt": "2026-12-11",
-"id": "nc-3700447-page-select-principal"
 },
 {
 "name": "Amy Reynolds",
@@ -170700,21 +170055,6 @@
 "id": "oh-3905139-geordan-renee-supervisor"
 },
 {
-"name": "Jennifer Mejia",
-"title": "Supervisor Secretary",
-"role": "supervisor",
-"school": "Maplewood Career Center Building",
-"district": "Maplewood Career Center District",
-"schoolId": "S390513904083",
-"districtId": "3905139",
-"city": "Ravenna",
-"state": "OH",
-"source": "scrape",
-"sourceUrl": "https://www.mwood.cc/hs/hs-staff-directory/",
-"scrapedAt": "2026-12-11",
-"id": "oh-3905139-jennifer-mejia-supervisor"
-},
-{
 "name": "Jennifer Smith",
 "title": "Director of Technology",
 "role": "central_office",
@@ -175753,21 +175093,6 @@
 "sourceUrl": "https://www.culver.k12.or.us/csdsuperintendent/",
 "scrapedAt": "2026-12-11",
 "id": "or-4103840-dinning-kevin-superintendent"
-},
-{
-"name": "Select Page",
-"title": "Culver School District Superintendent",
-"role": "superintendent",
-"school": "",
-"district": "Culver SD 4",
-"schoolId": "",
-"districtId": "4103840",
-"city": "Culver",
-"state": "OR",
-"source": "scrape",
-"sourceUrl": "https://www.culver.k12.or.us/csdsuperintendent/",
-"scrapedAt": "2026-12-11",
-"id": "or-4103840-page-select-superintendent"
 },
 {
 "name": "Eric Milburn",
@@ -181620,21 +180945,6 @@
 "id": "ut-4900540-corey-holyoak-central-office"
 },
 {
-"name": "LaCeena Bringard",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "Millard District",
-"schoolId": "",
-"districtId": "4900540",
-"city": "Delta",
-"state": "UT",
-"source": "scrape",
-"sourceUrl": "https://www.millardk12.org/district-office-staff-2/",
-"scrapedAt": "2026-12-11",
-"id": "ut-4900540-bringard-laceena-superintendent"
-},
-{
 "name": "Sheila Sheriff",
 "title": "Director of Special Education & Elementary Programs",
 "role": "central_office",
@@ -184993,36 +184303,6 @@
 "sourceUrl": "https://www.pembine.k12.wi.us/administration",
 "scrapedAt": "2026-12-12",
 "id": "wi-5511550-czahor-vince-principal"
-},
-{
-"name": "Robin Wolford",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Pembine High",
-"district": "Beecher-Dunbar-Pembine School District",
-"schoolId": "S551155001530",
-"districtId": "5511550",
-"city": "Pembine",
-"state": "WI",
-"source": "scrape",
-"sourceUrl": "https://www.pembine.k12.wi.us/administration",
-"scrapedAt": "2026-12-12",
-"id": "wi-5511550-robin-wolford-principal"
-},
-{
-"name": "Laura Strietzel",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Pembine High",
-"district": "Beecher-Dunbar-Pembine School District",
-"schoolId": "S551155001530",
-"districtId": "5511550",
-"city": "Pembine",
-"state": "WI",
-"source": "scrape",
-"sourceUrl": "https://www.pembine.k12.wi.us/administration",
-"scrapedAt": "2026-12-12",
-"id": "wi-5511550-laura-strietzel-principal"
 },
 {
 "name": "Michael Lichucki",
@@ -194265,21 +193545,6 @@
 "id": "co-0802340-danielle-glasgow-assistant-principal"
 },
 {
-"name": "Rebecca Dooley",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "Aurora Joint District No. 28 of the counties of Adams and A",
-"schoolId": "",
-"districtId": "0802340",
-"city": "AURORA",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://vistapeakexplore.aurorak12.org/parents/who_to_contact",
-"scrapedAt": "2026-12-11",
-"id": "co-0802340-dooley-rebecca-principal"
-},
-{
 "name": "Monica Kirkegaard",
 "title": "Assistant Principal",
 "role": "assistant_principal",
@@ -195090,21 +194355,6 @@
 "id": "co-0803360-alejandra-flores-guevara-assistant-principal"
 },
 {
-"name": "Edith Zapata",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "School District No. 1 in the county of Denver and State of C",
-"schoolId": "",
-"districtId": "0803360",
-"city": "DENVER",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://northfield.dpsk12.org/staff-directory/",
-"scrapedAt": "2026-12-11",
-"id": "co-0803360-edith-zapata-principal"
-},
-{
 "name": "Jessica Rodriguez Bracey",
 "title": "Principal",
 "role": "principal",
@@ -195780,36 +195030,6 @@
 "id": "co-0805370-joe-secor-supervisor"
 },
 {
-"name": "Cindy Barstow",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "ERIE",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://ees.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-barstow-cindy-principal"
-},
-{
-"name": "Raquel Freedman",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "ERIE",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://ees.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-freedman-raquel-principal"
-},
-{
 "name": "LuAnn Tallman",
 "title": "Principal",
 "role": "principal",
@@ -195840,21 +195060,6 @@
 "id": "co-0805370-allen-christopher-principal"
 },
 {
-"name": "Tarah Sable",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "MEAD",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://mms.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-sable-tarah-principal"
-},
-{
 "name": "Julia Cooper",
 "title": "Principal",
 "role": "principal",
@@ -195868,36 +195073,6 @@
 "sourceUrl": "https://columbinees.svvsd.org/",
 "scrapedAt": "2026-12-11",
 "id": "co-0805370-cooper-julia-principal"
-},
-{
-"name": "Felicia Sanchez",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "ERIE",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://ems.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-felicia-sanchez-principal"
-},
-{
-"name": "Randi Willemsen",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "LONGMONT",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://lpms.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-randi-willemsen-principal"
 },
 {
 "name": "Kenny Wildenstein",
@@ -195930,36 +195105,6 @@
 "id": "co-0805370-culbertson-jamie-supervisor"
 },
 {
-"name": "Kim Campbell",
-"title": "Principal\u2019s Secretary/Office Manager",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "LONGMONT",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://sms.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-campbell-kim-principal"
-},
-{
-"name": "Jeanette Chavarria",
-"title": "Principal\u2019s Secretary/Office Manager",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "LONGMONT",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://sms.svvsd.org/about/contact-the-office/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-chavarria-jeanette-principal"
-},
-{
 "name": "DeAnn Dykes",
 "title": "Principal",
 "role": "principal",
@@ -195973,21 +195118,6 @@
 "sourceUrl": "https://northridgees.svvsd.org/",
 "scrapedAt": "2026-12-11",
 "id": "co-0805370-deann-dykes-principal"
-},
-{
-"name": "Victoria Arriaga",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "St. Vrain Valley School District No. Re1J",
-"schoolId": "",
-"districtId": "0805370",
-"city": "FIRESTONE",
-"state": "CO",
-"source": "scrape",
-"sourceUrl": "https://pres.svvsd.org/about/contact-us/",
-"scrapedAt": "2026-12-11",
-"id": "co-0805370-arriaga-victoria-principal"
 },
 {
 "name": "Shannon West",
@@ -198448,21 +197578,6 @@
 "sourceUrl": "https://ces.willingtonpublicschools.org/for_parents/principal_s_message",
 "scrapedAt": "2026-12-11",
 "id": "ct-0905100-cushing-lisa-principal"
-},
-{
-"name": "Chelsea Johnson",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Center School",
-"district": "Willington School District",
-"schoolId": "S090510001069",
-"districtId": "0905100",
-"city": "West Willington",
-"state": "CT",
-"source": "scrape",
-"sourceUrl": "https://ces.willingtonpublicschools.org/contact_school/Staff%20Directory",
-"scrapedAt": "2026-12-11",
-"id": "ct-0905100-chelsea-johnson-principal"
 },
 {
 "name": "Kathryn Coon",
@@ -201495,21 +200610,6 @@
 "id": "fl-1200240-arritt-jon-assistant-principal"
 },
 {
-"name": "Maribel Jordan",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "CHARLOTTE",
-"schoolId": "",
-"districtId": "1200240",
-"city": "PORT CHARLOTTE",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://chc.yourcharlotteschools.net/staffdirectory",
-"scrapedAt": "2026-12-11",
-"id": "fl-1200240-jordan-maribel-principal"
-},
-{
 "name": "Jessi Bailey",
 "title": "Assistant Principal",
 "role": "assistant_principal",
@@ -201523,21 +200623,6 @@
 "sourceUrl": "https://chc.yourcharlotteschools.net/staffdirectory",
 "scrapedAt": "2026-12-11",
 "id": "fl-1200240-bailey-jessi-assistant-principal"
-},
-{
-"name": "Lisa Fleeman",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "CHARLOTTE",
-"schoolId": "",
-"districtId": "1200240",
-"city": "PORT CHARLOTTE",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://chc.yourcharlotteschools.net/staffdirectory",
-"scrapedAt": "2026-12-11",
-"id": "fl-1200240-fleeman-lisa-principal"
 },
 {
 "name": "Brianna Welsh",
@@ -203098,36 +202183,6 @@
 "sourceUrl": "https://www.academircharterschoolwest.com/acsw-administration/",
 "scrapedAt": "2026-12-11",
 "id": "fl-1200390-cindy-fonseca-assistant-principal"
-},
-{
-"name": "Class Website",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "MIAMI-DADE",
-"schoolId": "",
-"districtId": "1200390",
-"city": "MIAMI",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://www.academircharterschoolwest.com/faculty-and-staff/",
-"scrapedAt": "2026-12-11",
-"id": "fl-1200390-class-website-principal"
-},
-{
-"name": "Yvette Hernandez",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "MIAMI-DADE",
-"schoolId": "",
-"districtId": "1200390",
-"city": "MIAMI",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://www.academircharterschoolwest.com/faculty-and-staff/",
-"scrapedAt": "2026-12-11",
-"id": "fl-1200390-hernandez-yvette-principal"
 },
 {
 "name": "Niurka Davis",
@@ -216525,21 +215580,6 @@
 "id": "fl-1201530-alex-crawford-principal"
 },
 {
-"name": "Select Page",
-"title": "Latest Newsletter from Principal McDermott 12/4/26",
-"role": "principal",
-"school": "",
-"district": "PASCO",
-"schoolId": "",
-"districtId": "1201530",
-"city": "WESLEY CHAPEL",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://wchs.pasco.k12.fl.us/latest-newsletter-from-principal-mcdermott-12-4-26/",
-"scrapedAt": "2026-12-11",
-"id": "fl-1201530-page-select-principal"
-},
-{
 "name": "Brandon Dahlin-Bracciale",
 "title": "Principal",
 "role": "principal",
@@ -217380,21 +216420,6 @@
 "id": "fl-1201590-chandler-tania-assistant-principal"
 },
 {
-"name": "Anastasia Bobet",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "",
-"district": "POLK",
-"schoolId": "",
-"districtId": "1201590",
-"city": "LAKELAND",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://www.polk.edu/lakeland-gateway-to-college-high-school/administration-staff/",
-"scrapedAt": "2026-12-11",
-"id": "fl-1201590-anastasia-bobet-principal"
-},
-{
 "name": "Deborah Sulsona",
 "title": "Chief Financial Officer",
 "role": "central_office",
@@ -217723,21 +216748,6 @@
 "sourceUrl": "https://www.mckeelmulberry.com/staff-directory",
 "scrapedAt": "2026-12-11",
 "id": "fl-1201590-michelle-poppell-principal"
-},
-{
-"name": "Walkydia Murillo",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "MCKEEL ACADEMY MULBERRY",
-"district": "POLK",
-"schoolId": "S120159011025",
-"districtId": "1201590",
-"city": "LAKELAND",
-"state": "FL",
-"source": "scrape",
-"sourceUrl": "https://www.mckeelmulberry.com/staff-directory",
-"scrapedAt": "2026-12-11",
-"id": "fl-1201590-murillo-walkydia-principal"
 },
 {
 "name": "Kate Reed",
@@ -228433,21 +227443,6 @@
 "sourceUrl": "https://sites.muscogee.k12.ga.us/wesleyheights/",
 "scrapedAt": "2026-12-11",
 "id": "ga-1303870-peters-sironda-assistant-principal"
-},
-{
-"name": "Select Page",
-"title": "A Letter From Our Principal",
-"role": "principal",
-"school": "Wesley Heights Elementary School",
-"district": "Muscogee County",
-"schoolId": "S130387001427",
-"districtId": "1303870",
-"city": "Columbus",
-"state": "GA",
-"source": "scrape",
-"sourceUrl": "https://sites.muscogee.k12.ga.us/wesleyheights/administration/",
-"scrapedAt": "2026-12-11",
-"id": "ga-1303870-page-select-principal"
 },
 {
 "name": "Katie Mae Lettieri",
@@ -252450,21 +251445,6 @@
 "id": "md-2400510-davis-marlene-principal"
 },
 {
-"name": "Tamika Veney",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Imagine Foundations at Leeland PCS",
-"district": "Prince George's County Public Schools",
-"schoolId": "S240051001637",
-"districtId": "2400510",
-"city": "Upper Marlboro",
-"state": "MD",
-"source": "scrape",
-"sourceUrl": "https://imagineleeland.org/school-information/2026-2027-faculty-and-staff/",
-"scrapedAt": "2026-12-11",
-"id": "md-2400510-tamika-veney-principal"
-},
-{
 "name": "Sherilyn Reid-Williams",
 "title": "Principal",
 "role": "principal",
@@ -252613,21 +251593,6 @@
 "sourceUrl": "https://www.pgcps.org/mayaangelou/",
 "scrapedAt": "2026-12-11",
 "id": "md-2400510-barrie-kenneth-principal"
-},
-{
-"name": "Pamela Jameson",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Maya Angelou French Immersion",
-"district": "Prince George's County Public Schools",
-"schoolId": "S240051001554",
-"districtId": "2400510",
-"city": "Temple Hills",
-"state": "MD",
-"source": "scrape",
-"sourceUrl": "https://www.pgcps.org/schools/maya-angelou-french-immersion/about-us",
-"scrapedAt": "2026-12-11",
-"id": "md-2400510-jameson-pamela-principal"
 },
 {
 "name": "Tracy Oates",
@@ -262498,21 +261463,6 @@
 "sourceUrl": "https://www.vallivue.org/apps/pages/index.jsp?uREC_ID=1110773&type=d&pREC_ID=1353229",
 "scrapedAt": "2026-12-11",
 "id": "id-1600600-joey-palmer-superintendent"
-},
-{
-"name": "Jenny Titus",
-"title": "Superintendent's Secretary",
-"role": "superintendent",
-"school": "",
-"district": "VALLIVUE SCHOOL DISTRICT",
-"schoolId": "",
-"districtId": "1600600",
-"city": "CALDWELL",
-"state": "ID",
-"source": "scrape",
-"sourceUrl": "https://www.vallivue.org/apps/pages/index.jsp?uREC_ID=1110773&type=d&pREC_ID=1353229",
-"scrapedAt": "2026-12-11",
-"id": "id-1600600-jenny-titus-superintendent"
 },
 {
 "name": "Letha Blick",
@@ -293415,21 +292365,6 @@
 "id": "ut-4900360-chalmers-scott-principal"
 },
 {
-"name": "Kathy Roos",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Granite Technical Institute",
-"district": "Granite District",
-"schoolId": "S490036001119",
-"districtId": "4900360",
-"city": "SALT LAKE CITY",
-"state": "UT",
-"source": "scrape",
-"sourceUrl": "https://schools.graniteschools.org/gti/administration/",
-"scrapedAt": "2026-12-12",
-"id": "ut-4900360-kathy-roos-principal"
-},
-{
 "name": "Tyler Howe",
 "title": "Assistant Superintendent",
 "role": "superintendent",
@@ -296310,21 +295245,6 @@
 "id": "ut-4901140-bair-mike-assistant-principal"
 },
 {
-"name": "Alicia Gull",
-"title": "OFFICE MANAGER / PRINCIPAL\u2019S SECRETARY",
-"role": "principal",
-"school": "Dixie High",
-"district": "Washington District",
-"schoolId": "S490114000597",
-"districtId": "4901140",
-"city": "ST GEORGE",
-"state": "UT",
-"source": "scrape",
-"sourceUrl": "https://dhs.washk12.org/office-staff/",
-"scrapedAt": "2026-12-12",
-"id": "ut-4901140-alicia-gull-principal"
-},
-{
 "name": "Shaun Jaggi",
 "title": "Principal",
 "role": "principal",
@@ -296593,21 +295513,6 @@
 "sourceUrl": "https://mhs.washk12.org/office-staff/",
 "scrapedAt": "2026-12-12",
 "id": "ut-4901140-black-macee-assistant-principal"
-},
-{
-"name": "Jill Baker",
-"title": "Principal\u2019s Secretary",
-"role": "principal",
-"school": "Millcreek High",
-"district": "Washington District",
-"schoolId": "S490114000881",
-"districtId": "4901140",
-"city": "ST GEORGE",
-"state": "UT",
-"source": "scrape",
-"sourceUrl": "https://mhs.washk12.org/staff/",
-"scrapedAt": "2026-12-12",
-"id": "ut-4901140-baker-jill-principal"
 },
 {
 "name": "Dress Guidelines",
@@ -310123,6 +309028,21 @@
 "sourceUrl": "https://homeroom6.doe.state.nj.us/directory/",
 "scrapedAt": "2026-12-03",
 "id": "nj-3404110-lorocco-louise-sultana-central-office"
+},
+{
+"name": "Jonathan Toth",
+"title": "Business Administrator",
+"role": "central_office",
+"school": "",
+"district": "Edison Township School District",
+"schoolId": "",
+"districtId": "3404500",
+"city": "Edison",
+"state": "NJ",
+"source": "state",
+"sourceUrl": "https://homeroom6.doe.state.nj.us/directory/",
+"scrapedAt": "2026-12-03",
+"id": "nj-3404500-jonathan-toth-central-office"
 },
 {
 "name": "Timothy Havlusch",
@@ -704143,21 +703063,6 @@
 "sourceUrl": "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
 "scrapedAt": "2026-12-11",
 "id": "tx-4835100-casall-mackenzie-central-office"
-},
-{
-"name": "Special Ed Department",
-"title": "Principal",
-"role": "principal",
-"school": "HOSPITAL/HOMEBOUND",
-"district": "DALLAS ISD",
-"schoolId": "S481623006391",
-"districtId": "4816230",
-"city": "DALLAS",
-"state": "TX",
-"source": "state",
-"sourceUrl": "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
-"scrapedAt": "2026-12-11",
-"id": "tx-4816230-department-ed-special-principal"
 },
 {
 "name": "Fabiola Rivera",
@@ -1103008,21 +1101913,6 @@
 "sourceUrl": "https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active",
 "scrapedAt": "2026-12-11",
 "id": "tn-4701650-bernice-siler-principal"
-},
-{
-"name": "Harlan Fesmire - Contact",
-"title": "Principal",
-"role": "principal",
-"school": "",
-"district": "Henderson County Schools",
-"schoolId": "",
-"districtId": "4701800",
-"city": "Lexington",
-"state": "TN",
-"source": "state",
-"sourceUrl": "https://tnschooldirectory.tnedu.gov/Results/?customertypecode=100000001&srchstring=&statecode=Active",
-"scrapedAt": "2026-12-11",
-"id": "tn-4701800-contact-fesmire-harlan-principal"
 },
 {
 "name": "Nicholas Stephens",

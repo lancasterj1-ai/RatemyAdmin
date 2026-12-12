@@ -29,7 +29,7 @@ ROLE_PATTERNS = [
 _COMPILED = [(r, re.compile(p, re.I)) for r, p in ROLE_PATTERNS]
 
 # Titles that contain role words but aren't administrators teachers would rate
-EXCLUDE = re.compile(r"\b(secretary to|administrative assistant|assistant to|clerk|"
+EXCLUDE = re.compile(r"(?<!board )(?<!board/)\bsecretary\b(?! (of|to) the board)|\b(secretary to|administrative assistant|assistant to|clerk|"
                      r"principal'?s? (secretary|office)|bus|custodial|custodian|cafeteria|aide|"
                      r"buildings?|grounds|facilities|maintenance|transportation|food service|nutrition|"
                      r"security|payroll|purchasing|accounts|meet the|message from|welcome from|office of the|confidential|administrative (asst|assistant)|asst\.? to)\b|'s (welcome|corner|message|page|desk|blog)\b", re.I)

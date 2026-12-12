@@ -400,7 +400,7 @@ def host_of(u):
     return urllib.parse.urlparse(u or "").netloc.lower().removeprefix("www.")
 
 # school names that land in a "person" column ("Ackerman Elementary School", "Rocketship Discovery Prep")
-NOT_PERSON = re.compile(r"\b(school|academy|elementary|prep|institute|program|campus|charter|district|sch|jr-sr|k-?12)\b", re.I)
+NOT_PERSON = re.compile(r"\b(school|academy|elementary|prep|institute|program|campus|charter|district|sch|jr-sr|k-?12|department|departments)\b|^select |contact$", re.I)
 _NICK = None
 
 
