@@ -1929,8 +1929,8 @@ function profileBody(a,rel){
    ${st.n<3?`<div class="early">Early: based on ${st.n} rating${st.n===1?"":"s"}. Averages settle as more people rate.</div>`:""}
    <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">out of 5 · ${st.n} rating${st.n===1?"":"s"}</div></div>
      ${st.again!==null?`<div class="kpi"><b>${st.again}%</b><span>would choose again (${st.agN})</span></div>`:""}</div>
-   <div class="sh3">By area</div>
-   <div class="bars">${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
+   ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
+   <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
    ${st.tags.length?`<div class="sh3">What people say</div><div class="tagc">${st.tags.slice(0,8).map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
    ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>`:""}
      ${v.id===ridFor(key)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
@@ -2136,21 +2136,12 @@ function renderSchoolPage(){
 function renderPersonPage(){
   if(!PP||$("vPerson").hidden)return;
   const a=PP.a,d=a.d,s=a.school,mine=myEntry(a);
-  const src=a.src===0?"State directory":a.src===2?"County directory":a.src===3?"Added by a visitor, reviewed by the site":"School website";
-  const others=s?s.people.filter(x=>x!==a).sort((x,y)=>ORDER.indexOf(x.role)-ORDER.indexOf(y.role)||x.name.localeCompare(y.name)):d.people.filter(x=>x!==a&&x.role<=1).slice(0,8);
   $("personPage").innerHTML=`${crumbs([["State",stName(d.fips),"#"+a.abbr],["District",d.name,distHref(d)],...(s&&s.name!==d.name?[["School",s.name,schoolHref(s)]]:[]),[ROLES[a.role],a.name,""]])}
-  <div class="dtop"><div><div class="eyebrow">${esc(ROLES[a.role])}</div><h1>${esc(a.name)}</h1>
-    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>, `:""}${!s||s.name!==d.name?`<a href="${esc(distHref(d))}">${esc(d.name)}</a>, `:""}${esc(a.abbr)}</div>
-    <div class="fine" style="margin-top:6px">Source: ${esc(src)}${a.url?` · <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.host)}</a>`:""} · found ${esc(a.date)}</div></div>
+  <div class="dtop"><div><h1>${esc(a.name)}</h1>
+    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
-  <div class="drow">
-    <section class="box supbox pbody" aria-label="Ratings">${profileBody(a,PP.rel)}<p class="fine" style="margin-top:18px">Ratings are the opinions of the people who posted them.</p></section>
-    <aside class="box offbox" aria-labelledby="oth"><h2 id="oth" style="font-size:18px;margin-bottom:4px">${s?`Also at ${esc(s.name)}`:`Also at ${esc(d.name)}`}</h2>
-      ${others.length?others.map(x=>leaderRow(x)).join(""):`<p class="sub">No one else listed yet.</p>`}
-      <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">${s?`<a class="btn" href="${esc(schoolHref(s))}">School page</a>`:""}<a class="btn" href="${esc(distHref(d))}">District page</a></p>
-      ${addCta(s?{s}:{d})}
-      <p class="fine" style="margin-top:12px">Has ${esc(a.name.split(" ")[0])} left, or is a detail wrong? <button class="linkbtn" data-add-r="${a.i}">Suggest an update</button></p></aside>
-  </div>`;
+  <section class="box pbody" style="margin-top:24px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>
+  <p class="fine" style="margin-top:14px">Ratings are the opinions of the people who posted them. Has ${esc(a.name.split(" ")[0])} left, or is something wrong? <button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit">Suggest an update</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
 }
 function showOnMap(d,s){
