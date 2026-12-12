@@ -26,6 +26,7 @@ jobs:
           # scheduled runs work through the states that publish no usable directory file
           STATES="${{ inputs.states || 'AK,AL,AZ,CO,CT,DC,DE,FL,GA,HI,ID,LA,MA,MD,ME,MN,MO,MS,MT,NC,ND,NH,NM,NY,OH,OR,RI,SC,UT,WI,WV,WY' }}"
           if [ "${{ inputs.mode || 'new' }}" = "new" ]; then
+            python seed_sites.py || true   # fill district websites federal data lacks (Idaho)
             python rma.py crawl --states "$STATES" --limit 100000 --max-minutes 280
           else
             python rma.py crawl --states "$STATES" --retry --browser --limit 100000 --max-minutes 280
