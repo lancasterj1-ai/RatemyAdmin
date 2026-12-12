@@ -1435,13 +1435,13 @@ function loadGeo(st){if(!(st in geoCache))geoCache[st]=d3.json(`geo/${encodeURIC
 // d3 wants outer rings clockwise; flip any shape that came out inside-out
 function rewind(f){const g=f.geometry,r=p=>p.forEach(x=>x.reverse());if(g.type==="Polygon")r(g.coordinates);else if(g.type==="MultiPolygon")g.coordinates.forEach(r)}
 const distOf=n=>districts.find(d=>d.name===n&&d.fips===S.state);
-const zoom=d3.zoom().scaleExtent([1,160]).on("zoom",e=>{root.attr("transform",e.transform);S.k=e.transform.k;restyle()});
+const zoom=d3.zoom().scaleExtent([1,400]).on("zoom",e=>{root.attr("transform",e.transform);S.k=e.transform.k;restyle()});
 svg.call(zoom).on("dblclick.zoom",null);
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const info=id=>index.states[id];
 
 function zoomTo(b,pad=.85,kmin=1){
-  const [[x0,y0],[x1,y1]]=b,k=Math.max(kmin,Math.min(160,pad/Math.max((x1-x0)/W,(y1-y0)/H)));
+  const [[x0,y0],[x1,y1]]=b,k=Math.max(kmin,Math.min(400,pad/Math.max((x1-x0)/W,(y1-y0)/H)));
   svg.transition().duration(reduce?0:750).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2));
 }
 function restyle(){
