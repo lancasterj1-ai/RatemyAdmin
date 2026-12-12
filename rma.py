@@ -399,6 +399,41 @@ SCHOOL_WORDS = set("school schools elementary middle high intermediate primary a
 def host_of(u):
     return urllib.parse.urlparse(u or "").netloc.lower().removeprefix("www.")
 
+# school names that land in a "person" column ("Ackerman Elementary School", "Rocketship Discovery Prep")
+NOT_PERSON = re.compile(r"\b(school|academy|elementary|prep|institute|program|campus|charter|district|sch|jr-sr|k-?12)\b", re.I)
+_NICK = None
+
+
+def same_person(a, b):
+    """'Mike Candela' / 'Michael Candela', 'Jess Smith' / 'Jessica Smith', 'Merita Euell' / 'Merita Eull'."""
+    global _NICK
+    if _NICK is None:
+        _NICK = defaultdict(set)
+        f = Path(__file__).parent / "sources" / "nicknames.csv"
+        if f.exists():
+            for r in csv.DictReader(open(f, encoding="utf-8")):
+                x, y = r["name1"].lower(), r["name2"].lower()
+                _NICK[x].add(y); _NICK[y].add(x)
+    def parts(n):
+        w = [x for x in re.findall(r"[a-z'\-]+", n.lower()) if len(x) > 1 and x not in ("jr", "sr", "ii", "iii")]
+        return (w[0], w[-1]) if len(w) >= 2 else (None, None)
+    (f1, l1), (f2, l2) = parts(a), parts(b)
+    if not f1 or not f2:
+        return False
+    same_first = f1 == f2 or f2 in _NICK[f1] or (min(len(f1), len(f2)) >= 3 and (f1.startswith(f2) or f2.startswith(f1)))
+    if not same_first:
+        return False
+    if l1 == l2:
+        return True
+    if f1 != f2 or min(len(l1), len(l2)) < 4 or abs(len(l1) - len(l2)) > 1:
+        return False
+    # one letter added, dropped or changed
+    i = 0
+    while i < min(len(l1), len(l2)) and l1[i] == l2[i]:
+        i += 1
+    return l1[i + 1:] == l2[i + 1:] or l1[i + 1:] == l2[i:] or l1[i:] == l2[i + 1:]
+
+
 def school_mentioned(school, *texts):
     """True when a distinctive word of the school's name appears in the title or page URL."""
     keys = [w for w in re.findall(r"[a-z0-9]+", school.lower()) if w not in SCHOOL_WORDS and (len(w) >= 4 or w.isdigit())]
@@ -444,7 +479,8 @@ def cmd_export(a):
             # re-check with the current filters so old crawls benefit from fixes
             name, title = fix_split_name(name, clean_title(title))
             role = classify(title)
-        if not role or (source != "state" and not looks_like_name(name)):
+        if not role or (source != "state" and not looks_like_name(name)) or NOT_PERSON.search(name) \
+                or re.sub(r"\W+", "", name.lower()) == re.sub(r"\W+", "", (oname or "").lower()):
             dropped += 1
             continue
         dname, dweb = dist.get(did, (district, ""))
@@ -497,6 +533,23 @@ def cmd_export(a):
         named = [(i, n) for i, n in schools_in[r["districtId"]] if school_mentioned(n, r["title"])]
         r["schoolId"], r["school"] = named[0] if len(named) == 1 else ("", "")
         moved += 1
+    # the same person listed twice under slightly different names: keep the state's version, else the longer name
+    groups, merged = defaultdict(list), 0
+    for k, r in best.items():
+        groups[(k[0], k[1], r["schoolId"], r["role"])].append(k)
+    for ks in groups.values():
+        if len(ks) < 2:
+            continue
+        for i, ka in enumerate(ks):
+            for kb in ks[i + 1:]:
+                if ka not in best or kb not in best or not same_person(best[ka]["name"], best[kb]["name"]):
+                    continue
+                ra, rb = best[ka], best[kb]
+                keep_a = (ra["source"] == "state") > (rb["source"] == "state") or \
+                    ((ra["source"] == "state") == (rb["source"] == "state") and len(ra["name"]) >= len(rb["name"]))
+                del best[kb if keep_a else ka]
+                merged += 1
+    print(f"merged {merged} duplicate listings of the same person")
     admins = []
     for (st, did, n), r in best.items():
         r["id"] = re.sub(r"[^a-z0-9]+", "-", f"{st}-{did}-{n}-{r['role']}".lower()).strip("-")[:120]
