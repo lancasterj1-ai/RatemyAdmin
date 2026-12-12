@@ -2119,15 +2119,12 @@ function renderSchoolPage(){
   const s=SP.s,d=s.d,ppl=s.people.slice().sort((a,b)=>ORDER.indexOf(a.role)-ORDER.indexOf(b.role)||a.name.localeCompare(b.name));
   const sups=d.people.filter(a=>a.role===0&&!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
   $("schoolPage").innerHTML=`${crumbs([["State",stName(s.st),"#"+s.abbr],...(s.name!==d.name?[["District",d.name,distHref(d)]]:[]),["School",s.name,""]])}
-  <div class="dtop"><div><div class="eyebrow">School</div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
+  <div class="dtop"><div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-add-s="${s.i}">+ Add an administrator</button></div></div>
   <div class="drow">
     <section class="box supbox" aria-labelledby="slh"><h2 id="slh" style="font-size:20px;margin-bottom:4px">School leaders</h2>
       ${ppl.length?ppl.map(a=>leaderRow(a)).join(""):`<p class="sub">We don't have this school's leaders yet.</p>`}
       ${addCta({s})}</section>
-    <aside class="box offbox" aria-labelledby="sdh"><h2 id="sdh" style="font-size:18px;margin-bottom:4px">District</h2>
-      ${sups.map(a=>leaderRow(a)).join("")}
-      <p style="margin-top:12px"><a class="btn" href="${esc(distHref(d))}">${esc(d.name)} page</a></p></aside>
   </div>
 `;
 }
