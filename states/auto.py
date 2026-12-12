@@ -75,13 +75,13 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
         print(f"  {st}: no rows"); return
     cols = list(rows[0])
     gs = groups(cols, kind)
-    c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked|phone|contact|email|title i\b|number")
+    c_title = col(cols, [r"title|position|pos\.|role|job|assignment"], avoid=r"name|first|last|salutation|begin|expire|date|org|linked|phone|contact|email|title (i|1)\b|number")
     c_nces_s = col(cols, [r"nces"], avoid=r"dist|lea|agency|corp")
     c_nces_d = col(cols, [r"nces"], avoid=r"school|sch\b|building|site")
     c_sch = col(cols, [r"branch"]) or col(cols, [r"school|building|site|campus|bldg|attendance center|entity|location", r"number|code|\bid\b|\bno\b|num|#"], avoid=r"nces|aun|district|lea|isd|county|agreement|type|chartering|phone|first|last|name|zip")
     c_any = col(cols, [r"^(lea|lea code|org(anization)? ?(#|code|number|id)|irn|entity code|org id|agencyid|agency id)$"])
     c_dist = col(cols, [r"district|\blea\b|corporation|division|county.?district|\bsau\b|\bdist\b|agency|aun|irn", r"number|code|\bid\b|\bno\b|num|#|aun|irn"], avoid=r"nces|congress|legislat|senat|house|phone|first|last|zip")
-    c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|location.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
+    c_sname = col(cols, [r"org.?id.?title|entityofficialname|school.?name|building.?name|site.?name|location.?name|instname|school|building|site|campus|attendance center|facility"], avoid=r"number|code|\bid\b|#|type|level|grade|principal|first|last|nces|phone|mail|addr|web|zip")
     c_dname = col(cols, [r"district|\blea\b|corporation|division|agency"], avoid=r"number|code|\bid\b|type|first|last|nces|phone|mail|addr|web|zip|superintendent")
     c_city = col(cols, [r"city"], avoid=r"mail")
     if show:
