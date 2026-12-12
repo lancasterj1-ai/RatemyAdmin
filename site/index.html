@@ -156,6 +156,7 @@ header .logo{color:var(--ink);text-decoration:none}
 .drow{display:flex;flex-wrap:wrap;gap:20px;margin-top:26px;align-items:flex-start}
 .box{border:1px solid var(--line);border-radius:14px;padding:20px}
 .supbox{flex:999 1 520px}.offbox{flex:1 1 300px}
+.fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -1991,10 +1992,48 @@ document.addEventListener("click",e=>{
   const b=e.target.closest("[data-add-s],[data-add-d],[data-add-r]");if(!b)return;
   e.preventDefault();e.stopPropagation();
   const role=b.dataset.addRole!=null?+b.dataset.addRole:null;
-  if(b.dataset.addR!=null)openAdd({replaces:admins[+b.dataset.addR]});
+  if(b.dataset.addR!=null)openFix(admins[+b.dataset.addR]);
   else if(b.dataset.addS!=null)openAdd({s:schools[+b.dataset.addS],role});
   else openAdd({d:districts[+b.dataset.addD],role});
 },true);
+// "something wrong?": one tap for the common fixes; nothing changes on the site until the owner approves
+const FIX=[["left","No longer works here","Who replaced them?",false],["title","Wrong title","Correct title",true],["school","Works at a different school","Which school?",true],["spell","Name is misspelled","Correct spelling",true],["other","Something else","What's wrong?",true]];
+const goneN=a=>{const g=RT.docs.get(rkey(a))?.gone;return g&&typeof g==="object"?Object.keys(g).length:0};
+function openFix(a){
+  if(!needDb())return;
+  const dlg=$("addDlg"),d=a.d,s=a.school;
+  dlg.innerHTML=`<form method="dialog" novalidate><div class="shd"><div><h2 id="addTitle">What needs fixing?</h2><div class="sub">${esc(a.name)} · ${esc(a.title||ROLES[a.role])}</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody"><div class="fixopts" role="radiogroup" aria-label="What needs fixing">${FIX.map(([k,l],i)=>`<label class="fixopt"><input type="radio" name="fx" value="${i}"><span>${esc(l)}</span></label>`).join("")}</div>
+    <div class="fld" id="fxMore" hidden style="margin-top:14px"><label for="fxIn" id="fxLab"></label><input id="fxIn" maxlength="80" autocomplete="off"></div></div>
+  <div class="sfoot"><span class="err" id="fxErr" role="alert"></span><button type="submit" class="btn pri" disabled>Send</button></div></form>`;
+  const form=dlg.querySelector("form"),btn=form.querySelector("[type=submit]");
+  form.querySelector("[data-x]").onclick=()=>dlg.close();
+  form.querySelectorAll("input[name=fx]").forEach(r=>r.onchange=()=>{const f=FIX[+r.value];btn.disabled=false;$("fxErr").textContent="";
+    $("fxMore").hidden=false;$("fxLab").innerHTML=esc(f[2])+(f[3]?"":` <span style="font-weight:400;color:var(--mute)">(optional)</span>`);
+    $("fxIn").value=f[0]==="title"?(a.title||""):f[0]==="spell"?a.name:"";$("fxIn").focus()});
+  form.onsubmit=async e=>{
+    e.preventDefault();const r=form.querySelector("input[name=fx]:checked");if(!r)return;
+    const [k,l,,req]=FIX[+r.value],v=$("fxIn").value.replace(/\s+/g," ").trim().slice(0,80);
+    if(req&&!v){$("fxErr").textContent="Add a few words so we can fix it.";return}
+    if((k==="spell"||(k==="left"&&v))&&(!/\s/.test(v)||v.length<4)){$("fxErr").textContent="Use a first and last name.";return}
+    const at=new Date().toISOString(),base={fips:d.fips,lid:d.id,nces:s?s.id:"",st:a.abbr,where:s?s.name:d.name,dname:d.name,replaces:rkey(a),replacesName:a.name,how:-1,url:"",status:"pending",at,label:l};
+    const item=k==="left"?{...base,kind:v?"add":"left",name:v,role:a.role,title:a.title||ROLES[a.role]}
+      :k==="title"?{...base,kind:"add",name:a.name,role:a.role,title:v}
+      :k==="spell"?{...base,kind:"add",name:v,role:a.role,title:a.title||ROLES[a.role]}
+      :{...base,kind:"note",name:a.name,role:a.role,title:a.title||"",note:v};
+    btn.disabled=true;
+    try{
+      const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+      await RT.db.doc(`suggestions/${RT.uid}`).set({at});
+      await RT.db.doc(`suggestions/${RT.uid}/items/${id}`).set(item);
+      if(k==="left"){   // count distinct people who say this person left; three or more shows a quiet "may have moved on"
+        const key=rkey(a),ref=RT.db.collection("ratings").doc(key),rid=ridFor(key),meta={dk:distKey(d),name:a.name,title:a.title||ROLES[a.role],st:a.abbr,where:s?s.name:d.name};
+        const sn=await ref.get();if(sn.exists)await ref.update({gone:{[rid]:true}});else await ref.set({...meta,r:{},gone:{[rid]:true}})}
+      dlg.close();toast("Thanks. We'll check it.");
+    }catch(err){console.error(err);$("fxErr").textContent=writeErr(err);btn.disabled=false}
+  };
+  dlg.showModal();dlg.scrollTop=0;
+}
 function openAdd(ctx){
   if(!needDb())return;
   if(!ctx.s&&!ctx.d&&!ctx.replaces)return pickPlace(ctx);
@@ -2091,19 +2130,19 @@ async function openReview(){
     for(const u of users.docs){const its=await RT.db.collection(`suggestions/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
     const pend=items.filter(x=>x.status==="pending").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
     $("navReview").textContent=`Review additions${pend.length?` (${pend.length})`:""}`;
-    $("revBody").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>
+    $("revBody").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.label?`${x.replacesName}: ${x.label.toLowerCase()}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>${x.label&&(x.kind==="add"||x.kind==="note")?`<div>${esc(x.kind==="note"?x.note:x.name!==x.replacesName?(x.label.startsWith("No longer")?"Replaced by ":"Should be ")+x.name:"Title should be "+x.title)}</div>`:""}
       <div class="meta">${esc(x.where)}${x.where!==x.dname?` · ${esc(x.dname)}`:""}, ${esc(x.st)}${x.replacesName&&x.kind!=="left"?` · replaces ${esc(x.replacesName)}`:""}</div>
-      <div class="meta">${esc(HOW[x.how]||"")}${x.url&&/^https:\/\//i.test(x.url)?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">check source</a>`:""} · sent ${esc(String(x.at||"").slice(0,10))}</div>
-      ${x.note?`<p style="margin:6px 0 0">${esc(x.note)}</p>`:""}
-      <div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">Approve</button><button class="btn sm" data-no="${k}">Reject</button></div></div>`).join(""):`<p class="sub">Nothing waiting for review.</p>`;
+      <div class="meta">${esc(HOW[x.how]||"Visitor report")}${x.url&&/^https:\/\//i.test(x.url)?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">check source</a>`:""} · sent ${esc(String(x.at||"").slice(0,10))}</div>
+      ${x.note&&x.kind!=="note"?`<p style="margin:6px 0 0">${esc(x.note)}</p>`:""}
+      <div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">${x.kind==="note"?"Mark done":"Approve"}</button><button class="btn sm" data-no="${k}">Reject</button></div></div>`).join(""):`<p class="sub">Nothing waiting for review.</p>`;
     $("revBody").onclick=async e=>{
       const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]");if(!ok&&!no)return;
       const x=pend[+(ok||no).dataset[ok?"ok":"no"]];(ok||no).closest(".revitem").style.opacity=.5;
       try{
-        if(ok){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at};
+        if(ok&&x.kind!=="note"){const rec={name:x.kind==="left"?"":x.name,title:x.title||"",role:x.role,fips:x.fips,lid:x.lid,nces:x.nces||"",replaces:x.replaces||"",at:x.at};
           await RT.db.doc(`added/${x.id}`).set(rec);ADDED.push({id:x.id,...rec});injectAdded(x.fips);refreshAll()}
         await RT.db.doc(`suggestions/${x.uid}/items/${x.id}`).update({status:ok?"approved":"rejected"});
-        (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?"Approved and now on the site.":"Rejected."}</p>`;
+        (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?(x.kind==="note"?"Marked done.":"Approved and now on the site."):"Rejected."}</p>`;
       }catch(err){console.error(err);toast(writeErr(err))}
     };
   }catch(err){console.error(err);$("revBody").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
@@ -2159,10 +2198,10 @@ function renderPersonPage(){
   const a=PP.a,d=a.d,s=a.school,mine=myEntry(a);
   $("personPage").innerHTML=`${crumbs([["State",stName(d.fips),"#"+a.abbr],["District",d.name,distHref(d)],...(s&&s.name!==d.name?[["School",s.name,schoolHref(s)]]:[]),[ROLES[a.role],a.name,""]])}
   <div class="dtop"><div><h1>${esc(a.name)}</h1>
-    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}</div></div>
+    <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
   <section class="box pbody" style="margin-top:24px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>
-  <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit">Suggest a correction</button></p>`;
+  <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Something wrong?</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
 }
 function showOnMap(d,s){
