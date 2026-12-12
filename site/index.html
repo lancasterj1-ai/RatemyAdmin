@@ -162,18 +162,26 @@ header .logo{color:var(--ink);text-decoration:none}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#1a1a1a;font-weight:700;font-size:15.5px;min-height:46px;padding:10px 22px;border-radius:99px;box-shadow:0 4px 14px color-mix(in srgb,var(--gold) 45%,transparent);transition:transform .12s,box-shadow .12s}
 .btn.go:hover{transform:translateY(-1px);box-shadow:0 7px 20px color-mix(in srgb,var(--gold) 60%,transparent)}
 .btn.go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.scards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
-.scard{position:relative;display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--bg);transition:border-color .12s,box-shadow .12s,transform .12s}
-.scard:not(.none):hover{border-color:var(--blue);box-shadow:0 10px 26px #00000014;transform:translateY(-2px)}
-.scard .stop{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute)}
-.scard .stop a{color:var(--mute);font-weight:600;text-decoration:none;position:relative;z-index:1}.scard .stop a:hover{color:var(--blue);text-decoration:underline}
-.scard a.pname{font:700 21px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin-top:6px;display:flex;align-items:center;gap:6px;text-decoration:none}
-.scard a.pname::after{content:"";position:absolute;inset:0;border-radius:16px}
-.scard .chev{color:var(--blue);font-size:24px;line-height:1;transition:transform .12s}.scard:hover .chev{transform:translateX(3px)}
-.scard .prole{font-size:14px;color:var(--mute)}.scard .more{font-size:13px}
-.scard .prole a,.scard .more a,.scard button{position:relative;z-index:1}
-.scard .cfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:14px}
-.scard .srate{font-size:13.5px;color:var(--mute)}.offbox{flex:1 1 300px}
+.srows{border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.srow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:16px 20px;padding:18px 20px;border-top:1px solid var(--line);align-items:start}.srow:first-child{border-top:0}
+.schip{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .12s,box-shadow .12s}
+.schip:hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
+.sico{flex:none;width:40px;height:40px;border-radius:10px;background:var(--soft);color:var(--blue);display:flex;align-items:center;justify-content:center}
+.stx,.ltx{display:flex;flex-direction:column;gap:1px;min-width:0}.stx b{font-weight:700;font-size:15.5px;color:var(--ink)}
+.stx small,.ltx em{font-size:13px;font-weight:600;color:var(--blue);font-style:normal}
+.leads{display:flex;flex-direction:column;gap:10px}
+.lcard{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding:10px 12px 10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);transition:border-color .12s,box-shadow .12s}
+.lcard:hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
+.lmain{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+.lmain::after{content:"";position:absolute;inset:0;border-radius:12px}
+.av{flex:none;width:42px;height:42px;border-radius:99px;background:color-mix(in srgb,var(--blue) 12%,var(--bg));color:var(--blue);display:flex;align-items:center;justify-content:center;font:700 14px Inter,sans-serif}
+.ltx b{font-weight:700;font-size:16.5px;color:var(--ink)}.ltx small{font-size:13px;color:var(--mute)}
+.lact{display:flex;align-items:center;gap:14px;margin-left:auto;position:relative;z-index:1}
+.lact .nr{font-size:13.5px;color:var(--mute);white-space:nowrap}
+.lact .btn.go{min-height:42px;padding:8px 18px;font-size:14.5px}
+.lnone{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14.5px;padding:10px 2px}
+.lmore{font-size:13.5px;font-weight:600;padding-left:4px}
+@media(max-width:720px){.srow{grid-template-columns:minmax(0,1fr)}}.offbox{flex:1 1 300px}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
 .ccard{left:12px;top:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 24px);display:flex;flex-direction:column;padding:14px 6px 6px 14px}
@@ -2386,6 +2394,7 @@ function renderPersonPage(){
     bs.onmouseleave=()=>lit(0);
     bs.closest(".ratecta").onclick=()=>openRate(a)}
 }
+function initials(n){const w=String(n||"").replace(/[^A-Za-z\s'-]/g," ").split(/\s+/).filter(Boolean);return((w[0]||"")[0]||"").toUpperCase()+((w.length>1?w[w.length-1]:"")[0]||"").toUpperCase()}
 function showOnMap(d,s){
   location.hash="";
   setState(d.fips,false);
@@ -2632,19 +2641,16 @@ function renderDistrictPage(){
     <p style="margin:14px 0 0"><button class="linkbtn" data-add-d="${districts.indexOf(d)}">+ Add someone at the district office</button></p>
   </section>
   <section class="dsec" id="dschools" aria-labelledby="schh">
-    <div class="bar2"><h2 id="schh">Schools and principals</h2>
+    <div class="bar2"><h2 id="schh">Schools and leaders</h2>
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
-    ${sch.length?`<div class="scards">
-      ${shown.map(({s,lead,ps})=>{const others=s.people.filter(a=>!lead.includes(a)),a=lead[0];return`<article class="scard${a?"":" none"}">
-        <div class="stop"><a href="${esc(schoolHref(s))}">${esc(s.name)}</a></div>
-        ${a?`<a class="plink pname" href="${esc(personHref(a))}">${esc(a.name)}<span class="chev" aria-hidden="true">›</span></a>
-        <div class="prole">${esc(a.role===3?(a.title||"Assistant principal"):"Principal")}${lead.length>1?` · also ${lead.slice(1).map(x=>`<a href="${esc(personHref(x))}">${esc(x.name)}</a>`).join(", ")}`:""}</div>`
-        :`<div class="prole">Principal not listed yet</div>`}
-        ${others.length?`<div class="more"><a href="${esc(schoolHref(s))}">+ ${others.length} more at this school</a></div>`:""}
-        <div class="cfoot">${a?`<span class="srate">${ps.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(ps)}</button>`:"No ratings yet"}</span>
-          <button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button>`
-          :`<button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button>`}</div>
-      </article>`}).join("")}
+    ${sch.length?`<div class="srows">
+      ${shown.map(({s,ps})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,4),others=s.people.filter(a=>!top.includes(a));return`<div class="srow">
+        <a class="schip" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><b>${esc(s.name)}</b><small>View school ›</small></span></a>
+        <div class="leads">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="lcard"><a class="lmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}</small><em>View profile ›</em></span></a>
+          <div class="lact">${pa.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(pa)}</button>`:`<span class="nr">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")
+          :`<div class="lnone">Principal not listed yet <button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}
+          ${others.length?`<a class="lmore" href="${esc(schoolHref(s))}">+ ${others.length} more at this school</a>`:""}</div>
+      </div>`}).join("")}
     </div>
     ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div></div>`:""}
     ${rows.length>shown.length?`<p class="sub" style="margin-top:10px">Showing ${shown.length} of ${rows.length} schools · <button class="linkbtn" data-more>Show all</button></p>`:""}`:`<p class="sub">No schools on file for this district.</p>`}
