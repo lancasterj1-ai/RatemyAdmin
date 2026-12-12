@@ -164,6 +164,10 @@ header .logo{color:var(--ink);text-decoration:none}
 .btn.go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .shdr{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;margin-bottom:16px;background:var(--soft);border-radius:10px;font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 .sblocks{display:flex;flex-direction:column;gap:28px}
+.sname{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.savg{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line);font:700 13.5px Inter,sans-serif;color:var(--ink);white-space:nowrap}
+.savg .st,.dsum .st{color:var(--star)}.savg .cnt{font-weight:500;color:var(--mute)}
+.dsum{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:15px}.dsum b{font-size:17px}.dsum span:last-child{color:var(--mute)}
 .sblock{display:flex;flex-direction:column;gap:10px}
 .sbar{display:flex;align-items:center;gap:14px;padding:12px 16px;border:1.5px solid color-mix(in srgb,var(--blue) 22%,var(--bg));border-radius:14px;background:color-mix(in srgb,var(--blue) 5%,var(--bg));text-decoration:none;color:var(--ink);transition:border-color .12s,box-shadow .12s}
 .sbar:hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
@@ -2631,13 +2635,8 @@ function renderDistrictPage(){
   const shown=rows.slice(0,DP.limit);
   $("distPage").innerHTML=`
   ${crumbs([["State",stName,"#"+st.st],["District",d.name,""]])}
-  <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"} · ${everyone.length} administrator${everyone.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div></div>
+  <div class="dtop"><div><h1>${esc(d.name)}</h1><div class="sub">${sch.length} school${sch.length===1?"":"s"} · ${everyone.length} administrator${everyone.length===1?"":"s"}${city?` · ${esc(city)}, ${esc(st.st)}`:` · ${esc(st.st)}`}${web?` · <a href="${esc(web)}" target="_blank" rel="noopener">${esc(d.web.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""))}</a>`:""}</div>${ds.n>=3?`<div class="dsum"><span class="st" aria-hidden="true">★</span><b>${ds.o.toFixed(1)}</b><span>across ${ds.n.toLocaleString()} ratings of district leaders</span></div>`:""}</div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-d="${districts.indexOf(d)}">+ Add an administrator</button></div></div>
-  ${ds.n?`<div class="dkpis">
-    <div class="dkpi"><b><span style="color:var(--star)">★</span> ${ds.o.toFixed(1)}</b><span>Average across ${rated} rated leader${rated===1?"":"s"}</span></div>
-    <div class="dkpi"><b>${ds.n.toLocaleString()}</b><span>Rating${ds.n===1?"":"s"}</span></div>
-    ${best?`<div class="dkpi"><b style="font-size:20px;line-height:1.3">${esc(DIMS[best[1]][0])}</b><span>Highest-rated area</span></div>`:""}
-  </div>`:""}
   <section class="box" style="margin-top:24px" aria-label="District leadership">
     <div class="eyebrow">${sups.length>1?"Superintendents":"Superintendent"}</div>
     ${sups.length?sups.map(supCard).join(`<hr class="dhr">`):`<p class="sub" style="margin-top:8px">We haven't found the superintendent yet. <button class="linkbtn" data-add-d="${districts.indexOf(d)}" data-add-role="0">Add the superintendent</button></p>`}
@@ -2650,8 +2649,8 @@ function renderDistrictPage(){
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
     ${sch.length?`<div class="shdr" aria-hidden="true"><span>School</span><span>Leaders below each school</span></div>
     <div class="sblocks">
-      ${shown.map(({s})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,6),others=s.people.filter(a=>!top.includes(a));return`<div class="sblock">
-        <a class="sbar" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><b>${esc(s.name)}</b><small>View school ›</small></span>${others.length?`<span class="crowd" aria-label="${others.length} more ${others.length===1?"person":"people"} at this school">${others.slice(0,3).map(o=>`<span class="cav" aria-hidden="true">${esc(initials(o.name))}</span>`).join("")}${others.length>3?`<span class="cav more" aria-hidden="true">+${others.length-3}</span>`:""}</span>`:""}</a>
+      ${shown.map(({s})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,6),others=s.people.filter(a=>!top.includes(a)),sp=personStats(s.people);return`<div class="sblock">
+        <a class="sbar" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><span class="sname"><b>${esc(s.name)}</b>${sp.n>=3?`<span class="savg" aria-label="School average ${sp.o.toFixed(1)} out of 5 from ${sp.n} ratings"><span class="st" aria-hidden="true">★</span>${sp.o.toFixed(1)}<span class="cnt">· ${sp.n} ratings</span></span>`:""}</span><small>View school ›</small></span>${others.length?`<span class="crowd" aria-label="${others.length} more ${others.length===1?"person":"people"} at this school">${others.slice(0,3).map(o=>`<span class="cav" aria-hidden="true">${esc(initials(o.name))}</span>`).join("")}${others.length>3?`<span class="cav more" aria-hidden="true">+${others.length-3}</span>`:""}</span>`:""}</a>
         <div class="tiles">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="tile"><a class="tmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}</small><em>View profile ›</em></span></a>
           <div class="tact">${pa.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(pa)}</button>`:`<span class="nr">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")
           :`<div class="tile tnone"><span>Principal not listed yet</span><button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}</div>
