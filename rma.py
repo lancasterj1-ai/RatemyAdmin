@@ -438,6 +438,8 @@ def cmd_export(a):
         if source == "state":
             if role == "superintendent":
                 official_supt[(st, did)].add(name_key(name))
+            elif role == "supervisor":      # state files get the same supervisor rule as crawled pages
+                role = classify(title)
         else:
             # re-check with the current filters so old crawls benefit from fixes
             name, title = fix_split_name(name, clean_title(title))
