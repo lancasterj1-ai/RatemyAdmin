@@ -15,9 +15,9 @@ for val, fmt in (("RadioUSD13", "Excel"), ("RadioUSD3", "PDF")):
                           extra={"ctl00$MainContent$rblFormat": fmt, "ctl00$MainContent$RadioGroup1": val})
         print(f"\n== KS {val} {fmt}: {r.headers.get('content-type')} {r.headers.get('content-disposition')} {len(r.content)} bytes")
         if fmt == "Excel":
-            rows = table(r.content)
+            rows = table(r.content, find="Organization #")
             print("  rows:", len(rows), "columns:", list(rows[0]) if rows else None)
-            for x in rows[:4]:
+            for x in [y for y in rows if any(re.search(r'princip|admin', str(v), re.I) for v in y.values())][:4] or rows[:4]:
                 print("   ", json.dumps(x, default=str)[:900])
         else:
             Path("probe").mkdir(exist_ok=True); Path("probe/ks_principals.pdf").write_bytes(r.content)
@@ -34,7 +34,7 @@ base = "ctl00_ctl00_ctl00_ContentPlaceHolder1_CphBody_CphODBody_"
 with sync_playwright() as pw:
     br = pw.chromium.launch()
     page = br.new_page()
-    for role in ("Principal", "Special Education Director"):
+    for role in ():   # Wyoming times out from GitHub too; skip for now
         try:
             page.goto(WY, timeout=120000, wait_until="networkidle")
             page.select_option(f"#{base}drpRole", label=role)
