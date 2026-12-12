@@ -2359,7 +2359,7 @@ $("q").onkeydown=e=>{
 $("sugg").onmousedown=e=>{const o=e.target.closest(".sopt");if(o){e.preventDefault();openDoc(sItems[+o.dataset.k])}};
 $("crumbs").onclick=e=>{const g=e.target.dataset.go;if(g==="")setState("");else if(g==="s")setState(S.state);else if(g==="c")setCounty(S.county)};
 function goSchool(s){zoomTo([[s.x-1,s.y-1],[s.x+1,s.y+1]],.01,Math.max(S.k,40));$("mapwrap").scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});setTimeout(()=>openCard(s),reduce?50:780)}
-$("list").onclick=e=>{if(e.target.closest("[data-moreo]")){S.allPlaces=S.q;render(false);return}const b=e.target.closest(".item");if(!b)return;if(b.dataset.o)openDoc(SE.docs[+b.dataset.o]);else goSchool(schools[+b.dataset.i])};
+$("list").onclick=e=>{if(e.target.closest("[data-moreo]")){S.allPlaces=S.q;render(false);return}const b=e.target.closest(".item");if(!b)return;if(b.dataset.o)openDoc(SE.docs[+b.dataset.o]);else location.hash=schoolHref(schools[+b.dataset.i])};  // a school in the list opens its page
 $("people").onclick=e=>{const b=e.target.closest(".item");if(!b)return;
   if(b.dataset.p)openDoc(SE.docs[+b.dataset.p]);else goPerson(admins[+b.dataset.a])};
 $("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);
