@@ -165,14 +165,22 @@ OH_URL = "https://oeds.education.ohio.gov/dataextract"
 
 
 def oh(ids):
-    """OEDS DataExtract CSV: one row per organization, with SUPERINTENDENT and PRINCIPAL columns and IRNs."""
-    lines = (MANUAL / "oh_oeds_extract.csv").read_text(encoding="utf-8-sig", errors="replace").splitlines()
-    start = next(i for i, l in enumerate(lines) if l.startswith("IRN,"))
+    """OEDS DataExtract CSVs, one row per organization with SUPERINTENDENT and PRINCIPAL columns and IRNs:
+    oh_oeds_extract.csv (schools) and oh_oeds_districts.csv (districts, where the superintendent IRNs match)."""
     val = lambda v: re.sub(r'^="?|"$', "", (v or "").strip())
-    for r in csv.DictReader(io.StringIO("\n".join(lines[start:]))):
+    rows = []
+    for fn in ("oh_oeds_districts.csv", "oh_oeds_extract.csv"):
+        if not (MANUAL / fn).exists():
+            continue
+        lines = (MANUAL / fn).read_text(encoding="utf-8-sig", errors="replace").splitlines()
+        start = next(i for i, l in enumerate(lines) if l.startswith("IRN,"))
+        rows += list(csv.DictReader(io.StringIO("\n".join(lines[start:]))))
+    for r in rows:
         r = {k: val(v) for k, v in r.items() if k}
         if r.get("STATUS", "Open") != "Open" or "Nonpublic" in r.get("ORGANIZATION TYPE", ""):
             continue
+        if r.get("ORGANIZATION TYPE") in ("Career Technical Planning District", "Tech Prep. Regional Centers"):
+            continue                                     # planning bodies led by a member district's superintendent
         irn = r.get("IRN", "")
         for col, role, kind in (("SUPERINTENDENT", "superintendent", "L"), ("PRINCIPAL", "principal", "S")):
             name = r.get(col, "")
