@@ -119,9 +119,8 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
             school_level = gkind[g] != "district" and (role in ("principal", "assistant_principal") or gkind[g] == "school")
             dist_code = r.get(c_dist) if c_dist else ""
             org = None
-            if c_any and r.get(c_any):
-                kinds = ("S", "L") if school_level else ("L", "S")
-                org = ids.state(st, kinds[0], r[c_any]) or ids.state(st, kinds[1], r[c_any])
+            if c_any and r.get(c_any):            # an organisation code: for a school's leader only take it if it names a school
+                org = ids.state(st, "S", r[c_any]) if school_level else (ids.state(st, "L", r[c_any]) or ids.state(st, "S", r[c_any]))
             if org:
                 pass
             elif school_level:
@@ -133,8 +132,10 @@ def auto(ids, st, rows, default=None, kind=None, show=True):
                       (ids.state(st, "S", f"{dist_code}-{sc}") if sc and dist_code else None) or \
                       (ids.state(st, "S", sc) if sc else None)
                 if not org and c_sname:
-                    lea = ids.state(st, "L", dist_code) if dist_code else None
+                    lea = ids.state(st, "L", dist_code) if dist_code else (ids.state(st, "L", r[c_any]) if c_any and r.get(c_any) else None)
                     org = ids.named(st, "S", r.get(c_sname), r.get(c_city) if c_city else None, lea[1:] if lea else None)
+            if not org and school_level and c_any and r.get(c_any):
+                org = ids.state(st, "L", r[c_any])   # school not found: the district it belongs to
             if not org:
                 d_pad = "-".join([dist_code.split("-")[0]] + [x.zfill(3) for x in dist_code.split("-")[1:]]) if "-" in (dist_code or "") else ""
                 org = (ids.org(r.get(c_nces_d)) if c_nces_d else None) or (ids.state(st, "L", dist_code) if dist_code else None) or \
