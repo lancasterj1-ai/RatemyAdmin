@@ -1836,7 +1836,7 @@ function entries(key,withHidden){
     if(!v||typeof v!=="object")return null;const o=num(v.o,1,5);if(!o)return null;
     return{id,o,d:Array.isArray(v.d)?DIMS.map((_,i)=>num(v.d[i],1,5)):DIMS.map(()=>0),ag:v.ag===true?true:v.ag===false?false:null,
       rel:num(v.rel,0,REL.length-1),tags:Array.isArray(v.tags)?[...new Set(v.tags.filter(t=>Number.isInteger(t)&&t>=0&&t<TAGS.length))].slice(0,3):[],
-      tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,10):"",hid:v.hid===true,
+      len:Number.isInteger(v.len)&&v.len>=0&&v.len<LEN.length?v.len:null,tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,10):"",hid:v.hid===true,
       rp:doc.rp&&typeof doc.rp[id]==="object"&&doc.rp[id]?Object.keys(doc.rp[id]).length:0};
   }).filter(v=>v&&(withHidden||!v.hid));
 }
@@ -1871,43 +1871,42 @@ function needDb(){
 function starInputs(name,val,label,sm){
   return`<span class="stars${sm?" sm":""}" role="radiogroup" aria-label="${esc(label)}">${[1,2,3,4,5].map(k=>`<label class="${k<=val?"on":""}"><input type="radio" name="${name}" value="${k}"${k===val?" checked":""} aria-label="${k} of 5"><span aria-hidden="true">★</span></label>`).join("")}</span>`;
 }
-function relQuestion(rel){return rel===2||rel===3||rel===5?"Would you choose a school they lead?":"Would you choose to work with them again?"}
+const LEN=["Less than a year","1–2 years","3–5 years","More than 5 years"];
+function lenQuestion(rel){return rel===0||rel===1||rel===4?"How long have you worked with them?":"How long have you known them?"}
+function thisYear(){const t=new Date(),y=t.getFullYear()-(t.getMonth()<7?1:0),yr=`${y}-${String(y+1).slice(2)}`;return YEARS.includes(yr)?yr:YEARS[0]}
 async function openRate(a){
   if(!a)return;
   if(!needDb())return;
   const key=rkey(a),dlg=$("rateDlg");
   let cur=myEntry(a);
   if(!cur&&RT.dk!==distKey(a.d)){try{const sn=await RT.db.collection("ratings").doc(key).get();if(sn.exists){RT.docs.set(key,sn.data());cur=myEntry(a)}}catch(e){}}
-  const v=cur||{o:0,d:[0,0,0,0,0],ag:null,rel:-1,tags:[],tx:"",yr:"2025-26"};
+  const v=cur||{o:0,d:[0,0,0,0,0],rel:-1,len:null,tx:"",yr:thisYear()};
   const where=a.school?a.school.name:a.d.name;
   dlg.innerHTML=`<form method="dialog" novalidate>
   <div class="shd"><div><h2 id="rateTitle">${cur?"Edit your rating of":"Rate"} ${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
   <div class="sbody">
     <fieldset class="q"><legend>How do you know them?</legend><div class="chips">${REL.map((r,i)=>`<label><input type="radio" name="rel" value="${i}"${v.rel===i?" checked":""}><span>${esc(r)}</span></label>`).join("")}</div></fieldset>
     <fieldset class="q"><legend>Overall</legend>${starInputs("o",v.o,"Overall rating")}</fieldset>
-    <fieldset class="q"><legend>Rate five areas <span style="font-weight:400;color:var(--mute)">(skip any you can't judge)</span></legend>
-      ${DIMS.map(([t,h],i)=>`<div class="dimrow"><b>${esc(t)}</b><small>${esc(h)} <button type="button" class="skip" data-skip="${i}">clear</button></small>${starInputs("d"+i,v.d[i],t,true)}</div>`).join("")}
+    <fieldset class="q"><legend>By area</legend>
+      ${DIMS.map(([t,h],i)=>`<div class="dimrow"><b>${esc(t)}</b><small>${esc(h)}</small>${starInputs("d"+i,v.d[i],t,true)}</div>`).join("")}
     </fieldset>
-    <fieldset class="q"><legend id="agq">${esc(relQuestion(v.rel))}</legend><div class="chips"><label><input type="radio" name="ag" value="1"${v.ag===true?" checked":""}><span>Yes</span></label><label><input type="radio" name="ag" value="0"${v.ag===false?" checked":""}><span>No</span></label></div></fieldset>
-    <fieldset class="q"><legend>Pick up to 3 that fit</legend>
-      <div class="chips" style="margin-bottom:6px">${TAGS.slice(0,NPOS).map((t,i)=>`<label><input type="checkbox" name="tag" value="${i}"${v.tags.includes(i)?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div>
-      <div class="chips neg">${TAGS.slice(NPOS).map((t,j)=>{const i=j+NPOS;return`<label><input type="checkbox" name="tag" value="${i}"${v.tags.includes(i)?" checked":""}><span>${esc(t)}</span></label>`}).join("")}</div>
-    </fieldset>
+    <fieldset class="q"><legend id="lenq">${esc(lenQuestion(v.rel))}</legend><div class="chips">${LEN.map((t,i)=>`<label><input type="radio" name="len" value="${i}"${v.len===i?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
     <div class="q"><label class="lab" for="cm">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label>
       <div class="hint">Describe your own experience. Leave out accusations of crimes, health or family matters, and anything about students.</div>
       <textarea class="cm" id="cm" maxlength="500">${esc(v.tx)}</textarea><div class="count" id="cmn">${v.tx.length}/500</div></div>
-    <div class="q"><label class="lab" for="yr">Most recent school year you worked with them</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||"2025-26")?" selected":""}>${y}</option>`).join("")}</select></div>
+    <div class="q"><label class="lab" for="yr">School year</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||thisYear())?" selected":""}>${y}</option>`).join("")}</select></div>
     <p class="fine">Ratings are anonymous to other visitors and are the opinions of the people who post them. One rating per person; you can edit or delete yours.</p>
   </div>
   <div class="sfoot"><div>${cur?`<button type="button" class="btn sm" data-del>Delete my rating</button>`:""}<span class="err" id="rerr" role="alert"></span></div><button type="submit" class="btn pri">${cur?"Save changes":"Post rating"}</button></div></form>`;
   const form=dlg.querySelector("form");
   const syncStars=()=>form.querySelectorAll(".stars").forEach(g=>{const c=g.querySelector("input:checked");const k=c?+c.value:0;g.querySelectorAll("label").forEach((l,i)=>l.classList.toggle("on",i<k))});
   form.addEventListener("change",e=>{
-    if(e.target.name==="tag"&&form.querySelectorAll("input[name=tag]:checked").length>3){e.target.checked=false;toast("Pick up to 3.")}
-    if(e.target.name==="rel")$("agq").textContent=relQuestion(+e.target.value);
+    if(e.target.name==="rel")$("lenq").textContent=lenQuestion(+e.target.value);
     syncStars();
   });
-  form.querySelectorAll("[data-skip]").forEach(b=>b.onclick=()=>{form.querySelectorAll(`input[name=d${b.dataset.skip}]`).forEach(x=>x.checked=false);syncStars()});
+  // tapping the star that's already chosen clears that area
+  const last={};form.querySelectorAll(".dimrow .stars input").forEach(x=>{if(x.checked)last[x.name]=x.value;
+    x.addEventListener("click",()=>{if(last[x.name]===x.value){x.checked=false;last[x.name]=null;syncStars()}else last[x.name]=x.value})});
   $("cm").oninput=()=>$("cmn").textContent=$("cm").value.length+"/500";
   form.querySelector("[data-x]").onclick=()=>dlg.close();
   form.querySelector("[data-del]")?.addEventListener("click",async()=>{
@@ -1919,8 +1918,7 @@ async function openRate(a){
     const rel=val("rel"),o=val("o");
     if(rel===null){$("rerr").textContent="Choose how you know them.";return}
     if(!o){$("rerr").textContent="Give an overall rating.";return}
-    const ag=val("ag"),entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),ag:ag===null?null:ag===1,rel,
-      tags:[...form.querySelectorAll("input[name=tag]:checked")].map(x=>+x.value).slice(0,3),tx:$("cm").value.trim().slice(0,500),yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
+    const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,len:val("len"),tx:$("cm").value.trim().slice(0,500),yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("rerr").textContent="";
     try{await saveRating(a,entry);dlg.close();toast(cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
@@ -1950,11 +1948,10 @@ function profileBody(a,rel){
    ${!st.n?`<p class="sub" style="margin:0">No ratings ${rel>=0?"from this group ":""}yet.</p>`:`
    ${st.n<3?``:""}
    <div class="big"><div><div class="num">${st.o.toFixed(1)}</div><div class="of">${st.n} rating${st.n===1?"":"s"}${st.n<3?" · early":""}</div></div>
-     ${st.again!==null?`<div class="kpi"><b>${st.again}%</b><span>would choose again</span></div>`:""}</div>
+</div>
    ${st.dims.some(x=>x.avg)?`<div class="sh3">By area</div>`:""}
    <div class="bars"${st.dims.some(x=>x.avg)?"":" hidden"}>${st.dims.map((x,i)=>`<div class="bar"><span>${esc(DIMS[i][0])}</span><i title="${x.n} rating${x.n===1?"":"s"}"><em style="width:${x.avg?x.avg/5*100:0}%"></em></i><b>${x.avg?x.avg.toFixed(1):"–"}</b></div>`).join("")}</div>
-   ${st.tags.length?`<div class="sh3">What people say</div><div class="tagc">${st.tags.slice(0,8).map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
-   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>`:""}
+   ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}${v.len!=null?` · ${esc(LEN[v.len].toLowerCase())}`:""}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>`:""}
      ${v.id===ridFor(key)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
 }
 // filter chips, report and hide buttons inside a profile body
@@ -2280,9 +2277,8 @@ function renderDistrictPage(){
   const web=d.web?(/^https?:/i.test(d.web)?d.web:"https://"+d.web):"";
   const supCard=a=>{const ps=personStats([a]),top=ps.tags.slice(0,3);
     return`<div class="suphead"><div><h2><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a></h2>${(a.title||"").toLowerCase()!=="superintendent"?`<div class="sub">${esc(a.title)}</div>`:""}</div>
-      <div class="supnum">${ps.n?`<div><div class="n"><span style="color:var(--star)">★</span> ${ps.o.toFixed(1)}</div><small>${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" · Early":""}</small></div>`:`<small style="margin:0">No ratings yet</small>`}${ps.again!=null?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
+      <div class="supnum">${ps.n?`<div><div class="n"><span style="color:var(--star)">★</span> ${ps.o.toFixed(1)}</div><small>${ps.n} rating${ps.n===1?"":"s"}${ps.n<3?" · Early":""}</small></div>`:`<small style="margin:0">No ratings yet</small>`}${false?`<div style="border-left:1px solid var(--line);padding-left:18px"><div style="font:700 22px Inter,sans-serif">${ps.again}%</div><small>would again</small></div>`:""}</div></div>
       ${ps.n?`<div class="minibars">${ps.dims.map((x,i)=>`<div><div><span>${esc(DIMS[i][0])}</span><b>${fmt1(x.avg)}</b></div><i><em style="width:${x.avg?x.avg/5*100:0}%"></em></i></div>`).join("")}</div>`:""}
-      ${top.length?`<div class="tagc" style="margin:14px 0 0">${top.map(([t,c])=>`<span>${esc(TAGS[t])}<b>${c}</b></span>`).join("")}</div>`:""}
       <div class="btns" style="margin-top:16px">${ps.n?`<button class="btn" data-prof="${a.i}">${ps.n===1?"See the rating":`See all ${ps.n} ratings`}</button>`:""}<button class="btn pri" data-rate="${a.i}">${myEntry(a)?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div>`};
   const rows=sch.map(s=>{const pr=s.people.filter(a=>a.role===2),lead=pr.length?pr:s.people.filter(a=>a.role===3).slice(0,1);const ps=personStats(lead);return{s,lead,ps}});
   const sorters={name:(a,b)=>a.s.name.localeCompare(b.s.name),count:(a,b)=>b.ps.n-a.ps.n||a.s.name.localeCompare(b.s.name),
@@ -2296,7 +2292,6 @@ function renderDistrictPage(){
   ${ds.n?`<div class="dkpis">
     <div class="dkpi"><b><span style="color:var(--star)">★</span> ${ds.o.toFixed(1)}</b><span>Average across ${rated} rated leader${rated===1?"":"s"}</span></div>
     <div class="dkpi"><b>${ds.n.toLocaleString()}</b><span>Rating${ds.n===1?"":"s"}</span></div>
-    ${ds.again!=null?`<div class="dkpi"><b>${ds.again}%</b><span>Would choose their leader again</span></div>`:""}
     ${best?`<div class="dkpi"><b style="font-size:20px;line-height:1.3">${esc(DIMS[best[1]][0])}</b><span>Highest-rated area</span></div>`:""}
   </div>`:""}
   <section class="box" style="margin-top:24px" aria-label="District leadership">
