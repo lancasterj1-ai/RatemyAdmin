@@ -170,6 +170,12 @@ header .logo{color:var(--ink);text-decoration:none}
 .ccard.sheet.tall{height:88vh}
 body.sheeted{padding-bottom:52vh}
 .ccard .grab{position:absolute;top:7px;left:50%;transform:translateX(-50%);width:44px;height:5px;border-radius:9px;background:var(--line);border:0;padding:0;cursor:pointer}
+.ratecta{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;padding:22px 26px;border-radius:16px;background:color-mix(in srgb,var(--blue) 8%,var(--bg));border:1.5px solid color-mix(in srgb,var(--blue) 35%,var(--bg))}
+.ratecta b{display:block;font-size:20px;font-weight:700;letter-spacing:-.01em}.ratecta span{color:var(--mute);font-size:14.5px}
+.bigstars{display:flex;gap:4px}.bigstars button{font-size:40px;line-height:1;background:none;border:0;padding:2px;cursor:pointer;color:color-mix(in srgb,var(--mute) 45%,var(--bg));transition:transform .1s,color .1s}
+.bigstars button.on{color:var(--star)}.bigstars button:hover{transform:scale(1.12)}.bigstars button:focus-visible{outline:2px solid var(--blue);border-radius:6px}
+button.linkbtn[data-rate]{border:1.5px solid var(--blue);border-radius:99px;padding:4px 14px;text-decoration:none;font-size:13.5px}
+button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -1914,13 +1920,13 @@ function starInputs(name,val,label,sm){
 const LEN=["Less than a year","1–2 years","3–5 years","More than 5 years"];
 function lenQuestion(rel){return rel===0||rel===1||rel===4?"How long have you worked with them?":"How long have you known them?"}
 function thisYear(){const t=new Date(),y=t.getFullYear()-(t.getMonth()<7?1:0),yr=`${y}-${String(y+1).slice(2)}`;return YEARS.includes(yr)?yr:YEARS[0]}
-async function openRate(a){
+async function openRate(a,pre){
   if(!a)return;
   if(!needDb())return;
   const key=rkey(a),dlg=$("rateDlg");
   let cur=myEntry(a);
   if(!cur&&RT.dk!==distKey(a.d)){try{const sn=await RT.db.collection("ratings").doc(key).get();if(sn.exists){RT.docs.set(key,sn.data());cur=myEntry(a)}}catch(e){}}
-  const v=cur||{o:0,d:[0,0,0,0,0],rel:-1,len:null,tx:"",yr:thisYear()};
+  const v=cur||{o:pre||0,d:[0,0,0,0,0],rel:-1,len:null,tx:"",yr:thisYear()};
   const where=a.school?a.school.name:a.d.name;
   dlg.innerHTML=`<form method="dialog" novalidate>
   <div class="shd"><div><h2 id="rateTitle">${cur?"Edit your rating of":"Rate"} ${esc(a.name)}</h2><div class="sub">${esc(a.title||ROLES[a.role])} · ${esc(where)}, ${esc(a.abbr)}</div></div><button type="button" class="btn sm" data-x aria-label="Close">Close</button></div>
@@ -2222,7 +2228,7 @@ function renderSchoolPage(){
   const sups=d.people.filter(a=>a.role===0&&!/assistant|associate|deputy|area|regional|chief|executive|director/i.test(a.title||""));
   $("schoolPage").innerHTML=`${crumbs([["State",stName(s.st),"#"+s.abbr],...(s.name!==d.name?[["District",d.name,distHref(d)]]:[]),["School",s.name,""]])}
   <div class="dtop"><div><h1>${esc(s.name)}</h1><div class="sub">${s.addr?esc(s.addr)+", ":""}${esc(s.city)}, ${esc(s.abbr)} · <a href="${esc(distHref(d))}">${esc(d.name)}</a></div></div>
-    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-add-s="${s.i}">+ Add an administrator</button></div></div>
+    <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn" data-add-s="${s.i}">+ Add an administrator</button></div></div>
   <div class="drow">
     <section class="box supbox" aria-labelledby="slh"><h2 id="slh" style="font-size:20px;margin-bottom:4px">School leaders</h2>
       ${ppl.length?ppl.map(a=>leaderRow(a)).join(""):`<p class="sub">We don't have this school's leaders yet.</p>`}
@@ -2237,9 +2243,15 @@ function renderPersonPage(){
   <div class="dtop"><div><h1>${esc(a.name)}</h1>
     <div class="sub">${esc(a.title||ROLES[a.role])} · ${s?`<a href="${esc(schoolHref(s))}">${esc(s.name)}</a>`:`<a href="${esc(distHref(d))}">${esc(d.name)}</a>`}${goneN(a)>=3?` <span class="pill">May have moved on</span>`:""}</div></div>
     <div class="btns" style="margin:0"><button class="btn" data-onmap>Show on map</button><button class="btn pri" data-rate="${a.i}">${mine?"Edit your rating":"Rate "+esc(a.name.split(" ")[0])}</button></div></div>
-  <section class="box pbody" style="margin-top:24px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>
+  ${mine?"":`<section class="ratecta" aria-label="Rate ${esc(a.name)}"><div><b>${entries(rkey(a)).length?`Know ${esc(a.name.split(" ")[0])}? Add your rating`:`Be the first to rate ${esc(a.name.split(" ")[0])}`}</b><span>Tap a star to start. It's anonymous and takes about 30 seconds.</span></div>
+    <div class="bigstars" role="group" aria-label="Overall rating">${[1,2,3,4,5].map(k=>`<button type="button" data-pre="${k}" aria-label="${k} star${k>1?"s":""}">★</button>`).join("")}</div></section>`}
+  ${entries(rkey(a)).length?`<section class="box pbody" style="margin-top:16px" aria-label="Ratings">${profileBody(a,PP.rel)}</section>`:""}
   <p class="fine" style="margin-top:14px"><button class="linkbtn" data-add-r="${a.i}" style="font-size:inherit;color:var(--mute);font-weight:500">Suggest a correction</button></p>`;
   bindProfile($("personPage"),a,r=>{PP.rel=r;renderPersonPage()});
+  const bs=$("personPage").querySelector(".bigstars");
+  if(bs){const lit=k=>bs.querySelectorAll("button").forEach((b,i)=>b.classList.toggle("on",i<k));
+    bs.querySelectorAll("button").forEach(b=>{b.onmouseenter=()=>lit(+b.dataset.pre);b.onfocus=()=>lit(+b.dataset.pre);b.onclick=()=>openRate(a,+b.dataset.pre)});
+    bs.onmouseleave=()=>lit(0)}
 }
 function showOnMap(d,s){
   location.hash="";
