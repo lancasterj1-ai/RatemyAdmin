@@ -176,6 +176,17 @@ body.sheeted{padding-bottom:52vh}
 .bigstars button.on{color:var(--star)}.bigstars button:hover{transform:scale(1.12)}.bigstars button:focus-visible{outline:2px solid var(--blue);border-radius:6px}
 button.linkbtn[data-rate]{border:1.5px solid var(--blue);border-radius:99px;padding:4px 14px;text-decoration:none;font-size:13.5px}
 button.linkbtn[data-rate]:hover{background:var(--blue);color:var(--bg)}
+.rvh{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:18px 0 6px;font-family:Inter,sans-serif}.rvh:first-child{margin-top:0}
+.rpbox{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;font-size:13px}.rpbox b{width:100%;font-weight:600}.rpbox button:not(.tiny){font:500 13px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:4px 10px;cursor:pointer}.rpbox button:not(.tiny):hover{border-color:var(--blue)}
+.ppage{padding-block:28px 64px}
+.prose{max-width:720px;line-height:1.65;font-size:16px}.prose h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin-bottom:10px}.prose h2{font-size:20px;margin:28px 0 8px}
+.prose p,.prose ul{margin:0 0 12px}.prose ul{padding-left:22px}.prose li{margin:4px 0}.prose .lede{font-size:18.5px;color:var(--ink);opacity:.85}.prose .eff{color:var(--mute);font-size:14px;margin-bottom:18px}
+.prose a{color:var(--blue)}.ph{background:color-mix(in srgb,var(--star) 22%,var(--bg));border-radius:4px;padding:0 4px;font-weight:600}
+.cform{display:grid;gap:6px;max-width:520px;margin-top:18px}.cform label{font-weight:600;font-size:14.5px;margin-top:8px}.cform .opt{font-weight:400;color:var(--mute)}
+.cform input,.cform select,.cform textarea{font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.cform .btn{justify-self:start;margin-top:12px}
+.foot{border-top:1px solid var(--line);background:color-mix(in srgb,var(--soft) 60%,var(--bg));margin-top:40px;padding:28px 0 34px;font-size:14px}
+.foot .wrap{display:grid;gap:14px}.fbrand b{display:block;font-size:15px}.fbrand span{color:var(--mute)}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}.foot nav a{color:var(--ink);text-decoration:none}.foot nav a:hover{color:var(--blue);text-decoration:underline}.fcopy{color:var(--mute);font-size:13px;margin:0}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -300,7 +311,7 @@ a.rsum{text-decoration:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 
-<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review additions</button><a href="#" id="navSearch" hidden>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#" aria-label="Rate My School Admin, home"><svg width="30" height="30" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 5h30a7 7 0 0 1 7 7v17a7 7 0 0 1-7 7H23l-9.5 8.5V36H9a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7z" fill="var(--blue)"/><path transform="translate(12.4 8.6) scale(.97)" d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1 6.1 20.3l1.3-6.5L2.5 9.3l6.6-.8z" fill="#f2b705"/></svg><span>Rate My <b>School Admin</b></span></a><nav class="topnav" aria-label="Main"><button class="linkbtn" id="navReview" hidden>Review</button><a href="#" id="navSearch" hidden>Search</a><a href="#for-administrators" id="navAdmins">For administrators</a></nav></div></header>
 
 <main id="vHome">
 <section class="hero" aria-label="Search">
@@ -396,12 +407,20 @@ a.rsum{text-decoration:none}
     </div>
   </section>
   <section class="asec"><h2>Questions</h2>
-    <details><summary>Where does my information come from?</summary><p>State education department directories, county directories and your school's own website. Each listing shows its source and the date we found it.</p></details>
+    <details><summary>Where does my information come from?</summary><p>State education department directories, county directories and your school's own website. We list people only by their public, professional role, and you can correct your details any time.</p></details>
     <details><summary>I've left that school. Can my profile move with me?</summary><p>Yes. Mark your end date and new role, and past ratings stay attached to the job they were about.</p></details>
     <details><summary>What if a comment is false or crosses a line?</summary><p>Use Report on the comment. A person reviews every report, and comments that break the guidelines come down.</p></details>
     <details><summary>Can my district see the results?</summary><p>Ratings are public, like the rest of the site. Your dashboard will be yours alone.</p></details>
   </section>
 </div></main>
+
+<main id="vPage" hidden><div class="wrap ppage"><article class="prose" id="pageBody"></article></div></main>
+
+<footer class="foot"><div class="wrap">
+  <div class="fbrand"><b>Rate My School Admin</b><span>Honest feedback on school leadership, from the people who work with it.</span></div>
+  <nav aria-label="Footer"><a href="#about">About</a><a href="#guidelines">Content Guidelines</a><a href="#for-administrators">For administrators</a><a href="#contact">Contact us</a><a href="#terms">Terms of Use</a><a href="#privacy">Privacy Policy</a></nav>
+  <p class="fcopy">© 2026 Rate My School Admin. Ratings are the opinions of the people who post them.</p>
+</div></footer>
 
 <dialog class="sheet" id="rateDlg" aria-labelledby="rateTitle"></dialog>
 <dialog class="sheet" id="profDlg" aria-labelledby="profTitle"></dialog>
@@ -1859,7 +1878,8 @@ const ridFor=key=>RT.uid?"r"+h53(RT.uid+"|"+key,7)+h53(key+"|"+RT.uid,11):null;
     if(!db)return;
     RT.db=db;
     if(user){RT.uid=await user.id();RT.owner=!!(await user.isOwner());RT.canWrite=await user.can("data.write")}
-    RT.ready=true;loadAdded();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}if(n)$("navReview").textContent=`Review additions (${n})`}catch(e){}}
+    RT.ready=true;loadAdded();if(RT.owner){$("navReview").hidden=false;document.body.classList.add("owner");try{const u=await RT.db.collection("suggestions").get();let n=0;for(const x of u.docs){const it=await RT.db.collection(`suggestions/${x.id}/items`).where("status","==","pending").get();n+=it.size}REVN.add=n;
+      const h=await RT.db.collection("held").get();let m=0;for(const x of h.docs){const it=await RT.db.collection(`held/${x.id}/items`).where("status","==","pending").get();m+=it.size}REVN.held=m;revCount()}catch(e){}}
     if(DP&&!$("vDistrict").hidden)watchDistrict(DP.d);
     else if(PP&&!$("vPerson").hidden)watchDistrict(PP.a.d);
     else if(SP&&!$("vSchool").hidden)watchDistrict(SP.s.d);
@@ -1883,8 +1903,8 @@ function entries(key,withHidden){
     return{id,o,d:Array.isArray(v.d)?DIMS.map((_,i)=>num(v.d[i],1,5)):DIMS.map(()=>0),ag:v.ag===true?true:v.ag===false?false:null,
       rel:num(v.rel,0,REL.length-1),tags:Array.isArray(v.tags)?[...new Set(v.tags.filter(t=>Number.isInteger(t)&&t>=0&&t<TAGS.length))].slice(0,3):[],
       len:Number.isInteger(v.len)&&v.len>=0&&v.len<LEN.length?v.len:null,tx:typeof v.tx==="string"?v.tx.slice(0,500):"",yr:YEARS.includes(v.yr)?v.yr:"",at:typeof v.at==="string"?v.at.slice(0,10):"",hid:v.hid===true,
-      rp:doc.rp&&typeof doc.rp[id]==="object"&&doc.rp[id]?Object.keys(doc.rp[id]).length:0};
-  }).filter(v=>v&&(withHidden||!v.hid));
+      rp:doc.rp&&typeof doc.rp[id]==="object"&&doc.rp[id]?Object.keys(doc.rp[id]).length:0,ok:v.ok===true,pend:v.pend===true};
+  }).filter(v=>v&&(withHidden||(!v.hid&&!(v.rp>=3&&!v.ok))));   // three reports hide a comment until the owner looks
 }
 function myEntry(a){const rid=ridFor(rkey(a));return rid?entries(rkey(a),true).find(v=>v.id===rid)||null:null}
 function stats(list){
@@ -1917,6 +1937,34 @@ function needDb(){
 function starInputs(name,val,label,sm){
   return`<span class="stars${sm?" sm":""}" role="radiogroup" aria-label="${esc(label)}">${[1,2,3,4,5].map(k=>`<label class="${k<=val?"on":""}"><input type="radio" name="${name}" value="${k}"${k===val?" checked":""} aria-label="${k} of 5"><span aria-hidden="true">★</span></label>`).join("")}</span>`;
 }
+// ---- comment moderation, modeled on what review sites of this kind publish (Niche, Rate My Professors, Glassdoor):
+// contact details and links are sent back to fix; likely rule breaks are held for a person to review; everything else posts.
+// The same rules move to the server at launch, so they can't be skipped by editing the page.
+const MOD=[
+  ["hold","an accusation of a crime or misconduct",/\b(arrest(ed)?|crim(e|inal)|illegal(ly)?|steal(s|ing)?|stole|theft|embezzl\w*|fraud\w*|brib\w*|kickbacks?|drunk|alcoholic|high on|drugs?|dui|dwi|affair|cheat(s|ed|ing)? on|sexual(ly)?|harass\w*|assault\w*|abus(e|ed|ive|ing)|molest\w*|rap(e|ed|ist)|groom(ed|ing)|pedo\w*|inappropriate(ly)? (touch\w*|relationship|with (a )?students?)|fired for|lawsuit|su(e|ed|ing) (the|him|her|them)|police|investigat\w*|cover(ed)?[- ]up|racist|sexist|homophob\w*|discriminat\w*|retaliat\w*)\b/i],
+  ["hold","details about health, family or private life",/\b(pregnan\w*|divorc\w*|cancer|rehab|mental(ly)? ill\w*|bipolar|depress(ed|ion)|anxiety|medicat\w*|diagnos\w*|disorder|his wife|her husband|their (wife|husband|spouse)|girlfriend|boyfriend|dating|religio\w*|church|mosque|synagogue|immigra\w*|fat|obese|ugly)\b/i],
+  ["hold","threatening or violent language",/\b(kill(ed|ing)?|shoot\w*|guns?|bomb\w*|stab\w*|beat (him|her|them) up|hurt (him|her|them)|watch (your|his|her) back|should die|hope (he|she|they) dies?)\b/i],
+  ["hold","slurs or hateful language",/\b(n[i1!]gg\w*|f[a@]gg?\w*|r[e3]tard\w*|tr[a@]nn(y|ies)|sp[i1]c|ch[i1]nk|k[i1]ke|wetback|dyke)\b/i],
+  ["hold","profanity",/\b(f+u+c+k+\w*|sh[i1]t+\w*|bitch\w*|asshole\w*|bastard|cunt\w*|dick(head)?|piss(ed)? off|wtf|stfu|douche\w*|moron|idiot)\b/i],
+  ["hold","something you didn't see yourself",/\b(i heard|heard that|rumou?rs?|people (say|said)|supposedly|allegedly|word is)\b/i],
+];
+function moderate(tx,a){
+  const t=String(tx||"").trim(),out={act:"ok",why:[]};if(!t)return out;
+  if(/[\w.+-]+@[\w-]+\.[\w.]+/.test(t))out.why.push(["fix","an email address"]);
+  if(/(\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}/.test(t))out.why.push(["fix","a phone number"]);
+  if(/https?:\/\/|www\.|\b[\w-]+\.(com|org|net|edu|us|io|ly)\b/i.test(t))out.why.push(["fix","a link"]);
+  if(/\b\d{2,6}\s+\w+(\s\w+)?\s(st|street|ave|avenue|rd|road|dr|drive|ln|lane|ct|court|blvd)\b/i.test(t))out.why.push(["fix","a street address"]);
+  MOD.forEach(([k,label,rx])=>{if(rx.test(t))out.why.push([k,label])});
+  // other people named: "Mr. Smith", or a First Last pair that isn't the person being rated
+  const own=new Set(normS(a?.name||"").split(" "));
+  const titled=[...t.matchAll(/\b(?:Mr|Mrs|Ms|Miss|Dr|Coach)\.?\s+([A-Z][a-z]+)/g)].map(m=>m[1].toLowerCase()).filter(n=>!own.has(n));
+  const pairs=[...t.matchAll(/(?<![.!?]\s|^)\b([A-Z][a-z]{2,})\s([A-Z][a-z]{2,})\b/g)].filter(m=>!own.has(m[1].toLowerCase())&&!own.has(m[2].toLowerCase())&&!/^(High|Middle|Elementary|School|District|Board|Central|Office|Special|Education|Department|English|Math|Science|Social|Studies|Physical|Fine|Arts|New|North|South|East|West|Saint|Mount|Lake|Park|Valley|Spring|Fall|Winter|Summer|January|February|March|April|May|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|The|This|That|Our|His|Her|Their)$/.test(m[1]));
+  if(titled.length||pairs.length)out.why.push(["hold","another person's name"]);
+  const letters=t.replace(/[^A-Za-z]/g,"");if(letters.length>40&&letters.replace(/[^A-Z]/g,"").length/letters.length>.6)out.why.push(["hold","all-caps shouting"]);
+  if(/(.)\1{6,}/.test(t)||/(\b\w+\b)(\s+\1\b){3,}/i.test(t))out.why.push(["hold","repeated characters or words"]);
+  out.act=out.why.some(w=>w[0]==="fix")?"fix":out.why.length?"hold":"ok";
+  return out;
+}
 const LEN=["Less than a year","1–2 years","3–5 years","More than 5 years"];
 function lenQuestion(rel){return rel===0||rel===1||rel===4?"How long have you worked with them?":"How long have you known them?"}
 function thisYear(){const t=new Date(),y=t.getFullYear()-(t.getMonth()<7?1:0),yr=`${y}-${String(y+1).slice(2)}`;return YEARS.includes(yr)?yr:YEARS[0]}
@@ -1938,7 +1986,7 @@ async function openRate(a,pre){
     </fieldset>
     <fieldset class="q"><legend id="lenq">${esc(lenQuestion(v.rel))}</legend><div class="chips">${LEN.map((t,i)=>`<label><input type="radio" name="len" value="${i}"${v.len===i?" checked":""}><span>${esc(t)}</span></label>`).join("")}</div></fieldset>
     <div class="q"><label class="lab" for="cm">Anything else? <span style="font-weight:400;color:var(--mute)">(optional)</span></label>
-      <div class="hint">Describe your own experience. Leave out accusations of crimes, health or family matters, and anything about students.</div>
+      <div class="hint">Your own experience with their work. Leave out names of others, private matters and accusations. <a href="#guidelines" target="_blank">Guidelines</a></div>${cur?.pend?`<div class="hint" style="color:var(--blue)">Your last comment is waiting for review.</div>`:""}
       <textarea class="cm" id="cm" maxlength="500">${esc(v.tx)}</textarea><div class="count" id="cmn">${v.tx.length}/500</div></div>
     <div class="q"><label class="lab" for="yr">School year</label><select class="yr" id="yr">${YEARS.map(y=>`<option${y===(v.yr||thisYear())?" selected":""}>${y}</option>`).join("")}</select></div>
     <p class="fine">Ratings are anonymous to other visitors and are the opinions of the people who post them. One rating per person; you can edit or delete yours.</p>
@@ -1964,9 +2012,16 @@ async function openRate(a,pre){
     const rel=val("rel"),o=val("o");
     if(rel===null){$("rerr").textContent="Choose how you know them.";return}
     if(!o){$("rerr").textContent="Give an overall rating.";return}
-    const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,len:val("len"),tx:$("cm").value.trim().slice(0,500),yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
+    const tx=$("cm").value.trim().slice(0,500),mod=moderate(tx,a);
+    if(mod.act==="fix"){$("rerr").textContent=`Please remove ${mod.why.filter(w=>w[0]==="fix").map(w=>w[1]).join(" and ")} from your comment.`;$("cm").focus();return}
+    const held=mod.act==="hold"&&tx!==(cur?.tx||"");
+    const entry={o,d:DIMS.map((_,i)=>val("d"+i)||0),rel,len:val("len"),tx:held?"":tx,pend:held,yr:$("yr").value,at:new Date().toISOString().slice(0,10)};
     const btn=form.querySelector("[type=submit]");btn.disabled=true;$("rerr").textContent="";
-    try{await saveRating(a,entry);dlg.close();toast(cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
+    try{await saveRating(a,entry);
+      if(held){const id="c"+Date.now().toString(36)+Math.random().toString(36).slice(2,6),at=new Date().toISOString();
+        await RT.db.doc(`held/${RT.uid}`).set({at});
+        await RT.db.doc(`held/${RT.uid}/items/${id}`).set({key:rkey(a),rid:ridFor(rkey(a)),tx,why:mod.why.map(w=>w[1]),name:a.name,where:a.school?a.school.name:a.d.name,st:a.abbr,o,status:"pending",at})}
+      dlg.close();toast(held?"Your stars are posted. Your comment will appear after a quick review.":cur?"Your rating was updated.":"Thanks. Your rating is posted.");watchDistrict(a.d)}
     catch(err){console.error(err);$("rerr").textContent=writeErr(err)}
     finally{btn.disabled=false}
   };
@@ -2000,13 +2055,20 @@ function profileBody(a,rel){
    ${shown.length?`<div class="sh3">Comments</div>${shown.map(v=>`<div class="rev${v.hid?" hid":""}"><div class="meta"><span>${"★".repeat(v.o)}<span style="opacity:.3">${"★".repeat(5-v.o)}</span></span><span>${esc(REL[v.rel])}${v.len!=null?` · ${esc(LEN[v.len].toLowerCase())}`:""}</span>${v.yr?`<span>· ${esc(v.yr)}</span>`:""}${v.at?`<span>· posted ${esc(v.at)}</span>`:""}${v.hid?"<span>· hidden</span>":""}${RT.owner&&v.rp?`<span>· reported ${v.rp}×</span>`:""}</div>${v.tx?`<p>${esc(v.tx)}</p>`:""}
      ${v.id===ridFor(key)?`<span class="fine">Your rating</span>`:RT.owner?`<button class="tiny" data-hide="${esc(v.id)}" data-h="${v.hid?0:1}">${v.hid?"Show again":"Hide"}</button>`:`<button class="tiny" data-report="${esc(v.id)}">Report</button>`}</div>`).join("")}`:""}`}`;
 }
+const RPR=["Personal information","Accusation or rumor","Harassment or hate","Not a real experience","Spam or off-topic","Something else"];
 // filter chips, report and hide buttons inside a profile body
 function bindProfile(root,a,onRel){
   const key=rkey(a);
   root.querySelectorAll("input[name=pf]").forEach(x=>x.onchange=()=>onRel(+x.value));
-  root.querySelectorAll("[data-report]").forEach(b=>b.onclick=async()=>{
+  root.querySelectorAll("[data-report]").forEach(b=>b.onclick=()=>{
     if(!needDb())return;
-    try{await RT.db.collection("ratings").doc(key).update({rp:{[b.dataset.report]:{[ridFor(key)]:true}}});b.replaceWith(Object.assign(document.createElement("span"),{className:"fine",textContent:"Reported. Thanks."}))}catch(e){toast(writeErr(e))}
+    const box=document.createElement("div");box.className="rpbox";
+    box.innerHTML=`<b>What's wrong with this comment?</b>${RPR.map((r,i)=>`<button type="button" data-r="${i}">${esc(r)}</button>`).join("")}<button type="button" class="tiny" data-c>Cancel</button>`;
+    b.replaceWith(box);
+    box.querySelector("[data-c]").onclick=()=>box.replaceWith(b);
+    box.querySelectorAll("[data-r]").forEach(x=>x.onclick=async()=>{
+      try{await RT.db.collection("ratings").doc(key).update({rp:{[b.dataset.report]:{[ridFor(key)]:+x.dataset.r}}});
+        box.replaceWith(Object.assign(document.createElement("span"),{className:"fine",textContent:"Thanks. We'll review it."}))}catch(e){toast(writeErr(e))}});
   });
   root.querySelectorAll("[data-hide]").forEach(b=>b.onclick=async()=>{
     try{await RT.db.collection("ratings").doc(key).update({r:{[b.dataset.hide]:{hid:b.dataset.h==="1"}}})}catch(e){toast(writeErr(e))}
@@ -2165,20 +2227,71 @@ function injectAdded(fips){
 }
 function refreshAll(){render(false);if(S.detail)showDetail(S.detail);renderDistrictPage();renderSchoolPage();renderPersonPage()}
 // the owner's review queue
+const REVN={held:0,rep:0,msg:0,add:0};
+function revCount(){const n=REVN.held+REVN.rep+REVN.msg+REVN.add;$("navReview").textContent=`Review${n?` (${n})`:""}`}
+// the owner's review queue: held comments, reported comments, messages, then additions and corrections
 async function openReview(){
-  const dlg=$("revDlg");dlg.innerHTML=`<div class="shd"><div><h2 id="revTitle">Review additions</h2><div class="sub">Only you and editors see this.</div></div><button type="button" class="btn sm" data-x>Close</button></div><div class="sbody" id="revBody"><p class="sub">Loading…</p></div>`;
+  const dlg=$("revDlg");dlg.innerHTML=`<div class="shd"><div><h2 id="revTitle">Review</h2><div class="sub">Only you and editors see this.</div></div><button type="button" class="btn sm" data-x>Close</button></div>
+  <div class="sbody"><h3 class="rvh">Comments held by the automatic check</h3><div id="revHeld"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Reported comments</h3><div id="revRep"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Messages</h3><div id="revMsg"><p class="sub">Loading…</p></div>
+  <h3 class="rvh">Additions and corrections</h3><div id="revAdd"><p class="sub">Loading…</p></div></div>`;
   dlg.querySelector("[data-x]").onclick=()=>dlg.close();dlg.showModal();
+  await Promise.all([loadHeld(),loadReported(),loadMessages(),loadAdditions()]);revCount();
+}
+async function loadHeld(){
+  const el=$("revHeld");
+  try{const users=await RT.db.collection("held").get(),items=[];
+    for(const u of users.docs){const its=await RT.db.collection(`held/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
+    const pend=items.filter(x=>x.status==="pending"&&typeof x.tx==="string").sort((a,b)=>String(a.at).localeCompare(String(b.at)));REVN.held=pend.length;
+    el.innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.name)} · ${esc(x.where)}, ${esc(x.st)}</b><div class="meta">${"★".repeat(num(x.o,1,5))} · flagged for ${esc((x.why||[]).join(", "))} · ${esc(String(x.at||"").slice(0,10))}</div>
+      <p style="margin:6px 0 0;white-space:pre-wrap">${esc(x.tx)}</p><div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">Publish</button><button class="btn sm" data-no="${k}">Don't publish</button></div></div>`).join(""):`<p class="sub">Nothing held.</p>`;
+    el.onclick=async e=>{const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]");if(!ok&&!no)return;
+      const x=pend[+(ok||no).dataset[ok?"ok":"no"]],row=(ok||no).closest(".revitem");row.style.opacity=.5;
+      try{if(ok)await RT.db.collection("ratings").doc(x.key).update({r:{[x.rid]:{tx:x.tx,pend:false}}});
+        else await RT.db.collection("ratings").doc(x.key).update({r:{[x.rid]:{pend:false}}});
+        await RT.db.doc(`held/${x.uid}/items/${x.id}`).update({status:ok?"published":"declined"});
+        row.innerHTML=`<p class="sub">${ok?"Published.":"Not published. The stars stay."}</p>`;REVN.held--;revCount()}catch(err){console.error(err);toast(writeErr(err))}};
+  }catch(err){console.error(err);el.innerHTML=`<p class="err">Couldn't load held comments.</p>`}
+}
+async function loadReported(){
+  const el=$("revRep");
+  try{const snap=await RT.db.collection("ratings").get(),list=[];
+    snap.docs.forEach(d=>{const doc=d.data();if(!doc||typeof doc.rp!=="object"||!doc.rp)return;
+      Object.entries(doc.rp).forEach(([id,by])=>{const v=doc.r&&doc.r[id];if(!v||typeof v!=="object"||v.ok===true||v.hid===true||typeof v.tx!=="string"||!v.tx)return;
+        const why=Object.values(by||{}).map(n=>RPR[n]||"Reported");list.push({key:d.id,id,doc,v,n:why.length,why:[...new Set(why)]})})});
+    list.sort((a,b)=>b.n-a.n);REVN.rep=list.length;
+    el.innerHTML=list.length?list.map((x,k)=>`<div class="revitem"><b>${esc(String(x.doc.name||""))} · ${esc(String(x.doc.where||""))}, ${esc(String(x.doc.st||""))}</b><div class="meta">reported ${x.n}× · ${esc(x.why.join(", "))}${x.n>=3?" · hidden until you decide":""}</div>
+      <p style="margin:6px 0 0;white-space:pre-wrap">${esc(x.v.tx)}</p><div class="btns" style="margin-top:10px"><button class="btn sm" data-keep="${k}">Keep it up</button><button class="btn sm pri" data-rm="${k}">Remove comment</button></div></div>`).join(""):`<p class="sub">No reports.</p>`;
+    el.onclick=async e=>{const kp=e.target.closest("[data-keep]"),rm=e.target.closest("[data-rm]");if(!kp&&!rm)return;
+      const x=list[+(kp||rm).dataset[kp?"keep":"rm"]],row=(kp||rm).closest(".revitem");row.style.opacity=.5;
+      try{await RT.db.collection("ratings").doc(x.key).update({r:{[x.id]:kp?{ok:true}:{hid:true}}});
+        row.innerHTML=`<p class="sub">${kp?"Kept. Further reports won't hide it.":"Removed. The stars stay."}</p>`;REVN.rep--;revCount()}catch(err){console.error(err);toast(writeErr(err))}};
+  }catch(err){console.error(err);el.innerHTML=`<p class="err">Couldn't load reports.</p>`}
+}
+async function loadMessages(){
+  const el=$("revMsg");
+  try{const users=await RT.db.collection("contact").get(),items=[];
+    for(const u of users.docs){const its=await RT.db.collection(`contact/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
+    const open=items.filter(x=>x.status!=="done").sort((a,b)=>String(b.at).localeCompare(String(a.at)));REVN.msg=open.length;
+    el.innerHTML=open.length?open.map((x,k)=>`<div class="revitem"><b>${esc(String(x.topic||"Message"))}</b><div class="meta">${esc(String(x.name||"No name"))} · ${esc(String(x.email||""))} · ${esc(String(x.at||"").slice(0,10))}</div>
+      <p style="margin:6px 0 0;white-space:pre-wrap">${esc(String(x.msg||""))}</p><div class="btns" style="margin-top:10px"><button class="btn sm" data-done="${k}">Mark done</button></div></div>`).join(""):`<p class="sub">No messages.</p>`;
+    el.onclick=async e=>{const d=e.target.closest("[data-done]");if(!d)return;const x=open[+d.dataset.done],row=d.closest(".revitem");
+      try{await RT.db.doc(`contact/${x.uid}/items/${x.id}`).update({status:"done"});row.innerHTML=`<p class="sub">Done.</p>`;REVN.msg--;revCount()}catch(err){toast(writeErr(err))}};
+  }catch(err){console.error(err);el.innerHTML=`<p class="err">Couldn't load messages.</p>`}
+}
+async function loadAdditions(){
   try{
     const users=await RT.db.collection("suggestions").get(),items=[];
     for(const u of users.docs){const its=await RT.db.collection(`suggestions/${u.id}/items`).get();its.docs.forEach(x=>items.push({uid:u.id,id:x.id,...x.data()}))}
     const pend=items.filter(x=>x.status==="pending").sort((a,b)=>String(a.at).localeCompare(String(b.at)));
-    $("navReview").textContent=`Review additions${pend.length?` (${pend.length})`:""}`;
-    $("revBody").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.label?`${x.replacesName}: ${x.label.toLowerCase()}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>${x.label&&(x.kind==="add"||x.kind==="note")?`<div>${esc(x.kind==="note"?x.note:x.name!==x.replacesName?(x.label.startsWith("No longer")?"Replaced by ":"Should be ")+x.name:"Title should be "+x.title)}</div>`:""}
+    REVN.add=pend.length;
+    $("revAdd").innerHTML=pend.length?pend.map((x,k)=>`<div class="revitem"><b>${esc(x.label?`${x.replacesName}: ${x.label.toLowerCase()}`:x.kind==="left"?`${x.replacesName||"Someone"} has left`:`${x.name} · ${x.title||ROLES[x.role]||""}`)}</b>${x.label&&(x.kind==="add"||x.kind==="note")?`<div>${esc(x.kind==="note"?x.note:x.name!==x.replacesName?(x.label.startsWith("No longer")?"Replaced by ":"Should be ")+x.name:"Title should be "+x.title)}</div>`:""}
       <div class="meta">${esc(x.where)}${x.where!==x.dname?` · ${esc(x.dname)}`:""}, ${esc(x.st)}${x.replacesName&&x.kind!=="left"?` · replaces ${esc(x.replacesName)}`:""}</div>
       <div class="meta">${esc(HOW[x.how]||"Visitor report")}${x.url&&/^https:\/\//i.test(x.url)?` · <a href="${esc(x.url)}" target="_blank" rel="noopener">check source</a>`:""} · sent ${esc(String(x.at||"").slice(0,10))}</div>
       ${x.note&&x.kind!=="note"?`<p style="margin:6px 0 0">${esc(x.note)}</p>`:""}
       <div class="btns" style="margin-top:10px"><button class="btn sm pri" data-ok="${k}">${x.kind==="note"?"Mark done":"Approve"}</button><button class="btn sm" data-no="${k}">Reject</button></div></div>`).join(""):`<p class="sub">Nothing waiting for review.</p>`;
-    $("revBody").onclick=async e=>{
+    $("revAdd").onclick=async e=>{
       const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]");if(!ok&&!no)return;
       const x=pend[+(ok||no).dataset[ok?"ok":"no"]];(ok||no).closest(".revitem").style.opacity=.5;
       try{
@@ -2188,7 +2301,7 @@ async function openReview(){
         (ok||no).closest(".revitem").innerHTML=`<p class="sub">${ok?(x.kind==="note"?"Marked done.":"Approved and now on the site."):"Rejected."}</p>`;
       }catch(err){console.error(err);toast(writeErr(err))}
     };
-  }catch(err){console.error(err);$("revBody").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
+  }catch(err){console.error(err);$("revAdd").innerHTML=`<p class="err">Couldn't load the queue.</p>`}
 }
 $("navReview").onclick=openReview;
 $("tresAdd").onclick=()=>{const r=SE.ready&&S.q.trim()?smartSearch(S.q):null,t=r?r.terms.join(" "):"";
@@ -2280,8 +2393,151 @@ $("clearQ").onclick=()=>{$("q").value="";S.q="";hideSugg();render(true);$("q").f
 // ---- views: home (search + filters + map), district page, administrators page ----
 const distHref=d=>`#d/${d.fips}/${encodeURIComponent(d.id)}`;
 let DP=null;
+// ---- About, guidelines, legal pages and contact (static text; [bracketed] items are for the owner to fill in) ----
+const PH=t=>`<span class="ph">[${t}]</span>`;
+const CO=PH("Company name, LLC"),EFF="December 11, 2026";
+const PAGES={
+about:{t:"About",h:`<h1>About Rate My School Admin</h1>
+<p class="lede">School leaders shape the daily life of every teacher, student and family in their building. Yet there's no simple, public place to share what it's actually like to work with them or have them lead your child's school.</p>
+<p>Rate My School Admin is that place. Teachers, staff, parents, students and community members can rate principals, assistant principals, supervisors, superintendents and district leaders on the parts of the job that matter: communication, support, fairness, school climate and follow-through.</p>
+<h2>What we're for</h2>
+<ul><li><b>Honest, useful feedback.</b> Ratings describe people's firsthand experience with a leader's professional work.</li>
+<li><b>Recognizing great leaders.</b> Strong principals and superintendents deserve to be seen. We highlight them and never publish "worst" lists.</li>
+<li><b>Better decisions.</b> Teachers choosing a job and families choosing a school get a clearer picture of leadership.</li></ul>
+<h2>What we're not for</h2>
+<p>This isn't a place for gossip, personal attacks, rumors or private matters. Every written comment is checked against our <a href="#guidelines">Content Guidelines</a>, and a person reviews anything that might cross the line.</p>
+<h2>Where the names come from</h2>
+<p>Administrator names and job titles come from public sources: state education department directories, county directories and school and district websites. We list people only by their public, professional role. If something is out of date, anyone can <a href="#contact">tell us</a> or use "Suggest a correction" on a profile.</p>
+<h2>For administrators</h2>
+<p>If you lead a school or district, you'll be able to claim your profile, correct your details and reply to feedback. <a href="#for-administrators">Learn more</a>.</p>`},
+
+guidelines:{t:"Content Guidelines",h:`<h1>Content Guidelines</h1><p class="eff">Last updated ${EFF}</p>
+<p class="lede">Ratings here are about a leader's professional work, told from your own experience. These rules keep it fair for everyone, including the people being rated.</p>
+<h2>Do</h2>
+<ul><li>Rate people you've actually worked with or been served by: as staff, a parent or guardian, a student, a fellow administrator or a community member.</li>
+<li>Describe specific, firsthand experiences with their professional conduct: how they communicate, support people, make decisions and follow through.</li>
+<li>Be honest, including when it's critical. Negative ratings are welcome when they're respectful and about the work.</li></ul>
+<h2>Don't</h2>
+<ul><li><b>Accuse anyone of a crime or serious misconduct.</b> If you believe a law was broken or someone is in danger, report it to the district, the police or the right agency, not here.</li>
+<li><b>Share private matters,</b> such as health, family, relationships, religion, appearance or anything about someone's life outside work.</li>
+<li><b>Name or describe other people,</b> including students, teachers, staff or family members. Only the person being rated may be named.</li>
+<li><b>Post personal or contact information,</b> including emails, phone numbers, addresses or links.</li>
+<li><b>Use hate speech, slurs, threats, harassment or profanity.</b></li>
+<li><b>Repeat rumors</b> or things you didn't see or experience yourself.</li>
+<li><b>Rate yourself,</b> your relatives, a rival, or someone you have a personal conflict of interest with. Don't post on someone else's behalf or pay or pressure others to rate.</li>
+<li><b>Post more than once</b> about the same person. You can always edit or delete your own rating.</li>
+<li><b>Advertise, spam</b> or post things unrelated to the person's work.</li></ul>
+<h2>How comments are checked</h2>
+<p>Star ratings post right away. Every written comment goes through an automatic check first:</p>
+<ul><li>Comments that look fine are published right away.</li>
+<li>Comments that include contact details or links are sent back so you can remove them.</li>
+<li>Comments that might break these guidelines, such as possible accusations, private details, other people's names or harsh language, are held for a person to review before they appear. Your stars still count while you wait.</li></ul>
+<p>We don't edit comments. We publish them as written or not at all. We don't remove ratings because they're negative, and administrators can't pay to change or hide anything.</p>
+<h2>Reporting</h2>
+<p>Every comment has a <b>Report</b> link. Choose what's wrong and a person will review it. A comment reported by several people is hidden until it's reviewed. Comments that break these guidelines are removed; the star rating may stay.</p>
+<p>Administrators who believe a comment is false or harmful can also <a href="#contact">contact us</a> and choose "A comment about me."</p>
+<h2>Enforcement</h2>
+<p>We may remove content, limit features or close accounts that break these guidelines or our <a href="#terms">Terms of Use</a>. Our decisions are final, but you're welcome to post a new rating that follows the rules.</p>`},
+
+terms:{t:"Terms of Use",h:`<h1>Terms of Use</h1><p class="eff">Effective ${EFF}</p>
+<p>These Terms are an agreement between you and ${CO} ("we," "us"), which operates Rate My School Admin (the "Service"). By using the Service, you agree to these Terms and to our <a href="#privacy">Privacy Policy</a> and <a href="#guidelines">Content Guidelines</a>. If you don't agree, please don't use the Service.</p>
+<h2>1. Who can use the Service</h2>
+<p>You must be at least 13 years old to use the Service. If you're under 18, you need permission from a parent or guardian. You're responsible for the accuracy of anything you tell us and for keeping your account secure.</p>
+<h2>2. Your content</h2>
+<p>You're responsible for the ratings, comments, corrections and messages you submit ("Your Content"). You confirm that Your Content reflects your own honest, firsthand experience, follows our Content Guidelines and doesn't violate anyone's rights or any law.</p>
+<p>You keep ownership of Your Content. You give us a worldwide, non-exclusive, royalty-free, perpetual license to host, store, display, reproduce, adapt (for example, to fit a page layout), publish and distribute it in connection with the Service. Ratings are shown without your name.</p>
+<h2>3. Moderation</h2>
+<p>We may screen, hold, decline, remove or restore content at our discretion, including through automated checks and human review, as described in our Content Guidelines. We don't edit what you write. We have no obligation to publish or keep any content.</p>
+<h2>4. Information about administrators</h2>
+<p>Profiles of school administrators are built from public sources and describe people in their public, professional roles. We work to keep them accurate but can't guarantee it. Ratings and comments are the opinions of the people who post them, not statements of fact by us.</p>
+<h2>5. Things you may not do</h2>
+<ul><li>Break the law or our Content Guidelines, or help others do so.</li>
+<li>Post false statements of fact, impersonate anyone, or misrepresent your connection to a school.</li>
+<li>Manipulate ratings, for example with multiple accounts, coordinated or paid ratings, or rating yourself.</li>
+<li>Scrape, copy or harvest data from the Service in bulk, or use automated tools to access it, without our written permission.</li>
+<li>Interfere with the Service's security or operation.</li></ul>
+<h2>6. Reporting and takedown requests</h2>
+<p>To report content, use the Report link on a comment or <a href="#contact">contact us</a>. For copyright complaints, send a notice that meets the requirements of the Digital Millennium Copyright Act to our designated agent at ${PH("legal email")}, ${PH("mailing address")}.</p>
+<h2>7. Our content and the Service</h2>
+<p>The Service's design, software and compilation of data belong to us or our licensors. We may change, suspend or stop any part of the Service at any time.</p>
+<h2>8. Disclaimers</h2>
+<p>The Service is provided "as is" and "as available," without warranties of any kind, express or implied, including accuracy, fitness for a particular purpose and non-infringement. Don't rely on the Service as your only source of information for important decisions.</p>
+<h2>9. Limitation of liability</h2>
+<p>To the fullest extent the law allows, we won't be liable for indirect, incidental, special, consequential or punitive damages, or for content posted by others. Our total liability for any claim relating to the Service is limited to $100.</p>
+<h2>10. Indemnity</h2>
+<p>You agree to defend and hold us harmless from claims, losses and costs (including reasonable attorneys' fees) arising from Your Content or your breach of these Terms.</p>
+<h2>11. Ending your use</h2>
+<p>You can stop using the Service and delete your ratings at any time. We may suspend or end your access if you break these Terms.</p>
+<h2>12. Disputes</h2>
+<p>These Terms are governed by the laws of the State of ${PH("state")}, without regard to its conflict-of-law rules. Any dispute will be resolved in the state or federal courts located in ${PH("county, state")}, and you consent to their jurisdiction.</p>
+<h2>13. Changes</h2>
+<p>We may update these Terms. If we make material changes, we'll post the new Terms with a new effective date. Using the Service after that means you accept them.</p>
+<h2>14. Contact</h2>
+<p>Questions? <a href="#contact">Contact us</a>.</p>`},
+
+privacy:{t:"Privacy Policy",h:`<h1>Privacy Policy</h1><p class="eff">Effective ${EFF}</p>
+<p>This policy explains what information ${CO} ("we") collects through Rate My School Admin, how we use it and the choices you have.</p>
+<h2>Information you give us</h2>
+<ul><li><b>Ratings and comments,</b> including how you know the person and how long. These are public but shown without your name.</li>
+<li><b>Account information,</b> such as your email address, used to sign in and to limit each person to one rating per administrator.</li>
+<li><b>Corrections, additions, reports and messages</b> you send us, including any name or email you include.</li></ul>
+<h2>Information collected automatically</h2>
+<p>Like most websites, we receive technical information such as your IP address, browser type, device and pages visited. We use it to run and secure the Service and to prevent fake or abusive ratings. We use only the cookies and similar storage needed for the site to work and to remember simple preferences. We don't use advertising cookies.</p>
+<h2>Information about administrators</h2>
+<p>We collect the names, titles and workplaces of school administrators from public sources, such as state and county education directories and school websites, and list them only in their professional roles. Administrators can ask us to correct their information through "Suggest a correction" or by <a href="#contact">contacting us</a>.</p>
+<h2>How we use information</h2>
+<ul><li>To operate the Service, publish ratings and keep profiles accurate</li>
+<li>To moderate content and enforce our <a href="#guidelines">Content Guidelines</a> and <a href="#terms">Terms</a></li>
+<li>To detect and prevent fraud, abuse and security problems</li>
+<li>To respond to your messages and requests</li>
+<li>To understand how the Service is used and improve it</li></ul>
+<h2>How we share information</h2>
+<p>We don't sell your personal information or share it for targeted advertising. We share it only:</p>
+<ul><li>with service providers that host and run the Service for us, under confidentiality obligations;</li>
+<li>when required by law, such as a valid subpoena or court order, or to protect the safety and rights of people or the Service;</li>
+<li>as part of a merger, acquisition or sale of assets, subject to this policy.</li></ul>
+<p>We never show other visitors who wrote a rating.</p>
+<h2>Retention</h2>
+<p>We keep ratings while they're published and account information while your account is active. If you delete a rating, it's removed from the site; we may keep limited records for a reasonable time to prevent abuse or meet legal obligations.</p>
+<h2>Your choices and rights</h2>
+<p>You can edit or delete your own ratings at any time. Depending on where you live, you may have rights to access, correct, delete or get a copy of your personal information. To make a request, <a href="#contact">contact us</a>. We won't treat you differently for exercising these rights.</p>
+<h2>Children</h2>
+<p>The Service isn't directed to children under 13, and we don't knowingly collect personal information from them. If you believe a child under 13 has given us information, <a href="#contact">contact us</a> and we'll delete it.</p>
+<h2>Security</h2>
+<p>We use reasonable safeguards to protect information, but no method of storage or transmission is completely secure.</p>
+<h2>Changes</h2>
+<p>We may update this policy and will post the new version with a new effective date.</p>
+<h2>Contact</h2>
+<p><a href="#contact">Contact us</a>, or write to ${CO}, ${PH("mailing address")}.</p>`},
+
+contact:{t:"Contact us",h:`<h1>Contact us</h1>
+<p class="lede">Questions, corrections, press or a concern about a comment? Send us a note and we'll get back to you.</p>
+<form class="cform" id="contactForm" novalidate>
+<label for="ctTopic">What's this about?</label><select id="ctTopic"><option>General question</option><option>A comment about me</option><option>Correct an administrator's details</option><option>Privacy request</option><option>Press</option><option>Legal or copyright</option><option>Something else</option></select>
+<label for="ctName">Your name <span class="opt">(optional)</span></label><input id="ctName" autocomplete="name" maxlength="80">
+<label for="ctEmail">Email, so we can reply</label><input id="ctEmail" type="email" autocomplete="email" maxlength="120">
+<label for="ctMsg">Message</label><textarea id="ctMsg" maxlength="2000" rows="6"></textarea>
+<span class="err" id="ctErr" role="alert"></span>
+<button class="btn pri" type="submit">Send</button>
+<p class="fine">Only the site's owner sees your message. See our <a href="#privacy">Privacy Policy</a>.</p>
+</form>`}
+};
+function openPage(k){
+  const pg=PAGES[k];$("pageBody").innerHTML=pg.h;document.title=`${pg.t} · Rate My School Admin`;
+  const f=$("contactForm");if(f)f.onsubmit=async e=>{e.preventDefault();
+    const name=$("ctName").value.trim(),email=$("ctEmail").value.trim(),msg=$("ctMsg").value.trim(),topic=$("ctTopic").value;
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$("ctErr").textContent="Add an email address so we can reply.";return}
+    if(msg.length<5){$("ctErr").textContent="Add a short message.";return}
+    if(!RT.ready||!RT.uid){$("ctErr").textContent=window.claude?.use?"Sign in to Claude to send this.":"This form works when the page is opened in Claude.";return}
+    $("ctErr").textContent="";const b=f.querySelector("button");b.disabled=true;
+    try{const at=new Date().toISOString(),id="m"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+      await RT.db.doc(`contact/${RT.uid}`).set({at});
+      await RT.db.doc(`contact/${RT.uid}/items/${id}`).set({topic,name:name.slice(0,80),email:email.slice(0,120),msg:msg.slice(0,2000),status:"new",at});
+      f.innerHTML=`<h2>Thanks${name?", "+esc(name.split(" ")[0]):""}.</h2><p class="sub">We got your message and will reply to ${esc(email)}.</p>`}
+    catch(err){console.error(err);$("ctErr").textContent=writeErr(err);b.disabled=false}};
+}
 function showView(id){
-  ["vHome","vDistrict","vSchool","vPerson","vAdmins"].forEach(v=>$(v).hidden=v!==id);
+  ["vHome","vDistrict","vSchool","vPerson","vAdmins","vPage"].forEach(v=>$(v).hidden=v!==id);
   $("navSearch").toggleAttribute("aria-current",id==="vHome");if(id==="vHome")$("navSearch").setAttribute("aria-current","page");
   $("navAdmins").toggleAttribute("aria-current",id==="vAdmins");if(id==="vAdmins")$("navAdmins").setAttribute("aria-current","page");
   hideSugg();closeCard();
@@ -2289,6 +2545,7 @@ function showView(id){
 function route(){
   const h=location.hash.slice(1);
   if(h){document.querySelectorAll(".ccard.sheet").forEach(c=>c.remove());document.body.classList.remove("sheeted")}   // the phone sheet lives outside the map
+  if(PAGES[h]){showView("vPage");openPage(h);window.scrollTo(0,0);return}
   if(h==="for-administrators"){showView("vAdmins");document.title="For administrators · Rate My School Admin";window.scrollTo(0,0);return}
   const m=h.match(/^([dsp])\/(\d\d)\/(.+)$/);
   if(m){const v={d:"vDistrict",s:"vSchool",p:"vPerson"}[m[1]];showView(v);window.scrollTo(0,0);
