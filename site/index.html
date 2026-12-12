@@ -162,30 +162,31 @@ header .logo{color:var(--ink);text-decoration:none}
 .btn.go{background:var(--gold);border-color:var(--gold);color:#1a1a1a;font-weight:700;font-size:15.5px;min-height:46px;padding:10px 22px;border-radius:99px;box-shadow:0 4px 14px color-mix(in srgb,var(--gold) 45%,transparent);transition:transform .12s,box-shadow .12s}
 .btn.go:hover{transform:translateY(-1px);box-shadow:0 7px 20px color-mix(in srgb,var(--gold) 60%,transparent)}
 .btn.go:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.srows{border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.srow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:16px 20px;padding:18px 20px;border-top:1px solid var(--line);align-items:start}.srow:first-child{border-top:0}
-.schip{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .12s,box-shadow .12s}
-.schip:hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
-.sico{flex:none;width:40px;height:40px;border-radius:10px;background:var(--soft);color:var(--blue);display:flex;align-items:center;justify-content:center}
-.stx,.ltx{display:flex;flex-direction:column;gap:1px;min-width:0}.stx b{font-weight:700;font-size:15.5px;color:var(--ink)}
+.shdr{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;margin-bottom:16px;background:var(--soft);border-radius:10px;font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.sblocks{display:flex;flex-direction:column;gap:28px}
+.sblock{display:flex;flex-direction:column;gap:10px}
+.sbar{display:flex;align-items:center;gap:14px;padding:12px 16px;border:1.5px solid color-mix(in srgb,var(--blue) 22%,var(--bg));border-radius:14px;background:color-mix(in srgb,var(--blue) 5%,var(--bg));text-decoration:none;color:var(--ink);transition:border-color .12s,box-shadow .12s}
+.sbar:hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
+.sico{flex:none;width:40px;height:40px;border-radius:10px;background:var(--blue);color:var(--onblue);display:flex;align-items:center;justify-content:center}
+.stx,.ltx{display:flex;flex-direction:column;gap:1px;min-width:0}.sbar .stx{flex:1}
+.stx b{font:700 19px/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;color:var(--ink)}
 .stx small,.ltx em{font-size:13px;font-weight:600;color:var(--blue);font-style:normal}
-.leads{display:flex;flex-direction:column;gap:10px}
-.lcard{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding:10px 12px 10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);transition:border-color .12s,box-shadow .12s}
-.lcard:hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
-.lmain{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
-.lmain::after{content:"";position:absolute;inset:0;border-radius:12px}
-.av{flex:none;width:42px;height:42px;border-radius:99px;background:color-mix(in srgb,var(--blue) 12%,var(--bg));color:var(--blue);display:flex;align-items:center;justify-content:center;font:700 14px Inter,sans-serif}
-.ltx b{font-weight:700;font-size:16.5px;color:var(--ink)}.ltx small{font-size:13px;color:var(--mute)}
-.lact{display:flex;align-items:center;gap:14px;margin-left:auto;position:relative;z-index:1}
-.lact .nr{font-size:13.5px;color:var(--mute);white-space:nowrap}
-.lact .btn.go{min-height:42px;padding:8px 18px;font-size:14.5px}
-.lnone{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mute);font-size:14.5px;padding:10px 2px}
-.schip .stx{flex:1}
 .crowd{display:flex;flex:none;padding-left:8px}
-.cav{width:34px;height:34px;margin-left:-6px;border-radius:99px;border:2px solid var(--bg);background:color-mix(in srgb,var(--blue) 12%,var(--bg));color:var(--blue);display:flex;align-items:center;justify-content:center;font:700 11.5px Inter,sans-serif}
+.cav{width:34px;height:34px;margin-left:-6px;border-radius:99px;border:2px solid color-mix(in srgb,var(--blue) 5%,var(--bg));background:var(--bg);color:var(--blue);display:flex;align-items:center;justify-content:center;font:700 11.5px Inter,sans-serif}
 .cav.more{background:var(--blue);color:var(--onblue)}
-.schip:hover .cav{border-color:var(--bg)}
-@media(max-width:720px){.srow{grid-template-columns:minmax(0,1fr)}}.offbox{flex:1 1 300px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-left:28px}
+.tile{position:relative;display:flex;flex-direction:column;gap:12px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);transition:border-color .12s,box-shadow .12s}
+.tile:not(.tnone):hover{border-color:var(--blue);box-shadow:0 6px 16px #00000014}
+.tmain{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+.tmain::after{content:"";position:absolute;inset:0;border-radius:14px}
+.av{flex:none;width:48px;height:48px;border-radius:99px;background:color-mix(in srgb,var(--blue) 12%,var(--bg));color:var(--blue);display:flex;align-items:center;justify-content:center;font:700 15px Inter,sans-serif}
+.ltx b{font-weight:700;font-size:16.5px;color:var(--ink);overflow-wrap:anywhere}.ltx small{font-size:13px;color:var(--mute)}
+.tact{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);position:relative;z-index:1}
+.tact .nr{font-size:13.5px;color:var(--mute)}
+.tact .btn.go{min-height:42px;padding:8px 20px;font-size:14.5px}
+.tile.tnone{border-style:dashed;color:var(--mute);font-size:14.5px;justify-content:center;align-items:flex-start}
+@media(max-width:900px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr);padding-left:0}.stx b{font-size:17px}}.offbox{flex:1 1 300px}
 .fixopts{display:grid;gap:8px}.fixopt{display:flex;align-items:center;gap:12px;padding:13px 16px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-weight:500}.fixopt:hover{border-color:var(--mute)}.fixopt:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 6%,var(--bg));box-shadow:inset 0 0 0 1px var(--blue)}.fixopt input{accent-color:var(--blue);margin:0;width:18px;height:18px;flex:none;padding:0}.fixopt span{flex:1;text-align:left}
 .maptip{position:absolute;z-index:6;pointer-events:none;transform:translate(-50%,calc(-100% - 12px));background:var(--ink);color:var(--bg);font:600 12.5px/1.2 Inter,sans-serif;padding:5px 9px;border-radius:7px;white-space:nowrap;box-shadow:0 2px 8px rgb(0 0 0/.18)}
 .ccard{left:12px;top:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 24px);display:flex;flex-direction:column;padding:14px 6px 6px 14px}
@@ -2647,13 +2648,13 @@ function renderDistrictPage(){
   <section class="dsec" id="dschools" aria-labelledby="schh">
     <div class="bar2"><h2 id="schh">Schools and leaders</h2>
       <div style="display:flex;gap:8px;align-items:center"><label for="dsort" class="sub">Sort</label><select id="dsort"><option value="name"${DP.sort==="name"?" selected":""}>School name</option><option value="count"${DP.sort==="count"?" selected":""}>Most ratings</option><option value="rating"${DP.sort==="rating"?" selected":""}>Highest rated</option></select></div></div>
-    ${sch.length?`<div class="srows">
-      ${shown.map(({s,ps})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,4),others=s.people.filter(a=>!top.includes(a));return`<div class="srow">
-        <a class="schip" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><b>${esc(s.name)}</b><small>View school ›</small></span>${others.length?`<span class="crowd" aria-label="${others.length} more ${others.length===1?"person":"people"} at this school">${others.slice(0,3).map(o=>`<span class="cav" aria-hidden="true">${esc(initials(o.name))}</span>`).join("")}${others.length>3?`<span class="cav more" aria-hidden="true">+${others.length-3}</span>`:""}</span>`:""}</a>
-        <div class="leads">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="lcard"><a class="lmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}</small><em>View profile ›</em></span></a>
-          <div class="lact">${pa.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(pa)}</button>`:`<span class="nr">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")
-          :`<div class="lnone">Principal not listed yet <button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}
-</div>
+    ${sch.length?`<div class="shdr" aria-hidden="true"><span>School</span><span>Leaders below each school</span></div>
+    <div class="sblocks">
+      ${shown.map(({s})=>{const main=s.people.filter(a=>a.role===2).concat(s.people.filter(a=>a.role===3)),top=main.slice(0,6),others=s.people.filter(a=>!top.includes(a));return`<div class="sblock">
+        <a class="sbar" href="${esc(schoolHref(s))}"><span class="sico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M10 21v-5h4v5"/></svg></span><span class="stx"><b>${esc(s.name)}</b><small>View school ›</small></span>${others.length?`<span class="crowd" aria-label="${others.length} more ${others.length===1?"person":"people"} at this school">${others.slice(0,3).map(o=>`<span class="cav" aria-hidden="true">${esc(initials(o.name))}</span>`).join("")}${others.length>3?`<span class="cav more" aria-hidden="true">+${others.length-3}</span>`:""}</span>`:""}</a>
+        <div class="tiles">${top.length?top.map(a=>{const pa=personStats([a]);return`<div class="tile"><a class="tmain" href="${esc(personHref(a))}"><span class="av" aria-hidden="true">${esc(initials(a.name))}</span><span class="ltx"><b>${esc(a.name)}</b><small>${esc(a.role===2?"Principal":(a.title||"Assistant principal"))}</small><em>View profile ›</em></span></a>
+          <div class="tact">${pa.n?`<button class="rsum" data-prof="${a.i}" style="padding:0">${ratingCell(pa)}</button>`:`<span class="nr">No ratings yet</span>`}<button class="btn go" data-rate="${a.i}">${myEntry(a)?"Edit rating":"Rate now"}</button></div></div>`}).join("")
+          :`<div class="tile tnone"><span>Principal not listed yet</span><button class="btn" data-add-s="${s.i}" data-add-role="2">+ Add the principal</button></div>`}</div>
       </div>`}).join("")}
     </div>
     ${loose.length?`<div class="box loose"><b>Principals we haven't matched to a school yet</b><div class="offgrid">${loose.map(a=>{const ps=personStats([a]);return`<div class="offrow"><div><a class="plink" href="${esc(personHref(a))}">${esc(a.name)}</a><div class="ot">${esc(a.title||ROLES[a.role])}</div></div><div style="text-align:right;white-space:nowrap">${ps.n?`<button class="rsum" data-prof="${a.i}"><span class="st" aria-hidden="true">★</span>${ps.o.toFixed(1)}<span>(${ps.n})</span></button>`:`<button class="linkbtn" data-rate="${a.i}">Rate</button>`}</div></div>`}).join("")}</div></div>`:""}
