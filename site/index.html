@@ -226,6 +226,7 @@ a.rsum{text-decoration:none}
 .trail .tsep{display:flex;align-items:center;color:var(--edge)}
 @media(max-width:560px){.trail .hop{min-height:48px;padding:6px 12px}.trail .tv{font-size:14px}}
 /* contributions */
+.sall{display:block;width:100%;padding:12px 14px;border:0;border-top:1px solid var(--line);background:none;color:var(--blue);font:600 14.5px Inter,sans-serif;text-align:left;cursor:pointer}.sall:hover,.sall:focus-visible{background:var(--soft)}
 .sadd{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 .sadd:hover,.sadd:focus-visible{background:var(--soft)}
 .sadd .plus{flex:none;width:30px;height:30px;border-radius:99px;background:var(--blue);color:var(--onblue);display:flex;align-items:center;justify-content:center;font-size:19px}
@@ -1605,7 +1606,9 @@ function suggest(){
      +[[r.peopleTop,ppl.length?`<div class="shead">People</div>`+ppl.map((d,i)=>row(d,i)).join(""):""],
        [r.placesTop,pl.length?`<div class="shead">Schools and districts</div>`+pl.map((d,i)=>row(d,i+ppl.length)).join(""):""]]
        .sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join(""))   // the better-matching group goes first
-    +addRow;
+    +addRow
+    +(sItems.length?`<button type="button" class="sall" data-all="1">See all results for “${esc(q.trim())}”</button>`:"");
+  const all=box.querySelector("[data-all]");if(all)all.onmousedown=e=>{e.preventDefault();hideSugg();S.committed=true;clearTimeout(tm);render(true);$("q").blur();$("topResults").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})};
   const ab=box.querySelector("[data-addq]");if(ab)ab.onmousedown=e=>{e.preventDefault();hideSugg();openAdd({name:titleName(r.terms.join(" "))})};
   box.hidden=false;$("q").setAttribute("aria-expanded","true");
 }
@@ -2166,7 +2169,9 @@ function showOnMap(d,s){
 
 // search results sit right under the search bar while a search is active, and below the map otherwise
 function placeResults(){
-  const q=S.q.trim(),top=!!q,box=$("results"),slot=top?$("tresSlot"):$("homeSlot");
+  // full results show only once asked for (Enter or "See all"); while typing, the dropdown is enough
+  const q=S.q.trim(),top=!!q&&!!S.committed,box=$("results"),slot=top?$("tresSlot"):$("homeSlot");
+  box.hidden=!!q&&!S.committed;
   if(box.parentNode!==slot)slot.appendChild(box);
   $("topResults").hidden=!top;
   if(top){$("tresHead").textContent=`Results for “${q}”`;$("tresCount").textContent=$("count").textContent}
@@ -2338,13 +2343,13 @@ $("st").onchange=e=>setState(e.target.value);
 $("co").onchange=e=>e.target.value?setCounty(e.target.value):setState(S.state);
 $("di").onchange=e=>setDistrict(e.target.value);
 let tm,ts;
-$("q").oninput=e=>{S.q=e.target.value;closeCard();loadSearch();clearTimeout(ts);ts=setTimeout(suggest,90);clearTimeout(tm);tm=setTimeout(()=>render(true),350)};
+$("q").oninput=e=>{S.q=e.target.value;S.committed=false;closeCard();loadSearch();clearTimeout(ts);ts=setTimeout(suggest,90);clearTimeout(tm);tm=setTimeout(()=>render(true),350)};
 $("q").onfocus=()=>{loadSearch();if($("q").value.trim())suggest()};
 $("q").onblur=()=>setTimeout(hideSugg,150);
 $("q").onkeydown=e=>{
   if(e.key==="ArrowDown"){e.preventDefault();if($("sugg").hidden)suggest();else moveSugg(1)}
   else if(e.key==="ArrowUp"){e.preventDefault();moveSugg(-1)}
-  else if(e.key==="Enter"){e.preventDefault();if(sAct>=0&&sItems[sAct])openDoc(sItems[sAct]);else{hideSugg();clearTimeout(tm);render(true);$("q").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}}
+  else if(e.key==="Enter"){e.preventDefault();if(sAct>=0&&sItems[sAct])openDoc(sItems[sAct]);else{hideSugg();S.committed=true;clearTimeout(tm);render(true);$("q").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})}}
   else if(e.key==="Escape"){if(!$("sugg").hidden){e.preventDefault();hideSugg()}}
 };
 $("sugg").onmousedown=e=>{const o=e.target.closest(".sopt");if(o){e.preventDefault();openDoc(sItems[+o.dataset.k])}};
