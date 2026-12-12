@@ -5,7 +5,7 @@
 Needs mapshaper on the PATH (npm install -g mapshaper) to turn the district shapefiles into small TopoJSON.
 District ids in TIGER (GEOID) are the same 7-digit NCES LEAIDs the site already uses.
 """
-import csv, gzip, io, json, shutil, subprocess, sys, tempfile, urllib.request, zipfile
+import csv, gzip, urllib.error, io, json, shutil, subprocess, sys, tempfile, urllib.request, zipfile
 from pathlib import Path
 
 import shapefile  # pyshp
@@ -20,10 +20,20 @@ TIGER = "https://www2.census.gov/geo/tiger/TIGER{y}/{kind}/tl_{y}_{fips}_{kind_l
 YEARS = [2025, 2024]
 
 
-def get(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=300) as r:
-        return r.read()
+def get(url, tries=4):
+    import time
+    for k in range(tries):   # the Census site drops some requests under load: wait and try again
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or k == tries - 1:
+                raise
+        except Exception:
+            if k == tries - 1:
+                raise
+        time.sleep(10 * (k + 1))
 
 
 def members(z):
@@ -96,6 +106,8 @@ def districts():
         st = stabbr.get(fips)
         if not st:
             continue
+        if (GEO / f"{st}.json").exists() and (GEO / f"{st}.json").stat().st_size > 10_000 and "--all" not in sys.argv:
+            continue   # already have it; --all redoes every state
         with tempfile.TemporaryDirectory() as tmp:
             shps = []
             for kind in ("UNSD", "ELSD", "SCSD"):
@@ -121,7 +133,7 @@ def districts():
 
 
 if __name__ == "__main__":
-    what = sys.argv[1:] or ["schools", "districts"]
+    what = [x for x in sys.argv[1:] if not x.startswith("--")] or ["schools", "districts"]
     if "schools" in what:
         schools()
     if "districts" in what:

@@ -5,6 +5,8 @@ on:
   schedule:
     - cron: "17 7 15 1 *"
   workflow_dispatch:
+    inputs:
+      only: {description: "blank = everything; 'districts' = just the outlines still missing", default: ""}
 concurrency: {group: geo, cancel-in-progress: false}   # own group: it only writes its own files, so it never waits on a crawl
 permissions: {contents: write}
 jobs:
@@ -19,7 +21,7 @@ jobs:
       - uses: actions/setup-node@v5
         with: {node-version: "22"}
       - run: npm install -g mapshaper@0.6 && pip install pyshp openpyxl
-      - run: python fetch_geo.py | tee geo-report.txt
+      - run: python fetch_geo.py ${{ inputs.only || '' }} | tee geo-report.txt
       - name: save results
         run: |
           git config user.name "rma-geo"
