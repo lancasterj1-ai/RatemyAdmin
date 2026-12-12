@@ -164,6 +164,12 @@ header .logo{color:var(--ink);text-decoration:none}
 .ccard{left:12px;top:12px;width:min(340px,calc(100% - 24px));max-height:calc(100% - 24px);display:flex;flex-direction:column;padding:14px 6px 6px 14px}
 .ccard .clist{overflow:auto;margin-top:8px;padding-right:8px}
 .citem{display:block;padding:9px 10px;margin:0 -10px;border-radius:9px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}.citem:last-child{border-bottom:0}.citem:hover{background:var(--soft)}.citem b{display:block;font-weight:600;font-size:15px;color:var(--ink)}.cfind{margin:10px 8px 0 0;padding:8px 10px;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}.citem small{color:var(--mute);font-size:13px}
+.startover{grid-column:1/-1;justify-self:end;padding:0;font-size:13.5px}
+.cgrp{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:14px 0 2px}
+.ccard.sheet{position:fixed;left:0;right:0;top:auto;bottom:0;width:auto;max-height:none;height:52vh;border-radius:18px 18px 0 0;padding:22px 10px 8px 18px;z-index:30;box-shadow:0 -8px 30px #0003;transition:height .25s}
+.ccard.sheet.tall{height:88vh}
+body.sheeted{padding-bottom:52vh}
+.ccard .grab{position:absolute;top:7px;left:50%;transform:translateX(-50%);width:44px;height:5px;border-radius:9px;background:var(--line);border:0;padding:0;cursor:pointer}
 .dhr{border:0;border-top:1px solid var(--line);margin:20px 0 16px}.loose{margin-top:16px;background:var(--soft)}.loose>b{display:block;font-size:15px;margin-bottom:2px}.loose>small{display:block;margin-top:10px;font-size:13px}
 .offgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:32px}
 .eyebrow{font-size:12.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
@@ -312,6 +318,7 @@ a.rsum{text-decoration:none}
       <select id="st" aria-label="State"><option value="">All states</option></select>
       <select id="co" aria-label="County" disabled><option value="">All counties</option></select>
       <select id="di" aria-label="District" disabled><option value="">All districts</option></select>
+      <button type="button" class="linkbtn startover" id="startOver" hidden>Start over</button>
     </div>
     <div class="crumbs" id="crumbs" hidden></div>
     <div class="count" id="count" hidden></div>
@@ -1447,9 +1454,9 @@ svg.call(zoom).on("dblclick.zoom",null);
 const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const info=id=>index.states[id];
 
-function zoomTo(b,pad=.85,kmin=1){
-  const [[x0,y0],[x1,y1]]=b,k=Math.max(kmin,Math.min(400,pad/Math.max((x1-x0)/W,(y1-y0)/H)));
-  svg.transition().duration(reduce?0:750).call(zoom.transform,d3.zoomIdentity.translate(W/2,H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2));
+function zoomTo(b,pad=.85,kmin=1,left=0){   // left: share of the map width covered by a card on the left
+  const [[x0,y0],[x1,y1]]=b,a=1-left,k=Math.max(kmin,Math.min(400,pad/Math.max((x1-x0)/(W*a),(y1-y0)/H)));
+  svg.transition().duration(reduce?0:750).call(zoom.transform,d3.zoomIdentity.translate(W*(left+a/2),H/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2));
 }
 function restyle(){
   const k=S.k;
@@ -1466,9 +1473,9 @@ function loadState(id){
   $("loading").hidden=false;$("loading").textContent=`Loading ${st.name}…`;
   return loading[id]=d3.json(`data/${encodeURIComponent(st.st)}.json`).then(data=>{
     const d0=districts.length,s0=schools.length,a0=admins.length;off[id]={s0,d0,a0};
-    data.districts.forEach(([lid,name,web])=>districts.push({i:districts.length,id:lid,name,web,st:st.st,fips:id,people:[],n:0,cos:new Set()}));
+    data.districts.forEach(([lid,name,web])=>districts.push({i:districts.length,id:lid,name:niceName(name),web,st:st.st,fips:id,people:[],n:0,cos:new Set()}));
     data.schools.forEach(([nid,name,di,city,co,lat,lon,addr])=>{const p=proj([lon,lat]);const d=districts[d0+di];
-      const s={i:schools.length,id:nid,name,d,city,co,addr,st:id,abbr:st.st,x:p?p[0]:NaN,y:p?p[1]:NaN,people:[],hl:false};
+      const s={i:schools.length,id:nid,name:niceName(name),d,city,co,addr,st:id,abbr:st.st,x:p?p[0]:NaN,y:p?p[1]:NaN,people:[],hl:false};
       schools.push(s);if(p){d.n++;if(co)d.cos.add(co)}});
     data.admins.forEach(([name,title,role,si,di,src,ui,date])=>{const url=data.urls[ui]||"";
       const a={i:admins.length,name,title,role,school:si>=0?schools[s0+si]:null,d:districts[d0+di],src,url,host:url.replace(/^https?:\/\/(www\.)?/,"").split("/")[0],date,abbr:st.st};
@@ -1483,6 +1490,10 @@ function loadState(id){
 }
 
 // ---- smart search: prefix, nicknames, typos, sound-alikes; national, loaded on first use ----
+// names that arrive in ALL CAPS ("BERGEN CO JDC") read as normal capitals, keeping real acronyms
+const ACR=new Set("ISD CISD USD CUSD CCSD ESC UFSD CSD SD MSD RSD JDC II III IV VI K-8 K-12 PK STEM STEAM KIPP IDEA BOCES HS MS ES JR SR CTE ESE ROTC YMCA PS IS".split(" "));
+function niceName(n){if(!n||/[a-z]/.test(n)||!/[A-Z]{3}/.test(n))return n;
+  return n.toLowerCase().replace(/[a-z0-9][a-z0-9'.\-]*/g,w=>ACR.has(w.toUpperCase())?w.toUpperCase():/^(of|and|the|for|at|in)$/.test(w)?w:w[0].toUpperCase()+w.slice(1)).replace(/^./,c=>c.toUpperCase()).replace(/\bMc([a-z])/g,(m,c)=>"Mc"+c.toUpperCase())}
 const STOPW=new Set(["dr","mr","mrs","ms","miss","jr","sr","ii","iii","iv","phd","edd","the","of","and"]);
 const normS=s=>String(s??"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/['’`.]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const toks=s=>normS(s).split(" ").filter(t=>t&&!STOPW.has(t));
@@ -1701,6 +1712,7 @@ function render(fit){
   $("count").textContent=!any||(S.state&&!loaded[S.state])?"":`${m.length.toLocaleString()} school${m.length===1?"":"s"}${pm.length?` · ${pm.length.toLocaleString()} ${pm.length===1?"person":"people"}`:""}`;
   $("peopleHead").hidden=!pm.length;$("peopleHead").textContent="People";
   $("people").innerHTML=pm.slice(0,24).map(a=>`<button class="item" data-a="${a.i}"><b>${esc(a.name)}</b><small>${esc(a.title||ROLES[a.role])} · ${esc(a.school?a.school.name:a.d.name)}, ${esc(a.abbr)}</small></button>`).join("");
+  $("startOver").hidden=!(S.state||S.q);
   const showList=S.district||S.q;
   $("schoolHead").hidden=!showList||!m.length;
   $("schoolHead").textContent=`Schools${m.length>60?" · first 60":""}`;$("schoolHead").hidden=$("schoolHead").hidden||!showList;
@@ -1762,7 +1774,7 @@ function setCounty(id,zoomIt=true){endSearch();
     $("di").innerHTML=`<option value="">All districts (${names.length})</option>`+names.map(n=>`<option>${esc(n)}</option>`).join("");
     $("di").disabled=false;
   }
-  if(zoomIt)zoomTo(f?path.bounds(f):path.bounds(stateById[S.state]));
+  if(zoomIt){const ww=$("mapwrap").getBoundingClientRect().width;zoomTo(f?path.bounds(f):path.bounds(stateById[S.state]),.85,1,f&&ww>=700?Math.min(.45,376/ww):0)}
   render();
   if(f)setTimeout(()=>{if(S.county===id&&!S.district)countyCard(id)},reduce?0:400);
 }
@@ -1784,19 +1796,26 @@ function outline(n){
   gOut.append("path").attr("class","dist-out").attr("d",gpath(f));return f;
 }
 // choosing a county opens a card over the map listing its school districts; each opens its district page
+const OTHER_RX=/charter|academy|\bjdc\b|juvenile|detention|correction|special services|vocational|technical|educational services|commission|jointure|department of|\byouth\b|hospital|virtual|online|cyber|\bboces\b|\besc\b|intermediate unit|education service|cooperative|collaborative|state school|school for the (deaf|blind)/i;
+const narrowMap=()=>$("mapwrap").getBoundingClientRect().width<700;
 function countyCard(id){
   closeCard();
   const f=countyById[id],cs=schools.filter(s=>s.co===id),g=d3.rollups(cs,v=>v.length,s=>s.d).sort((a,b)=>a[0].name.localeCompare(b[0].name));
-  const el=document.createElement("div");el.className="card ccard";
-  el.innerHTML=`<button class="x" aria-label="Close">×</button><h3>${esc(f.properties.name+coWord(id))}</h3><div class="sub">${g.length} school district${g.length===1?"":"s"}</div>
+  const town=g.filter(([d])=>!OTHER_RX.test(d.name)),other=g.filter(([d])=>OTHER_RX.test(d.name));
+  const row=([d,n])=>`<a class="citem" href="${esc(distHref(d))}" data-k="${esc((d.name+" "+[...new Set(cs.filter(s=>s.d===d).map(s=>s.city))].join(" ")).toLowerCase())}"><b>${esc(d.name)}</b><small>${n} school${n===1?"":"s"}</small></a>`;
+  const sheet=narrowMap(),el=document.createElement("div");el.className="card ccard"+(sheet?" sheet":"");
+  el.innerHTML=`${sheet?`<button class="grab" aria-label="Show more"></button>`:""}<button class="x" aria-label="Close">×</button><h3>${esc(f.properties.name+coWord(id))}</h3><div class="sub">${town.length} school district${town.length===1?"":"s"}${other.length?` · ${other.length} other`:""}</div>
     ${g.length>12?`<input class="cfind" type="search" placeholder="Find a district or town" aria-label="Find a district or town">`:""}
-    <div class="clist">${g.map(([d,n])=>`<a class="citem" href="${esc(distHref(d))}" data-k="${esc((d.name+" "+[...new Set(cs.filter(s=>s.d===d).map(s=>s.city))].join(" ")).toLowerCase())}"><b>${esc(d.name)}</b><small>${n} school${n===1?"":"s"}</small></a>`).join("")||`<p class="sub">No schools on file here.</p>`}</div>`;
-  $("mapwrap").appendChild(el);
+    <div class="clist">${town.map(row).join("")}${other.length?`<div class="cgrp">Charter, county and special schools</div>${other.map(row).join("")}`:""}${g.length?"":`<p class="sub">No schools on file here.</p>`}</div>`;
+  (sheet?document.body:$("mapwrap")).appendChild(el);
+  if(sheet){document.body.classList.add("sheeted");const y=$("mapwrap").getBoundingClientRect().top+scrollY-8;window.scrollTo({top:y,behavior:reduce?"auto":"smooth"})}   // county map above, list below
   el.onclick=e=>e.stopPropagation();el.onpointerenter=()=>{tip.hidden=true};
   el.querySelector(".x").onclick=()=>closeCard();
-  const fi=el.querySelector(".cfind");if(fi)fi.oninput=()=>{const q=fi.value.trim().toLowerCase();el.querySelectorAll(".citem").forEach(a=>a.hidden=!!q&&!a.dataset.k.includes(q))};
+  el.querySelector(".grab")?.addEventListener("click",()=>el.classList.toggle("tall"));
+  const fi=el.querySelector(".cfind");if(fi)fi.oninput=()=>{const q=fi.value.trim().toLowerCase();el.querySelectorAll(".citem").forEach(a=>a.hidden=!!q&&!a.dataset.k.includes(q));
+    el.querySelectorAll(".cgrp").forEach(h=>{let n=h.nextElementSibling,any=false;while(n&&n.classList.contains("citem")){if(!n.hidden)any=true;n=n.nextElementSibling}h.hidden=!any})};
 }
-function closeCard(){document.querySelector(".card")?.remove();schools.forEach(s=>s.hl=false)}
+function closeCard(){document.querySelectorAll(".card").forEach(c=>c.remove());document.body.classList.remove("sheeted");schools.forEach(s=>s.hl=false)}
 function openCard(s){
   closeCard();s.hl=true;
   const t=d3.zoomTransform(svg.node()),r=svg.node().getBoundingClientRect(),wrap=$("mapwrap").getBoundingClientRect();
@@ -2257,6 +2276,7 @@ function showView(id){
 }
 function route(){
   const h=location.hash.slice(1);
+  if(h){document.querySelectorAll(".ccard.sheet").forEach(c=>c.remove());document.body.classList.remove("sheeted")}   // the phone sheet lives outside the map
   if(h==="for-administrators"){showView("vAdmins");document.title="For administrators · Rate My School Admin";window.scrollTo(0,0);return}
   const m=h.match(/^([dsp])\/(\d\d)\/(.+)$/);
   if(m){const v={d:"vDistrict",s:"vSchool",p:"vPerson"}[m[1]];showView(v);window.scrollTo(0,0);
@@ -2419,7 +2439,9 @@ $("people").onclick=e=>{const b=e.target.closest(".item");if(!b)return;
   if(b.dataset.p)openDoc(SE.docs[+b.dataset.p]);else goPerson(admins[+b.dataset.a])};
 $("zin").onclick=()=>svg.transition().call(zoom.scaleBy,1.8);
 $("zout").onclick=()=>svg.transition().call(zoom.scaleBy,1/1.8);
-$("zreset").onclick=()=>{S.q="";$("q").value="";setState("")};
+function resetAll(){S.q="";S.committed=false;$("q").value="";try{hideSugg()}catch(e){}closeCard();setState("");window.scrollTo({top:0,behavior:reduce?"auto":"smooth"})}
+$("zreset").onclick=resetAll;$("startOver").onclick=resetAll;
+document.querySelector("header .logo").addEventListener("click",e=>{e.preventDefault();if(location.hash&&location.hash!=="#")location.hash="";resetAll()});
 svg.on("click",()=>{if(document.querySelector(".card")){closeCard();render()}});
 // small label that follows the pointer: state, county, district or school under it (mouse and pen only)
 const tip=Object.assign(document.createElement("div"),{className:"maptip",hidden:true});$("mapwrap").appendChild(tip);
