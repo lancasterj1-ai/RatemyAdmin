@@ -44,7 +44,7 @@ input:focus,select:focus,button:focus-visible{outline:2px solid var(--blue);outl
 .dist:hover{fill:color-mix(in srgb,var(--blue) 10%,transparent)}
 .dist.sel{fill:color-mix(in srgb,var(--blue) 14%,transparent)}
 .county-sel{fill:color-mix(in srgb,var(--blue) 6%,transparent);stroke:var(--blue);stroke-width:2px;vector-effect:non-scaling-stroke;pointer-events:none}
-.dot{fill:var(--blue);fill-opacity:.8;stroke:var(--bg);stroke-width:.8px;vector-effect:non-scaling-stroke;cursor:pointer}
+.dot{fill:var(--blue);fill-opacity:.8;stroke:var(--bg);stroke-width:.8px;vector-effect:non-scaling-stroke;pointer-events:none}.dot.pick{pointer-events:auto;cursor:pointer}
 .dot.dim{fill:var(--mute);fill-opacity:.18}
 .dot.hl{fill:var(--hl);fill-opacity:1}
 .ctrls{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:4px;z-index:3}
@@ -1656,7 +1656,9 @@ function matchPeople(){
 function render(fit){
   const m=matches(),pm=matchPeople(),set=new Set(m);
   pm.forEach(a=>{if(a.school)set.add(a.school)});
-  gDots.selectAll("circle").classed("dim",d=>!set.has(d)).classed("hl",d=>d.hl);
+  gDots.selectAll("circle").classed("dim",d=>!set.has(d)).classed("hl",d=>d.hl)
+    // pick in order: state, then county, then school. Dots only respond inside the chosen county (or when a search highlights them)
+    .classed("pick",d=>d.hl||(!!S.county&&d.co===S.county&&set.has(d)));
   const st=stateById[S.state],co=countyById[S.county],si=info(S.state);
   $("title").textContent=S.district?S.district:co?`${co.properties.name} County`:st?st.properties.name:"Browse by location";
   const named=si&&si.admins>0;
