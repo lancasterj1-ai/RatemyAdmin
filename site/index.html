@@ -1700,7 +1700,9 @@ function noteFor(id){
   const r=si.roles,parts=[[0,"superintendents"],[2,"principals"],[3,"assistant principals"],[4,"supervisors"],[1,"central office staff"]].filter(([i])=>r[i]).map(([i,l])=>`${r[i].toLocaleString()} ${l}`);
   $("note").textContent=`${parts.join(", ")}, from ${si.sources.map(s=>SRCNAME[s]).join(", ")}. Each person shows where they were found and when. School dots sit at their ZIP code's center for now.`;
 }
-function setState(id,zoomIt=true){
+// browsing by place ends a typed search, so results never sit above the map
+function endSearch(){if(!S.q)return;S.q="";$("q").value="";hideSugg()}
+function setState(id,zoomIt=true){endSearch();
   S.state=id;S.county="";S.district="";closeCard();clearDist();showDetail(null);
   $("st").value=id;
   const cs=id?counties.filter(c=>c.id.slice(0,2)===id).sort((a,b)=>a.properties.name.localeCompare(b.properties.name)):[];
@@ -1713,7 +1715,7 @@ function setState(id,zoomIt=true){
   if(id&&!loaded[id])loadState(id).then(()=>{if(S.state===id)render()});
 }
 function clearDist(){gDist.selectAll("*").remove();$("di").innerHTML=`<option value="">All districts</option>`;$("di").disabled=true}
-function setCounty(id,zoomIt=true){
+function setCounty(id,zoomIt=true){endSearch();
   const st=id.slice(0,2);
   if(!loaded[st])return loadState(st).then(()=>{if(S.state!==st)setState(st,false);setCounty(id,zoomIt)});
   S.county=id;S.district="";closeCard();$("co").value=id;clearDist();showDetail(null);
@@ -1736,7 +1738,7 @@ function setCounty(id,zoomIt=true){
   if(zoomIt)zoomTo(f?path.bounds(f):path.bounds(stateById[S.state]));
   render();
 }
-function setDistrict(n){
+function setDistrict(n){endSearch();
   if(!n)return setCounty(S.county);
   S.district=n;closeCard();$("di").value=n;
   gDist.selectAll("path.dist").classed("sel",d=>d===n);
