@@ -7318,6 +7318,782 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3900008",
+   "name": "Muskingum Valley ESC",
+   "status": "found",
+   "pages": [
+    "https://www.mvesc.org/",
+    "https://www.mvesc.org/about-us/mvesc-staff-directory/",
+    "https://www.mvesc.org/for-educators/student-support-and-intervention/",
+    "https://www.mvesc.org/for-parents/special-education/",
+    "https://www.mvesc.org/about-us/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mackenzie Bice",
+     "title": "Student Services Supervisor",
+     "where": "district",
+     "source": "https://www.mvesc.org/about-us/mvesc-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Channel",
+     "title": "21st Century Program Site Coordinator",
+     "where": "district",
+     "source": "https://www.mvesc.org/about-us/mvesc-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Larissa Cline",
+     "title": "21st Century Program Assistant Director",
+     "where": "district",
+     "source": "https://www.mvesc.org/about-us/mvesc-staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Krystal McFarland",
+     "title": "Preschool Director",
+     "where": "district",
+     "source": "https://www.mvesc.org/for-educators/student-support-and-intervention/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Kimble",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.mvesc.org/for-educators/student-support-and-intervention/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bryan Kanavel",
+     "title": "At-Risk Coordinator",
+     "where": "district",
+     "source": "https://www.mvesc.org/for-educators/student-support-and-intervention/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900009",
+   "name": "South Central Ohio ESC",
+   "status": "found",
+   "pages": [
+    "https://www.scoesc.org/",
+    "https://www.scoesc.org/staff-directory",
+    "https://www.scoesc.org/attendance-department",
+    "https://www.scoesc.org/curriculum-and-professional-development",
+    "https://www.scoesc.org/leadership-training"
+   ],
+   "people": [
+    {
+     "name": "Paula Baumgardner",
+     "title": "ASPIRE Director",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Keely Matteson",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Cory McKnight",
+     "title": "Related Services Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Sharee Price",
+     "title": "Talented & Gifted Supervisor",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Cassie Carver",
+     "title": "Preschool Coordinator",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Steven Good",
+     "title": "Related Services Special Education Program Coordinator",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Kyne",
+     "title": "Executive Director of Special Education Programs & Psychology",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Perkins",
+     "title": "Early Success Center Director",
+     "where": "district",
+     "source": "https://www.scoesc.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904810",
+   "name": "Lorain County ESC",
+   "status": "found",
+   "pages": [
+    "https://www.loraincountyesc.org/",
+    "https://www.loraincountyesc.org/staff",
+    "https://www.loraincountyesc.org/",
+    "https://www.loraincountyesc.org/SpecialEducation.aspx"
+   ],
+   "people": [
+    {
+     "name": "Graham Henderson",
+     "title": "Program Supervisor",
+     "where": "district",
+     "source": "https://www.loraincountyesc.org/staff",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "DANIELLE HOLZTRAGER, M.ED.",
+     "title": "Director of Special Education Services",
+     "where": "district",
+     "source": "https://www.loraincountyesc.org/SpecialEducation.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "ALI SOLBERG, M.A., CCC-SLP",
+     "title": "Special Education Services Coordinator",
+     "where": "district",
+     "source": "https://www.loraincountyesc.org/SpecialEducation.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905008",
+   "name": "Trumbull County ESC",
+   "status": "found",
+   "pages": [
+    "https://www.trumbullesc.org/",
+    "https://www.trumbullesc.org/AdministrativeTeam.aspx",
+    "https://www.trumbullesc.org/CurriculumCorner.aspx",
+    "https://www.trumbullesc.org/SupervisorResources.aspx",
+    "https://www.trumbullesc.org/Technology.aspx"
+   ],
+   "people": [
+    {
+     "name": "Michelle Tul",
+     "title": "Director, Pupil Services",
+     "where": "district",
+     "source": "https://www.trumbullesc.org/AdministrativeTeam.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Arlo Brookhart",
+     "title": "Director, Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.trumbullesc.org/AdministrativeTeam.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905066",
+   "name": "Wood County ESC",
+   "status": "found",
+   "pages": [
+    "https://www.wcesc.org/",
+    "https://www.wcesc.org/directory/",
+    "https://www.wcesc.org/programs-and-services/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Jessie Dible",
+     "title": "Director of Special Education/Life Skills Program",
+     "where": "district",
+     "source": "https://www.wcesc.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Kitchen",
+     "title": "Director of Special Education/Behavioral Programming/PATHE",
+     "where": "district",
+     "source": "https://www.wcesc.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joe Taylor",
+     "title": "Director of Special Education/Student Services",
+     "where": "district",
+     "source": "https://www.wcesc.org/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910097",
+   "name": "Sandusky County Board of DD",
+   "status": "found",
+   "pages": [
+    "https://scbdd.org/",
+    "https://scbdd.org/contact/",
+    "https://scbdd.org/service-and-support-administrator-ssa/",
+    "https://scbdd.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Tracy Foos",
+     "title": "Supervisor of Educational Services",
+     "where": "School of Hope",
+     "source": "https://scbdd.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ruth Watson",
+     "title": "Director of Youth and Provider Services",
+     "where": "district",
+     "source": "https://scbdd.org/contact/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mandy Camden",
+     "title": "Director of Service & Support Administration",
+     "where": "district",
+     "source": "https://scbdd.org/contact/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ed McClain",
+     "title": "Coordinator of Special Olympics / Self-Advocacy",
+     "where": "district",
+     "source": "https://scbdd.org/contact/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904587",
+   "name": "Jefferson Area Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jalsd.org/",
+    "https://www.jalsd.org/districtcontactinfo",
+    "https://www.jalsd.org/234528_3",
+    "https://www.jalsd.org/curriculum",
+    "https://www.jalsd.org/curriculumandinstruction"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910006",
+   "name": "Salem City",
+   "status": "found",
+   "pages": [
+    "https://salemquakers.k12.oh.us/",
+    "https://salemquakers.k12.oh.us/administration/"
+   ],
+   "people": [
+    {
+     "name": "Alaina Kilpatrick",
+     "title": "Curriculum Director Federal Programs",
+     "where": "district",
+     "source": "https://salemquakers.k12.oh.us/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristy Erb",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://salemquakers.k12.oh.us/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Freeman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://salemquakers.k12.oh.us/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904884",
+   "name": "Franklin Local",
+   "status": "found",
+   "pages": [
+    "https://www.franklinlocalschools.org/",
+    "https://www.franklinlocalschools.org/athletics/",
+    "https://www.franklinlocalschools.org/about-us/district-information/staff-directory/",
+    "https://www.franklinlocalschools.org/",
+    "https://www.franklinlocalschools.org/about-us/departments/"
+   ],
+   "people": [
+    {
+     "name": "Dave Thomas",
+     "title": "Athletic Director",
+     "where": "Philo High School",
+     "source": "https://www.franklinlocalschools.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904758",
+   "name": "Liberty Center Local",
+   "status": "found",
+   "pages": [
+    "https://www.libertycenterschools.org/",
+    "https://www.libertycenterschools.org/staffdirectory",
+    "https://www.libertycenterschools.org/studentservices",
+    "https://www.libertycenterschools.org/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Katie Jimenez",
+     "title": "Dir. of Student Services",
+     "where": "district",
+     "source": "https://www.libertycenterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kathryn Jimenez",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.libertycenterschools.org/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Michelle Matheny",
+     "title": "Spec. Ed. Supervisor",
+     "where": "district",
+     "source": "https://www.libertycenterschools.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Michelle Matheny",
+     "title": "Special Education Supervisor/Liberty Education Center",
+     "where": "district",
+     "source": "https://www.libertycenterschools.org/studentservices",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Kaleb Pohlman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.libertycenterschools.org/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904772",
+   "name": "New London Local",
+   "status": "found",
+   "pages": [
+    "https://www.nlschools.org/",
+    "https://www.nlschools.org/StaffResources.aspx",
+    "https://www.nlschools.org/CurriculumInstruction.aspx",
+    "https://www.nlschools.org/Departments.aspx",
+    "https://www.nlschools.org/ProgressbookParentAccountInstructions.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Brandi Goodwin",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.nlschools.org/CurriculumInstruction.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905032",
+   "name": "Fairbanks Local",
+   "status": "found",
+   "pages": [
+    "https://www.fairbanks.k12.oh.us/",
+    "https://schools.snap.app/fairbanks/staff",
+    "https://www.fairbanks.k12.oh.us/departments",
+    "https://www.fairbanks.k12.oh.us/special-services",
+    "https://www.fairbanks.k12.oh.us/93807_1"
+   ],
+   "people": [
+    {
+     "name": "Amanda Markward",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.fairbanks.k12.oh.us/special-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Grey Huston",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://schools.snap.app/fairbanks/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kerri Ohler",
+     "title": "Asst Athletic Director",
+     "where": "Fairbanks High School",
+     "source": "https://schools.snap.app/fairbanks/staff",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905055",
+   "name": "Green Local",
+   "status": "found",
+   "pages": [
+    "https://www.green-local.k12.oh.us/",
+    "https://www.green-local.k12.oh.us/338780_2",
+    "https://www.green-local.k12.oh.us/curriculum",
+    "https://www.green-local.k12.oh.us/specialservices",
+    "https://www.green-local.k12.oh.us/65339_3"
+   ],
+   "people": [
+    {
+     "name": "Zach Dennis",
+     "title": "High School Athletic Director",
+     "where": "Smithville High School",
+     "source": "https://www.green-local.k12.oh.us/338780_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jen Shutt",
+     "title": "Middle School Athletic Director",
+     "where": "Middle School",
+     "source": "https://www.green-local.k12.oh.us/338780_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Geoffrey Zimmerly",
+     "title": "Curriculum Director & Assistant Principal",
+     "where": "district",
+     "source": "https://www.green-local.k12.oh.us/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsey Welch",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.green-local.k12.oh.us/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905068",
+   "name": "Elmwood Local",
+   "status": "found",
+   "pages": [
+    "https://www.elmwoodroyals.org/",
+    "https://hs.elmwoodroyals.org/apps/staff/",
+    "https://www.elmwoodroyals.org/apps/pages/index.jsp?uREC_ID=4412130&type=d&pREC_ID=2643923"
+   ],
+   "people": [
+    {
+     "name": "Sara Szych",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.elmwoodroyals.org/apps/pages/index.jsp?uREC_ID=4412130&type=d&pREC_ID=2643923",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Schnitker",
+     "title": "Special Ed. Supervisor",
+     "where": "Elmwood High School",
+     "source": "https://hs.elmwoodroyals.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nolan Wickard",
+     "title": "Athletic Director/Asst. Principal",
+     "where": "Elmwood High School",
+     "source": "https://hs.elmwoodroyals.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904471",
+   "name": "St Bernard-Elmwood Place City",
+   "status": "found",
+   "pages": [
+    "https://www.sbepschools.org/",
+    "https://www.sbepathletics.org/inside-athletics/staff-directory/",
+    "https://www.sbepschools.org/departments",
+    "https://www.sbepschools.org/departments/transportation/index",
+    "https://www.sbepschools.org/technology-department"
+   ],
+   "people": [
+    {
+     "name": "Kevin N. Porter",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sbepathletics.org/inside-athletics/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904971",
+   "name": "New Riegel Local",
+   "status": "found",
+   "pages": [
+    "https://www.newriegelschools.org/",
+    "https://www.newriegelschools.org/Departments.aspx",
+    "https://www.newriegelschools.org/",
+    "https://www.newriegelschools.org/SchoolCounselingDepartment.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mr. Dave Losey",
+     "title": "HS Athletic Director",
+     "where": "district",
+     "source": "https://www.newriegelschools.org/Departments.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Steve Bouillon",
+     "title": "Junior High Athletic Director",
+     "where": "district",
+     "source": "https://www.newriegelschools.org/Departments.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900252",
+   "name": "Quaker Digital Academy",
+   "status": "unreachable",
+   "pages": [
+    "https://go2qda.org/",
+    "https://go2qda.org/directory",
+    "https://go2qda.org/experience/our-curriculum",
+    "https://go2qda.org/experience/our-curriculum/elementary-school",
+    "https://go2qda.org/experience/our-curriculum/high-school"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 5205 (char 5204)"
+  },
+  {
+   "id": "3901545",
+   "name": "Discovery Academy",
+   "status": "found",
+   "pages": [
+    "https://www.discoverytoledo.com/",
+    "https://www.discoverytoledo.com/staff",
+    "https://www.discoverytoledo.com/special-education",
+    "https://www.discoverytoledo.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Gretchen Mossing",
+     "title": "Autism Wing Supervisor and 504 Coordinator",
+     "where": "district",
+     "source": "https://www.discoverytoledo.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Boerst",
+     "title": "Special Education Director and Occupational Therapist",
+     "where": "district",
+     "source": "https://www.discoverytoledo.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Stacie Jones",
+     "title": "Behavior Coordinator",
+     "where": "district",
+     "source": "https://www.discoverytoledo.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Keith Mothershed",
+     "title": "Behavior Coordinator",
+     "where": "district",
+     "source": "https://www.discoverytoledo.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Austin Pase",
+     "title": "Behavior Coordinator",
+     "where": "district",
+     "source": "https://www.discoverytoledo.com/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905149",
+   "name": "Scioto County Joint Vocational School",
+   "status": "found",
+   "pages": [
+    "https://www.sciototech.org/",
+    "https://www.sciototech.org/faculty-staff/",
+    "https://www.sciototech.org/district-office/",
+    "https://www.sciototech.org/event-directory/",
+    "https://www.sciototech.org/post-secondary-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mariane Reffitt",
+     "title": "Special Needs Coordinator",
+     "where": "district",
+     "source": "https://www.sciototech.org/faculty-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Raymond Thayer",
+     "title": "Job Training Coordination (JTC)",
+     "where": "district",
+     "source": "https://www.sciototech.org/faculty-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Derek Brown",
+     "title": "Director of Post-Secondary and Continuing Education",
+     "where": "district",
+     "source": "https://www.sciototech.org/post-secondary-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marvin Deaver",
+     "title": "Evening Coordinator/Trades and Industrial",
+     "where": "district",
+     "source": "https://www.sciototech.org/post-secondary-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Leslie Johnson",
+     "title": "Business and Industry Coordinator",
+     "where": "district",
+     "source": "https://www.sciototech.org/post-secondary-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Darin Cox",
+     "title": "Public Safety Coordinator",
+     "where": "district",
+     "source": "https://www.sciototech.org/post-secondary-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Eric Lutz",
+     "title": "Firefighter Coordinator",
+     "where": "district",
+     "source": "https://www.sciototech.org/post-secondary-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Scott Johnson",
+     "title": "Surgical Technology Director",
+     "where": "district",
+     "source": "https://www.sciototech.org/post-secondary-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3906202",
+   "name": "Stark County Area",
+   "status": "found",
+   "pages": [
+    "https://www.rgdrage.org/",
+    "https://www.rgdrage.org/about-us/",
+    "https://www.rgdrage.org/contact/",
+    "https://www.rgdrage.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Leigh Ann Whitted",
+     "title": "Career Tech Supervisor",
+     "where": "RG Drage Career Technical Center",
+     "source": "https://www.rgdrage.org/about-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Chris Albrecht",
+     "title": "Career Tech Supervisor",
+     "where": "RG Drage Career Technical Center",
+     "source": "https://www.rgdrage.org/about-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Spradling",
+     "title": "VOSE Coordinator",
+     "where": "RG Drage Career Technical Center",
+     "source": "https://www.rgdrage.org/about-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

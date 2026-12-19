@@ -7044,6 +7044,335 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601721",
+   "name": "Rise Kohyang Elementary District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.brightstarschools.org/rkes\", waiting until \"dom"
+  },
+  {
+   "id": "0601722",
+   "name": "Richmond College Preparatory District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rcpschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rcpschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0601723",
+   "name": "Rise Kohyang Middle District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://www.brightstarschools.org/rkms\nCall log:\nnavigating to \"http://www.br"
+  },
+  {
+   "id": "0601724",
+   "name": "AeroSTEM Academy District",
+   "status": "found",
+   "pages": [
+    "https://aerostem.org/",
+    "https://aerostem.org/",
+    "https://aerostem.org/contact-us/",
+    "https://aerostem.org/staff/"
+   ],
+   "people": [
+    {
+     "name": "Jasmin Dhami",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://aerostem.org/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heidi Ramey",
+     "title": "Director of Academic Affairs",
+     "where": "district",
+     "source": "https://aerostem.org/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebekah Page",
+     "title": "Flex Program Coordinator",
+     "where": "district",
+     "source": "https://aerostem.org/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601725",
+   "name": "ICEF Inglewood Elementary Charter Academy District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://iies.icefps.org/\nCall log:\nnavigating to \"http://iies.icefps.org/\", wait"
+  },
+  {
+   "id": "0601726",
+   "name": "Caliber: Beta Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.caliberbetaacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.caliberbetaacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0601728",
+   "name": "Kings Valley Academy II District",
+   "status": "none_listed",
+   "pages": [
+    "https://kingsvalleycharter2.org/",
+    "https://kingsvalleycharter2.org/",
+    "https://kingsvalleycharter2.org/special-education/",
+    "https://kingsvalleycharter2.org/contact-us",
+    "https://kingsvalleycharter2.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601729",
+   "name": "Rocketship Rising Stars District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocketshipschools.org/en/schools/rising-stars/",
+    "https://www.rocketshipschools.org/en/about/leadership/",
+    "https://www.rocketshipschools.org/parent-leadership/",
+    "https://www.rocketshipschools.org/en/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601730",
+   "name": "Horizon Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.horizoncharterschools.org/",
+    "https://www.horizoncharterschools.org/contact/",
+    "https://www.horizoncharterschools.org/instruction/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601731",
+   "name": "ICEF View Park Preparatory High District",
+   "status": "found",
+   "pages": [
+    "https://www.icefps.org/",
+    "https://www.icefps.org/curriculum.html",
+    "https://www.icefps.org/senior-leadership.html",
+    "https://www.icefps.org/specialeducation.html"
+   ],
+   "people": [
+    {
+     "name": "Dr. Taylor Moore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.icefps.org/specialeducation.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601732",
+   "name": "Accelerated District",
+   "status": "found",
+   "pages": [
+    "http://www.accelerated.org/our-schools/tas/",
+    "http://www.accelerated.org/about-us/",
+    "https://www.accelerated.org/family-resources/special-education/",
+    "http://www.accelerated.org/about-us/contact-us/",
+    "https://www.accelerated.org/about-us/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Amelia Rosenfeld",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "http://www.accelerated.org/about-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Estela Cuevas",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.accelerated.org/family-resources/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601733",
+   "name": "Opportunities for Learning - Baldwin Park District",
+   "status": "none_listed",
+   "pages": [
+    "https://ofyoflschools.org/",
+    "https://ofyoflschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601734",
+   "name": "CORE Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.corecharter.org/",
+    "https://www.corecharter.org/apps/pages/index.jsp?uREC_ID=814900&type=d&pREC_ID=1349256"
+   ],
+   "people": [
+    {
+     "name": "Kimberly BentonWolfgram",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.corecharter.org/apps/pages/index.jsp?uREC_ID=814900&type=d&pREC_ID=1349256",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601735",
+   "name": "California Creative Learning Academy MS District",
+   "status": "found",
+   "pages": [
+    "https://calcreative.org/",
+    "https://calcreative.org/programs/special-education/",
+    "https://calcreative.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Josh Rogers",
+     "title": "School Psychologist/Special Education Coordinator",
+     "where": "district",
+     "source": "https://calcreative.org/programs/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nick Zanoria",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://calcreative.org/programs/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601736",
+   "name": "Village Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.villagecharteracademy.com/",
+    "https://www.villagecharteracademy.com/apps/departments/index.jsp?show=TDE",
+    "https://www.villagecharteracademy.com/apps/pages/index.jsp?uREC_ID=253336&type=d&pREC_ID=579078",
+    "https://www.villagecharteracademy.com/apps/staff/departmental.jsp",
+    "https://www.villagecharteracademy.com/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Heidi Levine",
+     "title": "Music and Performing Arts Teacher/ VAPA Coordinator",
+     "where": "district",
+     "source": "https://www.villagecharteracademy.com/apps/staff/departmental.jsp",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601737",
+   "name": "Bella Mente Montessori Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bellamentecharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601738",
+   "name": "REACH Leadership STEAM Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.reachroyals.org/",
+    "https://www.reachroyals.org/departments/administration/index",
+    "https://www.reachroyals.org/departments/after-school-program/index",
+    "https://www.reachroyals.org/departments/attendance/index",
+    "https://www.reachroyals.org/departments/discipline/index"
+   ],
+   "people": [
+    {
+     "name": "Demi Cooks",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.reachroyals.org/departments/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachael Staylor",
+     "title": "Enrollment & Special Programs Director",
+     "where": "district",
+     "source": "https://www.reachroyals.org/departments/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Katherine Wicks",
+     "title": "Intervention Coordinator",
+     "where": "district",
+     "source": "https://www.reachroyals.org/departments/administration/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Judi Lynn Jenkins",
+     "title": "Restorative Practices Coordinator & Leadership Coach",
+     "where": "district",
+     "source": "https://www.reachroyals.org/departments/administration/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601740",
+   "name": "South Sutter Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.southsuttercs.org/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "0601742",
+   "name": "Ararat Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://araratcharterschool.com/",
+    "https://araratcharterschool.com/about/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601743",
+   "name": "Sky Mountain Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.skymountaincs.org/\", waiting until \"domcontentl"
   }
  ]
 }

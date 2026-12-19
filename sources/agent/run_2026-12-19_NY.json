@@ -6398,6 +6398,260 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3680971",
+   "name": "STATEN ISLAND HEBREW PUBLIC CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://hebrewpublic.org/schools/staten-island/",
+    "https://hebrewpublic.org/program/curriculum/",
+    "https://hebrewpublic.org/schools/staten-island/"
+   ],
+   "people": [
+    {
+     "name": "Randi Schafer",
+     "title": "DIRECTOR OF ACADEMICS AND ASSESSMENT",
+     "where": "Staten Island Hebrew Public Charter School",
+     "source": "https://hebrewpublic.org/schools/staten-island/",
+     "confidence": "high"
+    },
+    {
+     "name": "Theresa Peterford",
+     "title": "DIRECTOR OF SPECIAL POPULATIONS",
+     "where": "Staten Island Hebrew Public Charter School",
+     "source": "https://hebrewpublic.org/schools/staten-island/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joanna Beck",
+     "title": "DIRECTOR OF OPERATIONS AND STUDENT SUPPORT",
+     "where": "Staten Island Hebrew Public Charter School",
+     "source": "https://hebrewpublic.org/schools/staten-island/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680972",
+   "name": "DESTINE PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://destineprepcharterschool.org/",
+    "https://destineprepcharterschool.org/leadershipteam",
+    "https://destineprepcharterschool.org/ourteam"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680973",
+   "name": "ACADEMY CHARTER SCHOOL 2 (THE)",
+   "status": "none_listed",
+   "pages": [
+    "https://wyandanch.academycharterschool.org/",
+    "https://wyandanch.academycharterschool.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680974",
+   "name": "INTELLECTUS PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.intellectusprep.org/",
+    "https://www.intellectusprep.org/our-team-1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680975",
+   "name": "BRICK BUFFALO ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brickbuffalo.org/",
+    "https://www.brickbuffalo.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680976",
+   "name": "INNOVA GIRLS ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.innovagirlsacademy.org/",
+    "https://www.innovagirlsacademy.org/leadership-bios"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680981",
+   "name": "SOUTH SHORE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southshorecharterschool.org/",
+    "https://www.southshorecharterschool.org/about/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680982",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-NYC 12",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680983",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-NYC 7",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680984",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-NYC 5",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680985",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-NYC 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680987",
+   "name": "BROOKLYN ASCEND CHARTER SCHOOL 6",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ascendlearning.org/",
+    "https://www.ascendlearning.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680989",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-NYC 14",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680991",
+   "name": "HAVEN CHARTER HIGH SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://havencharterhighschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'havencharterhighschool.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "3604590",
+   "name": "BERKSHIRE UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.togetherforyouth.org/",
+    "https://www.togetherforyouth.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3615330",
+   "name": "INLET COMMON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://inletcommonschool.wordpress.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3620520",
+   "name": "NEW SUFFOLK COMMON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newsuffolkschool.com/",
+    "https://www.newsuffolkschool.com/faqs-1",
+    "https://www.newsuffolkschool.com/non-instructional-district"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3623130",
+   "name": "PISECO COMMON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pisecoschool.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3623280",
+   "name": "PLATTSBURGH CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plattscsd.org/",
+    "https://www.plattscsd.org/district-leadership-administration",
+    "https://www.plattscsd.org/257308_3",
+    "https://www.plattscsd.org/curriculum-and-instruction",
+    "https://www.plattscsd.org/curriculum-and-instruction-home"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
