@@ -1,7 +1,7 @@
-# Changes in this export (2026-12-19 21:04)
+# Changes in this export (2026-12-19 21:11)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| CA | 12256 | 12272 | +16 | -0 | 0 |
+| CA | 12272 | 12297 | +25 | -0 | 0 |
