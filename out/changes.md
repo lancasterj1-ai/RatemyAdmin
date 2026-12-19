@@ -1,9 +1,9 @@
-# Changes in this export (2026-12-19 19:26)
+# Changes in this export (2026-12-19 19:46)
 
 ## By state
 
 | State | Before | After | Added | Removed | Superintendents changed |
 |---|---|---|---|---|---|
-| CA | 12150 | 12155 | +5 | -0 | 0 |
-| NY | 8545 | 8558 | +13 | -0 | 0 |
-| TX | 33374 | 33383 | +10 | -1 | 0 |
+| CA | 12155 | 12165 | +10 | -0 | 0 |
+| NY | 8558 | 8592 | +34 | -0 | 0 |
+| TX | 33383 | 33386 | +6 | -3 | 0 |

@@ -8892,6 +8892,336 @@
    ],
    "people": [],
    "note": "title: '403 Forbidden'; text: '403 Forbidden Access to this resource on the server is denied!'"
+  },
+  {
+   "id": "0601876",
+   "name": "Altus Schools Charter School of San Diego District",
+   "status": "thin_page",
+   "pages": [
+    "https://altuscssd.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'altuscssd.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0601877",
+   "name": "Sequoia Career Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.caredwoods.org/",
+    "http://caredwoods.org/District/Department/2-Accelerated-Achievement-Academy",
+    "http://caredwoods.org/District/Department/3-Redwood-Academy-of-Ukiah",
+    "https://caredwoods.org/District/Department/1-Board-of-Directors/2231-2026-27.html",
+    "https://caredwoods.org/District/Department/2-Accelerated-Achievement-Academy"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601878",
+   "name": "High Tech Middle Media Arts District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601880",
+   "name": "American Indian Public Charter School II District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aimsk12.org/",
+    "https://www.aimsk12.org/our-leadership",
+    "https://www.aimsk12.org/special-education-sped-2",
+    "https://www.aimsk12.org/424094_2",
+    "https://www.aimsk12.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601881",
+   "name": "ICEF View Park Preparatory Elementary District",
+   "status": "found",
+   "pages": [
+    "https://www.icefps.org/",
+    "https://www.icefps.org/curriculum.html",
+    "https://www.icefps.org/senior-leadership.html",
+    "https://www.icefps.org/specialeducation.html"
+   ],
+   "people": [
+    {
+     "name": "Dr. Taylor Moore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.icefps.org/specialeducation.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601882",
+   "name": "Fuente Nueva Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.humboldt.k12.ca.us/fuentenueva/\", waiting until"
+  },
+  {
+   "id": "0601883",
+   "name": "KIPP Endeavor College Preparatory Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/endeavor",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601884",
+   "name": "California Virtual Academy at Kings District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601885",
+   "name": "Magnolia Science Academy 5 District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601886",
+   "name": "Learning Without Limits District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.efcps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.efcps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0601887",
+   "name": "Nea Community Learning Center District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clcschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clcschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0601888",
+   "name": "Discovery Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.tracylc.net/",
+    "https://www.tracylc.net/60735_1",
+    "https://www.tracylc.net/specialeducation",
+    "https://tracylc.net/contactus",
+    "https://tracylc.net/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Renu Singh",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tracylc.net/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601889",
+   "name": "Stella Middle Charter Academy District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.brightstarschools.org/smca\", waiting until \"dom"
+  },
+  {
+   "id": "0601890",
+   "name": "Alexander Valley Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://alexandervalleyusd.org/",
+    "https://alexandervalleyusd.org/about-us/contactus/",
+    "https://alexandervalleyusd.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601891",
+   "name": "High Tech High International District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601892",
+   "name": "Leadership Public Schools: Richmond District",
+   "status": "found",
+   "pages": [
+    "https://leadps.org/",
+    "https://leadps.org/",
+    "https://leadps.org/contact-us/",
+    "https://leadps.org/join-our-team/",
+    "https://leadps.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Chris Harrell",
+     "title": "Director of Student Services & Facilities",
+     "where": "district",
+     "source": "https://leadps.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "ADAM WHITE",
+     "title": "SENIOR DIRECTOR OF CURRICULUM, INSTRUCTION, AND STUDENT ACHIEVEMENT",
+     "where": "district",
+     "source": "https://leadps.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "CHRISTOPHER HARRELL",
+     "title": "DIRECTOR OF STUDENT SERVICES, FACILITIES & TITLE IX OFFICER",
+     "where": "district",
+     "source": "https://leadps.org/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601894",
+   "name": "Santiago Charter Middle District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.santiagocharterms.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.santiagocharterms.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "0601895",
+   "name": "Forest Ranch Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.forestranchcharter.org/",
+    "https://www.forestranchcharter.org/special-education.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601896",
+   "name": "Albert Einstein Academies District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aeacs.org/",
+    "https://www.aeacs.org/",
+    "https://www.aeacs.org/international-baccalaureate",
+    "https://www.aeacs.org/international-baccalaureate-curriculum",
+    "https://www.aeacs.org/monthly-leadership-message"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601897",
+   "name": "Scale Leadership Academy - East District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.scaleacademy.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -6180,6 +6180,78 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601876",
+"name": "Altus Schools Charter School of San Diego District",
+"web": "http://charterschool-sandiego.net/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601878",
+"name": "High Tech Middle Media Arts District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601886",
+"name": "Learning Without Limits District",
+"web": "http://www.efcps.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601887",
+"name": "Nea Community Learning Center District",
+"web": "http://www.clcschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601891",
+"name": "High Tech High International District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601894",
+"name": "Santiago Charter Middle District",
+"web": "http://www.santiagocharterms.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

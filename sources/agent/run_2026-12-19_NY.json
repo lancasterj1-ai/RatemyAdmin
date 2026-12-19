@@ -9598,6 +9598,955 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3680988",
+   "name": "CENTRAL QUEENS ACADEMY CHARTER SCHOOL II",
+   "status": "none_listed",
+   "pages": [
+    "https://www.centralqueensacademy.org/",
+    "https://www.centralqueensacademy.org/cqateam"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3627210",
+   "name": "SOUTH COLONIE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.southcolonieschools.org/",
+    "https://www.southcolonieschools.org/leadership",
+    "https://www.southcolonieschools.org/curriculumguide",
+    "https://www.southcolonieschools.org/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Michael Marohn",
+     "title": "Director of Special Education and Student Support Services",
+     "where": "district",
+     "source": "https://www.southcolonieschools.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Heather Kurto",
+     "title": "Special Education Supervisor, 5-8",
+     "where": "district",
+     "source": "https://www.southcolonieschools.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Willman",
+     "title": "Special Education Supervisor, PreK-4",
+     "where": "district",
+     "source": "https://www.southcolonieschools.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Scalzo",
+     "title": "Special Education Supervisor, 5-12",
+     "where": "district",
+     "source": "https://www.southcolonieschools.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "William Boardman",
+     "title": "Supervisor of Special Programs, 9-12",
+     "where": "district",
+     "source": "https://www.southcolonieschools.org/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3617730",
+   "name": "LONG BEACH CITY SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lbeach.org/",
+    "https://www.lbeach.org/central-administration-2",
+    "https://www.lbeach.org/212205_3",
+    "https://www.lbeach.org/355513_2",
+    "https://www.lbeach.org/central-administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3600959",
+   "name": "NYC CHARTER HS - AECI",
+   "status": "found",
+   "pages": [
+    "https://aecischools.org/aeci1/",
+    "https://aecischools.org/aeci1/contact-a-staff-member-list/",
+    "https://aecischools.org/aeci1/about/"
+   ],
+   "people": [
+    {
+     "name": "Che'Shana Reed",
+     "title": "DIRECTOR OF STUDENT SUPPORT SERVICES",
+     "where": "AECI 1",
+     "source": "https://aecischools.org/aeci1/contact-a-staff-member-list/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Bravo",
+     "title": "SPECIAL EDUCATION COORDINATOR",
+     "where": "AECI 1",
+     "source": "https://aecischools.org/aeci1/contact-a-staff-member-list/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Napolitano",
+     "title": "ATHLETICS DIRECTOR, TEACHER OF PHYS ED",
+     "where": "AECI 1",
+     "source": "https://aecischools.org/aeci1/contact-a-staff-member-list/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kenny Jean",
+     "title": "POST-SECONDARY COUNSELOR AND THEME PARTNERSHIP COORDINATOR",
+     "where": "AECI 1",
+     "source": "https://aecischools.org/aeci1/contact-a-staff-member-list/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601182",
+   "name": "URBAN ASSEMBLY CHARTER SCHOOL FOR COMPUTER SCIENCE",
+   "status": "found",
+   "pages": [
+    "https://www.compscihigh.org/",
+    "https://www.compscihigh.org/our-team",
+    "https://www.compscihigh.org/contact-us",
+    "https://www.compscihigh.org/join-our-team"
+   ],
+   "people": [
+    {
+     "name": "Iris Alder",
+     "title": "Director of Middle School Design",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Andrew Meyers",
+     "title": "Director of College Access",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Quianna McNair",
+     "title": "Director of Work Based Learning",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Madelyne Estevez",
+     "title": "Director of Social Work",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Logan Brooks",
+     "title": "Director of Academic Support",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Angel Ayala",
+     "title": "Athletics Director/Phys. Ed Teacher",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Mikala Sakai",
+     "title": "Art Department Director/Dance Teacher",
+     "where": "district",
+     "source": "https://www.compscihigh.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3621210",
+   "name": "NORTH SYRACUSE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.nscsd.org/",
+    "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+    "https://www.nscsd.org/contact",
+    "https://www.nscsd.org/",
+    "https://www.nscsd.org/districtpage.cfm?pageid=4991"
+   ],
+   "people": [
+    {
+     "name": "Timothy Bednarski",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Clark",
+     "title": "Director of Instructional Technology",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jennifer DiBianco",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Sean Fahey",
+     "title": "Director of Data, Accountability and School Improvement",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Sara Kees",
+     "title": "Director of Special Education (Grades 5-12)",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Daryle Redmond",
+     "title": "Director of Fine Arts, Co-Curricular & World Languages",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Catie Reeve",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Nickolas Scholz",
+     "title": "Director of STEM",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Stanton",
+     "title": "Director of Pupil Personnel",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Sullivan",
+     "title": "Director of Secondary Education",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Amanda McKenna Viel",
+     "title": "Director of ELA and Elementary Education",
+     "where": "district",
+     "source": "https://www.nscsd.org/districtpage.cfm?pageid=3408",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3617380",
+   "name": "LINDENHURST UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lindenhurstschools.org/",
+    "https://www.lindenhurstschools.org/33800_3",
+    "https://www.lindenhurstschools.org/33845_3",
+    "https://www.lindenhurstschools.org/13562_1",
+    "https://www.lindenhurstschools.org/293330_2"
+   ],
+   "people": [
+    {
+     "name": "Irene DeNisco",
+     "title": "Director of Special Education and Pupil Personnel Services, District McKinney-Vento Liaison and Foster Care Contact",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jennifer Wesolowski",
+     "title": "Director of AIS, 504 Services K-12 and UPK",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren DiBernardo",
+     "title": "Coordinator of Elementary Special Education",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Courtney Whalley",
+     "title": "Coordinator of Secondary Special Education",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Trecia Wong",
+     "title": "Director of Adult/Continuing Education",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Trecia Wong",
+     "title": "Coordinator of Mathematics",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Lombardo, Ed.D.",
+     "title": "Director of Fine and Performing Arts",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony V. Amesti",
+     "title": "Director of Health, Physical Education & Athletics",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer L. Freedman",
+     "title": "Director of Instructional Technology & Innovation",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Schilling",
+     "title": "Director of World Languages, ENL & Bilingual Education",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas P. Scarola",
+     "title": "Coordinator of CTE",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Richard McAllister",
+     "title": "Coordinator of English Language Arts",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Joseph Crifo",
+     "title": "Coordinator of Science",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Stephen Posselt",
+     "title": "Coordinator of Social Studies",
+     "where": "district",
+     "source": "https://www.lindenhurstschools.org/33800_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3627300",
+   "name": "SOUTH HUNTINGTON UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.shufsd.org/",
+    "https://www.shufsd.org/71118_2",
+    "https://www.shufsd.org/210808_3",
+    "https://www.shufsd.org/21345_1",
+    "https://www.shufsd.org/355214_2"
+   ],
+   "people": [
+    {
+     "name": "Dr. Christine Voll",
+     "title": "Supervisor of Student Services and Wellness",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Marlee Rice",
+     "title": "Supervisor of Educational Technology",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Scott Muller",
+     "title": "Supervisor of Science, Engineering & Research",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Anthony Allison",
+     "title": "Supervisor Math & Career & Technical Education",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Melba Martinez",
+     "title": "Supervisor of ENL, Dual Language, and World Languages",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. David Barth",
+     "title": "Supervisor of Physical Education, Health, Athletics, & Recreation",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Matthew Hoffman",
+     "title": "Supervisor of Fine and Performing Arts",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Corey Blair",
+     "title": "Supervisor of Guidance, K-12",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jamie Marrone, RN",
+     "title": "Coordinator, School Nurses",
+     "where": "district",
+     "source": "https://www.shufsd.org/71118_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3610980",
+   "name": "FARMINGDALE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.farmingdaleschools.org/",
+    "https://www.farmingdaleschools.org/staff-directory",
+    "https://www.farmingdaleschools.org/221904_3",
+    "https://www.farmingdaleschools.org/389293_2",
+    "https://www.farmingdaleschools.org/administrative-offices"
+   ],
+   "people": [
+    {
+     "name": "Dr. Joshua Anisansel",
+     "title": "Secondary Director of ELA 6-12 ENL K-12",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Marisa Bel, Ph.d.",
+     "title": "Director of Integrated Academic and Technical Studies",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Yuvelin Baltar",
+     "title": "Chair Middle School Special Education, Psychologists, and Speech 6-8",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Black",
+     "title": "Director of Social Studies K-12",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Black",
+     "title": "Director of Library K-12",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Donald Cassidy",
+     "title": "Director of Special Education Pupil Personnel Services Psychology Speech",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kristen Cummings",
+     "title": "Director of Science K-12 Health K-12",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Virginia Dalton",
+     "title": "Director of Instructional Technology and MTSS",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Gina Callesano",
+     "title": "Chairperson for Preschool and Primary Special Education",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Norton",
+     "title": "Special Education Chair High School",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Donald Herr",
+     "title": "Director of Physical Education K-12 / Athletics",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "William Marzillier",
+     "title": "Director of Teachers' Center",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Moreno",
+     "title": "Assistant Director Teachers' Center",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Marissa Sciremammano",
+     "title": "Director of Mathematics K-12",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Warnokowski",
+     "title": "Director of Fine and Performing Arts K-12",
+     "where": "district",
+     "source": "https://www.farmingdaleschools.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629850",
+   "name": "WANTAGH UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.wantaghschools.org/",
+    "https://www.wantaghschools.org/32468_2",
+    "https://www.wantaghschools.org/22713_3",
+    "https://www.wantaghschools.org/22712_3"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Carol Ann Winans",
+     "title": "Executive Director of Curriculum and Instruction K-12",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Kelly Jones",
+     "title": "Director of Fine & Performing Arts / Family & Consumer Science",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Christopher Nyberg",
+     "title": "Director of Guidance",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Julie Rosslee",
+     "title": "Director of Humanities",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jennifer Keane",
+     "title": "Director of Physical Education, Health, Athletics & Drivers Education",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Christine Gill",
+     "title": "Director of STEM 6-12 & Business Education",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Tracy Pignetti",
+     "title": "Elementary Supervisor for Humanities K-5",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Maura Lachance",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jessica Ryan",
+     "title": "Elementary Supervisor for STEM K-5",
+     "where": "district",
+     "source": "https://www.wantaghschools.org/32468_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.wantaghschools.org/182328_3: Error; "
+  },
+  {
+   "id": "3620700",
+   "name": "NEWBURGH CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.newburghschools.org/",
+    "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+    "https://www.newburghschools.org/page.php?page=35",
+    "https://www.newburghschools.org/",
+    "https://www.newburghschools.org/news.php?storynum=7502"
+   ],
+   "people": [
+    {
+     "name": "Ms. Julie Chambers",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jeanine Hall",
+     "title": "Director of STEM",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Chastity Martinez-Morales",
+     "title": "Director, Language Acquisition",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Gerald Ortiz",
+     "title": "Supervisor of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Mariya Pushkantser",
+     "title": "Director of Middle Level Education",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms Karen Riche",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Carolyne St.Louis",
+     "title": "Director of Humanities",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Denise Blair",
+     "title": "Supervisor of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Sherida Moore",
+     "title": "Director of Exceptional Learners",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Goncalo Pinheiro",
+     "title": "Teacher Center Coordinator",
+     "where": "district",
+     "source": "https://www.newburghschools.org/staffdirectory.php?Location=DIST",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3612330",
+   "name": "GOSHEN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.goshenschoolsny.org/",
+    "https://www.goshenschoolsny.org/contact-ghs-departments",
+    "https://www.goshenschoolsny.org/central-administration",
+    "https://www.goshenschoolsny.org/cjh-department-contact-information",
+    "https://www.goshenschoolsny.org/contact-gis-departments"
+   ],
+   "people": [
+    {
+     "name": "Dr. Gregory Voloshin",
+     "title": "Interim Athletic Director",
+     "where": "Goshen High School",
+     "source": "https://www.goshenschoolsny.org/contact-ghs-departments",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3604710",
+   "name": "BETHLEHEM CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bethlehemschools.org/",
+    "https://www.bethlehemschools.org/contact-us/",
+    "https://www.bethlehemschools.org/departments-services/sess/",
+    "https://www.bethlehemschools.org/departments-services/athletics/",
+    "https://www.bethlehemschools.org/departments-services/"
+   ],
+   "people": [
+    {
+     "name": "Laura Rosa",
+     "title": "Interim Director of Special Education",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Santandera",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melanie A. Painter",
+     "title": "Art Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Hash",
+     "title": "English Language Arts (ELA) Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "William Clairmont",
+     "title": "Mathematics Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Jantson",
+     "title": "Music Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Gonyea",
+     "title": "Science Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "James Smith",
+     "title": "Social Studies Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kurt Hassenpflug",
+     "title": "World Languages Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Denis",
+     "title": "K-12 Health Services Supervisor",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Laura Rosa",
+     "title": "Interim Director of Special Education",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/departments-services/sess/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Laster",
+     "title": "Interim Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/departments-services/sess/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Connor",
+     "title": "Director of Counseling",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/departments-services/sess/",
+     "confidence": "high"
+    },
+    {
+     "name": "Allan Gadsden",
+     "title": "Coordinator for Inclusive Practices",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/departments-services/sess/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Szpila",
+     "title": "Director of MTSS and UPK",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/departments-services/sess/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Santandera",
+     "title": "Director of Athletics and Wellness",
+     "where": "district",
+     "source": "https://www.bethlehemschools.org/departments-services/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3607470",
+   "name": "CHITTENANGO CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.chittenangoschools.org/",
+    "https://www.chittenangoschools.org/teacherpage.cfm?teacher=3440",
+    "https://www.chittenangoschools.org/",
+    "https://www.chittenangoschools.org/teacherpage.cfm?teacher=1260",
+    "https://www.chittenangoschools.org/teacherpage.cfm?teacher=1259"
+   ],
+   "people": [
+    {
+     "name": "Benjamin New",
+     "title": "Director of Special Education & Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.chittenangoschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "David Gryczka II",
+     "title": "Director of PE, Health and Athletics/Dean of Students",
+     "where": "district",
+     "source": "https://www.chittenangoschools.org/teacherpage.cfm?teacher=3440",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

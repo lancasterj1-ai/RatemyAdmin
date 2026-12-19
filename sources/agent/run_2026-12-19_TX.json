@@ -10405,6 +10405,422 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4846650",
+   "name": "YORKTOWN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.yisd.org/en-US",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.yisd.org/en-US/pages/3d64b84b-ae37-46f7-8025-c5cb31d952bf"
+   ],
+   "people": [
+    {
+     "name": "Ashley Chandler",
+     "title": "Director of Federal, State, and Student Programs",
+     "where": "district",
+     "source": "https://www.yisd.org/en-US/pages/3d64b84b-ae37-46f7-8025-c5cb31d952bf",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Knostman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.yisd.org/en-US/pages/3d64b84b-ae37-46f7-8025-c5cb31d952bf",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800066",
+   "name": "TEXAS EMPOWERMENT ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://texasempowerment.org/",
+    "https://texasempowerment.org/athletics/",
+    "https://texasempowerment.org/special-education-2/",
+    "https://texasempowerment.org/contact-us/",
+    "https://texasempowerment.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Charmin Woods",
+     "title": "ACE AfterSchool Program Coordinator",
+     "where": "district",
+     "source": "https://texasempowerment.org/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jasmine Samuels",
+     "title": "ACE AfterSchool Program Coordinator",
+     "where": "district",
+     "source": "https://texasempowerment.org/staff-directory/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800288",
+   "name": "CITYSCAPE SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.cityscapeschools.org/",
+    "https://www.cityscapeschools.org/about/leadershipteam/",
+    "https://www.cityscapeschools.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Nikki Cullors",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cityscapeschools.org/about/leadershipteam/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gabriela Camacho",
+     "title": "Executive Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.cityscapeschools.org/about/leadershipteam/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801460",
+   "name": "ETOILE ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.etoileacademy.org/",
+    "https://www.etoileacademy.org/leadership",
+    "https://www.etoileacademy.org/social-work-and-counseling-1",
+    "https://www.etoileacademy.org/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807680",
+   "name": "ALBANY ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.albany.esc14.net/\nCall log:\nnavigating to \"http://www.albany."
+  },
+  {
+   "id": "4813980",
+   "name": "CHIRENO ISD",
+   "status": "found",
+   "pages": [
+    "https://www.chirenoisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.chirenoisd.org/page/curriculum",
+    "https://www.chirenoisd.org/page/health-services-department",
+    "https://www.chirenoisd.org/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Heather Hagle",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.chirenoisd.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Lacy Cain",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.chirenoisd.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4818330",
+   "name": "ELECTRA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.electraisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.electraisd.net/administration",
+    "https://www.electraisd.net/administrationforms",
+    "https://www.electraisd.net/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Joshua Ritchey",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.electraisd.net/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4822260",
+   "name": "HAMLIN COLLEGIATE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gohamlin.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4822770",
+   "name": "HAWKINS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hawkinsisd.org/",
+    "https://www.hawkinsisd.org/106366_3",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.hawkinsisd.org/168935_2",
+    "https://www.hawkinsisd.org/48978_1"
+   ],
+   "people": [
+    {
+     "name": "Bill Cowley",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hawkinsisd.org/106366_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4831970",
+   "name": "MUNDAY CISD",
+   "status": "found",
+   "pages": [
+    "https://www.mundaycisd.net/",
+    "https://www.mundaycisd.net/apps/staff/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.mundaycisd.net/apps/pages/index.jsp?uREC_ID=4381443&type=d&pREC_ID=2587418",
+    "https://www.mundaycisd.net/apps/pages/index.jsp?uREC_ID=4382436&type=d&pREC_ID=2588687"
+   ],
+   "people": [
+    {
+     "name": "Jeff Ward",
+     "title": "Athletic Director/Dean of Students",
+     "where": "district",
+     "source": "https://www.mundaycisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4834020",
+   "name": "PALACIOS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.palaciosisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4834770",
+   "name": "PETTUS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.pettusisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.pettusisd.org/221130_2",
+    "https://www.pettusisd.org/221146_2",
+    "https://www.pettusisd.org/64628_1"
+   ],
+   "people": [
+    {
+     "name": "Dan Garza",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.pettusisd.org/221130_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4836930",
+   "name": "RICARDO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ricardoisd.us/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.ricardoisd.us/326507_2",
+    "https://www.ricardoisd.us/departments",
+    "https://www.ricardoisd.us/district-leadership"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838910",
+   "name": "SAN ISIDRO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sanisidroisd.org/",
+    "https://www.sanisidroisd.org/vnews/display.v/StaffDirectory",
+    "https://www.sanisidroisd.org/vnews/display.v/SEC/District%20Services%7CSpecial%20Education",
+    "https://www.sanisidroisd.org/vnews/display.v/SEC/District%20Services%7CSpecial%20Education%3E%3EDocuments%20and%20Statements",
+    "https://www.sanisidroisd.org/vnews/display.v/ContactUs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4839210",
+   "name": "SANTA ANNA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.santaannaisd.net/",
+    "https://www.santaannaisd.net/athletics-2",
+    "https://www.santaannaisd.net/departments",
+    "https://www.santaannaisd.net/special-education",
+    "https://www.santaannaisd.net/texas-department-of-state-health-se"
+   ],
+   "people": [
+    {
+     "name": "Thomas McVey",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.santaannaisd.net/athletics-2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4839390",
+   "name": "SANTO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.santoisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4845450",
+   "name": "WHITE DEER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.whitedeerisd.net/",
+    "https://www.whitedeerisd.net/140713_2",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.whitedeerisd.net/140478_2",
+    "https://www.whitedeerisd.net/182807_2"
+   ],
+   "people": [
+    {
+     "name": "Laura Herchenrader",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.whitedeerisd.net/182807_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Coach Guerrero",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.whitedeerisd.net/140713_2",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4846590",
+   "name": "YANTIS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.yantisisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.yantisisd.net/article/2283513",
+    "https://www.yantisisd.net/page/special-education",
+    "https://www.yantisisd.net/o/yisd/page/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Anne-Michelle Penson",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.yantisisd.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800279",
+   "name": "CORPUS CHRISTI MONTESSORI SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.cc-montessori.com/",
+    "https://www.cc-montessori.com/staff"
+   ],
+   "people": [
+    {
+     "name": "Gail Thurman",
+     "title": "Curriculum Coordinator and Administrator",
+     "where": "district",
+     "source": "https://www.cc-montessori.com/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Terri Morris-Canales",
+     "title": "Coordinator of Support Services",
+     "where": "district",
+     "source": "https://www.cc-montessori.com/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800283",
+   "name": "THE RHODES SCHOOL FOR PERFORMING ARTS",
+   "status": "found",
+   "pages": [
+    "https://rhodesschool.org/",
+    "https://rhodesschool.org/curriculum-instruction/",
+    "https://rhodesschool.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Monet Calhoun",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://rhodesschool.org/curriculum-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Terrell Hutchinson-Smith",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://rhodesschool.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
