@@ -10092,6 +10092,372 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601970",
+   "name": "Taylion High Desert Academy/Adelanto District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.taylionhighdesert.com/\", waiting until \"domcont"
+  },
+  {
+   "id": "0601971",
+   "name": "Oakland Military Inst College Prep Acad DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oakmil.org/",
+    "https://www.oakmil.org/apps/departments/index.jsp?show=TDE",
+    "https://www.oakmil.org/apps/pages/index.jsp?uREC_ID=1681325&type=d&pREC_ID=1835583",
+    "https://www.oakmil.org/apps/pages/index.jsp?uREC_ID=527599&type=d&pREC_ID=staff",
+    "https://www.oakmil.org/apps/pages/index.jsp?uREC_ID=527836&type=d&pREC_ID=1699742"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601972",
+   "name": "Woodland Star Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://woodlandstarschool.org/",
+    "https://woodlandstarschool.org/curriculum/",
+    "https://woodlandstarschool.org/curriculum/alliance-for-public-waldorf-core-principles/",
+    "https://woodlandstarschool.org/curriculum/arts-integrated-curriculum/",
+    "https://woodlandstarschool.org/curriculum/kindergarten/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601973",
+   "name": "Da Vinci Design District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.davincischools.org/",
+    "https://www.davincischools.org/people/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601974",
+   "name": "Vox Collegiate of Los Angeles District",
+   "status": "found",
+   "pages": [
+    "https://voxcollegiate.org/",
+    "https://voxcollegiate.org/boardandleadership",
+    "https://voxcollegiate.org/special-education",
+    "https://voxcollegiate.org/contactus",
+    "https://voxcollegiate.org/join-our-team"
+   ],
+   "people": [
+    {
+     "name": "Dr. Joe Petty",
+     "title": "Managing Director of Special Education",
+     "where": "district",
+     "source": "https://voxcollegiate.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601975",
+   "name": "Clarksville Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.clarksvillecharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.clarksvillecharter.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0601976",
+   "name": "CA Montessori Project-Shingle Springs Campus DIST",
+   "status": "found",
+   "pages": [
+    "https://www.cacmp.org/",
+    "https://www.cacmp.org/cmp-leadership",
+    "https://www.cacmp.org/special-education",
+    "https://www.cacmp.org/324448_2"
+   ],
+   "people": [
+    {
+     "name": "Jeremy Akiyama",
+     "title": "Director of Assessment & Math",
+     "where": "district",
+     "source": "https://www.cacmp.org/cmp-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Melanie Brown",
+     "title": "Director of Montessori and English Language Arts",
+     "where": "district",
+     "source": "https://www.cacmp.org/cmp-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Katey Dodd",
+     "title": "Director of Montessori Implementation",
+     "where": "district",
+     "source": "https://www.cacmp.org/cmp-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Nelson",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cacmp.org/cmp-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph Yrigollen",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cacmp.org/cmp-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601977",
+   "name": "Knowledge Enlightens You (KEY) Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.keyacademycharter.org/",
+    "https://www.keyacademycharter.org/apps/pages/index.jsp?uREC_ID=288901&type=d&pREC_ID=664689",
+    "https://www.keyacademycharter.org/apps/pages/index.jsp?uREC_ID=269816&type=d",
+    "https://www.keyacademycharter.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601978",
+   "name": "Stone Bridge District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stonebridgeschool.org/",
+    "https://www.stonebridgeschool.org/",
+    "https://www.stonebridgeschool.org/curriculum/educational-program-overview",
+    "https://www.stonebridgeschool.org/curriculum/festivals-games-and-celebrations",
+    "https://www.stonebridgeschool.org/curriculum/grades-1-8"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601979",
+   "name": "Delta Elementary Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://deltacharter.org/",
+    "https://deltacharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601980",
+   "name": "Allensworth Elementary",
+   "status": "thin_page",
+   "pages": [
+    "https://www.tcoe.org/districts/allensworth.shtm"
+   ],
+   "people": [],
+   "note": "title: '404 - File or directory not found.'; text: 'Server Error 404 - File or directory not found. The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.'"
+  },
+  {
+   "id": "0601983",
+   "name": "Camino Polytechnic District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.charter.caminoschool.org/\nCall log:\nnavigating to \"http://www.charte"
+  },
+  {
+   "id": "0601986",
+   "name": "John Adams Academy - Lincoln District",
+   "status": "none_listed",
+   "pages": [
+    "http://lostredirect.dnsmadeeasy.com/lostredirect.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601988",
+   "name": "MAAC Community Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://maacproject.org/",
+    "https://maacproject.org/leadership-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601989",
+   "name": "All Tribes Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.alltribescharter.net/\nCall log:\nnavigating to \"http://www.alltribesc"
+  },
+  {
+   "id": "0601990",
+   "name": "California Virtual Academy @ San Joaquin District",
+   "status": "found",
+   "pages": [
+    "https://cava.k12.com/",
+    "https://cava.k12.com/academics/",
+    "https://cava.k12.com/counseling-center/special-programs/",
+    "https://cava.k12.com/about-our-school/meet-our-team/",
+    "https://cava.k12.com/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Katherine Laag",
+     "title": "Interim Director of Curriculum, Instruction & Student Support",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Krista Mount",
+     "title": "Director of Categorical Programs",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Victoria Nelson",
+     "title": "Director S.E.L., Prevention & Intervention",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Neuenschwander",
+     "title": "Director of Testing and Accountability",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Stephan",
+     "title": "Interim Director of Coaching & Professional Learning",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Suzanne Mc Carty",
+     "title": "Director of Elementary, Grades TK-2",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lara Titizian",
+     "title": "Director of Elementary, Grades 3-5",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Madonna Johnson",
+     "title": "Career & Technical Education (CTE) Program Coordinator",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Mortier",
+     "title": "Director of High School",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katherine O'Brien",
+     "title": "Counseling, College & Career Coordinator",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Deanna Vallerga",
+     "title": "Director of Middle School",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Cassandra Marietta",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brandy Scott",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://cava.k12.com/about-our-school/meet-our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601991",
+   "name": "Dimensions Collaborative District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dimensions.org/",
+    "https://www.dimensions.org/administrative-files",
+    "https://www.dimensions.org/home/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601992",
+   "name": "Leonardo da Vinci Health Sciences Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://davincicharter.org/",
+    "https://davincicharter.org/special-education-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601993",
+   "name": "Voices College-Bound Language Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://voicesacademies.org/",
+    "https://voicesacademies.org/leadership-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601995",
+   "name": "Redwood Preparatory Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://redwoodprep.org/",
+    "https://www.redwoodprep.org/school-staff"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

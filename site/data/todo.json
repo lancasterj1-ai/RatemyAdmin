@@ -6468,6 +6468,30 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601975",
+"name": "Clarksville Charter District",
+"web": "http://www.clarksvillecharter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601980",
+"name": "Allensworth Elementary",
+"web": "http://www.tcoe.org/districts/allensworth.shtm",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
