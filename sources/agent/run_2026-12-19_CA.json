@@ -8039,6 +8039,304 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601798",
+   "name": "Math and Science College Preparatory District",
+   "status": "found",
+   "pages": [
+    "https://www.mscollegeprep.org/",
+    "https://www.mscollegeprep.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "David Trujeque",
+     "title": "Site Director of Student Success & Athletic Director",
+     "where": "Math and Science College Preparatory",
+     "source": "https://www.mscollegeprep.org/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601799",
+   "name": "Ednovate - Brio College Prep District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ednovate.org/brio",
+    "https://www.ednovate.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601800",
+   "name": "High Tech Middle Chula Vista District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601801",
+   "name": "Aspire Langston Hughes Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://aspirepublicschools.org/langstonhughes"
+   ],
+   "people": [],
+   "note": "title: ''; text: '404 Not Found. We can not find the page you are looking for.'"
+  },
+  {
+   "id": "0601802",
+   "name": "California Virtual Academy San Mateo District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601803",
+   "name": "Valley Oak Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valleyoakcharter.org/",
+    "https://www.valleyoakcharter.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601804",
+   "name": "Extera Public District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.exteraschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601805",
+   "name": "California Virtual Academy @ San Diego District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601806",
+   "name": "iLEAD Online Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://ileadonline.org/",
+    "https://ileadonline.org/instructors/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601808",
+   "name": "High Tech Middle District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601809",
+   "name": "San Diego Cooperative Charter District",
+   "status": "found",
+   "pages": [
+    "https://lv.sdccs.org/",
+    "https://lv.sdccs.org/special-education/",
+    "https://lv.sdccs.org/meet-our-team/"
+   ],
+   "people": [
+    {
+     "name": "MS. AMY SPITLER",
+     "title": "Director of Special Programs",
+     "where": "San Diego Cooperative Charter School",
+     "source": "https://lv.sdccs.org/meet-our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601810",
+   "name": "California Virtual Academy at Sutter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601811",
+   "name": "Cottonwood Creek Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.cottonwoodcreekcharter.com/",
+    "https://www.cottonwoodcreekcharter.com/__catapult_pages/5c7b56ac-aeba-4cd0-b209-fb4f92cb1f28/Staff-Directory.html"
+   ],
+   "people": [
+    {
+     "name": "REGINATO, MICHELLE",
+     "title": "HOMESCHOOL COORDINATOR",
+     "where": "district",
+     "source": "https://www.cottonwoodcreekcharter.com/__catapult_pages/5c7b56ac-aeba-4cd0-b209-fb4f92cb1f28/Staff-Directory.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601814",
+   "name": "Barona Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.baronacharterschool.org/",
+    "https://www.baronacharterschool.org/198238_3",
+    "https://www.baronacharterschool.org/ca-special-education-resources",
+    "https://www.baronacharterschool.org/curriculum-and-instruction",
+    "https://www.baronacharterschool.org/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601815",
+   "name": "Leadership Public Schools - Hayward District",
+   "status": "found",
+   "pages": [
+    "https://leadps.org/hayward/",
+    "https://leadps.org/hayward/contact-us/",
+    "https://leadps.org/hayward/our-team/"
+   ],
+   "people": [
+    {
+     "name": "FADEE TILLMAN",
+     "title": "DEAN OF STUDENTS/ATHLETIC DIRECTOR",
+     "where": "LPS Hayward",
+     "source": "https://leadps.org/hayward/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "TAYLOR MOXON",
+     "title": "CAREER COMMUNITY LEADERSHIP COORDINATOR",
+     "where": "LPS Hayward",
+     "source": "https://leadps.org/hayward/our-team/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601817",
+   "name": "Harriet Tubman Village Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.tubmancharter.org/",
+    "https://www.tubmancharter.org/apps/pages/index.jsp?uREC_ID=4476524&type=d",
+    "https://www.tubmancharter.org/apps/contact/",
+    "https://www.tubmancharter.org/apps/staff",
+    "https://www.tubmancharter.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Natalia Carbot",
+     "title": "ELOP Coordinator",
+     "where": "district",
+     "source": "https://www.tubmancharter.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Hudgies",
+     "title": "ELOP Site Coordinator",
+     "where": "district",
+     "source": "https://www.tubmancharter.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Martinez",
+     "title": "Campus Supervision Assistant and Athletic Coordinator",
+     "where": "district",
+     "source": "https://www.tubmancharter.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Venessa Martinez",
+     "title": "Director of Operations and Expanded Learning Program",
+     "where": "district",
+     "source": "https://www.tubmancharter.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Laura Vivar",
+     "title": "Director of School Compliance, Assessment & Curriculum",
+     "where": "district",
+     "source": "https://www.tubmancharter.org/apps/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601818",
+   "name": "High Tech High North County District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601820",
+   "name": "Lemoore Online College Preparatory High District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.lemooreonline.org/"
+   ],
+   "people": [],
+   "note": "title: 'Congratulations, the site has been created!'; text: 'Site www.lemooreonline.org is ready to use Congratulations, your website is up and running! To put your site in this place, delete the index.html file in the si'"
+  },
+  {
+   "id": "0601821",
+   "name": "Aspire Antonio Maria Lugo Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601822",
+   "name": "Antioch Charter Academy II District",
+   "status": "none_listed",
+   "pages": [
+    "https://antiochcharteracademy.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

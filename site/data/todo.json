@@ -6024,6 +6024,66 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601800",
+"name": "High Tech Middle Chula Vista District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601801",
+"name": "Aspire Langston Hughes Academy District",
+"web": "http://www.aspirepublicschools.org/langstonhughes",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601808",
+"name": "High Tech Middle District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601818",
+"name": "High Tech High North County District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601820",
+"name": "Lemoore Online College Preparatory High District",
+"web": "http://www.lemooreonline.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

@@ -7715,6 +7715,630 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3628890",
+   "name": "TRI-VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.trivalleycsd.org/",
+    "https://www.trivalleycsd.org/athletics/",
+    "https://www.trivalleycsd.org/departments/",
+    "https://www.trivalleycsd.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Kevin Crudele",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.trivalleycsd.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3631950",
+   "name": "YORK CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.yorkcsd.org/",
+    "https://www.yorkcsd.org/athletics-home",
+    "https://www.yorkcsd.org/administration",
+    "https://www.yorkcsd.org/departments",
+    "https://www.yorkcsd.org/information-technology-department"
+   ],
+   "people": [
+    {
+     "name": "Kurt Schneider",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.yorkcsd.org/athletics-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600138",
+   "name": "HARLEM LINK CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.harlemlink.org/",
+    "https://www.harlemlink.org/about/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Jen Holliman",
+     "title": "Science Department Coordinator, PreK-2 Grade Science Teacher",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gene Tolan",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Aaliyah Jackson",
+     "title": "Start to Finish Program Coordinator",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marianne Van Auken",
+     "title": "Start to Finish Program Director",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tyson Gregg",
+     "title": "Director of Student & Family Affairs",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Karissa Prieto",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brent Smart",
+     "title": "Data and Assessment Coordinator",
+     "where": "district",
+     "source": "https://www.harlemlink.org/about/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600998",
+   "name": "SUMMIT ACADEMY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://summitacademycharterschool.org/",
+    "https://summitacademycharterschool.org/staff/",
+    "https://summitacademycharterschool.org/special-education/",
+    "https://summitacademycharterschool.org/"
+   ],
+   "people": [
+    {
+     "name": "Dytanya Mixson",
+     "title": "Director of Athletics Girls Basketball Coach",
+     "where": "district",
+     "source": "https://summitacademycharterschool.org/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Regina Sheeran",
+     "title": "College & Career Readiness Coordinator",
+     "where": "district",
+     "source": "https://summitacademycharterschool.org/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Cleveland",
+     "title": "High School Coordinator",
+     "where": "district",
+     "source": "https://summitacademycharterschool.org/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601080",
+   "name": "YOUNG WOMEN'S COLLEGE PREP CS",
+   "status": "found",
+   "pages": [
+    "https://youngwomenscollegeprep.org/",
+    "https://youngwomenscollegeprep.org/about-us/faculty-and-staff/",
+    "https://youngwomenscollegeprep.org/programs/curriculum-and-instruction/",
+    "https://youngwomenscollegeprep.org/programs/curriculum-and-instruction/course-catalog/",
+    "https://youngwomenscollegeprep.org/programs/curriculum-and-instruction/dual-enrollment/"
+   ],
+   "people": [
+    {
+     "name": "Jamie Hill-Dougherty",
+     "title": "DIRECTOR OF CURRICULUM, INSTRUCTION & ASSESSMENT",
+     "where": "district",
+     "source": "https://youngwomenscollegeprep.org/about-us/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Karla Hatley",
+     "title": "DIRECTOR OF STUDENT WELLNESS AND SUPPORT",
+     "where": "district",
+     "source": "https://youngwomenscollegeprep.org/about-us/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. La Toya Grady",
+     "title": "DIRECTOR OF STUDENT SERVICES",
+     "where": "district",
+     "source": "https://youngwomenscollegeprep.org/about-us/faculty-and-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jillian Jardas",
+     "title": "DIRECTOR OF ATHLETICS",
+     "where": "district",
+     "source": "https://youngwomenscollegeprep.org/about-us/faculty-and-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601093",
+   "name": "MATH ENGINEERING AND SCIENCE ACADEMY CHARTER HIGH SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.mesacharter.org/",
+    "https://www.mesacharter.org/about-mesa?department=Board+of+Trustees"
+   ],
+   "people": [
+    {
+     "name": "Yadira Martinez",
+     "title": "Career Connected Learning Coordinator & Attendance at Risk Specialist",
+     "where": "district",
+     "source": "https://www.mesacharter.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601128",
+   "name": "FINN ACADEMY: AN ELMIRA CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://finnacademy.com/",
+    "https://finnacademy.com/information-for-parents/teachers-staff-directory/",
+    "https://finnacademy.com/information-for-parents/curriculum/",
+    "https://finnacademy.com/contact-us/",
+    "https://finnacademy.com/teachers-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Deborah Breen",
+     "title": "Academic Director",
+     "where": "district",
+     "source": "https://finnacademy.com/teachers-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Debra Switzer",
+     "title": "At-Risk Coordinator",
+     "where": "district",
+     "source": "https://finnacademy.com/teachers-staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Dunlap",
+     "title": "Sixth Grade Lead Teacher/Tutoring and Enrichment Coordinator",
+     "where": "district",
+     "source": "https://finnacademy.com/teachers-staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kristie Swanson",
+     "title": "Experiential Learning Coordinator and Librarian",
+     "where": "district",
+     "source": "https://finnacademy.com/teachers-staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601133",
+   "name": "CHARTER HIGH SCHOOL FOR LAW AND SOCIAL JUSTICE",
+   "status": "found",
+   "pages": [
+    "https://www.lsjcs.org/",
+    "https://www.lsjcs.org/apps/staff/",
+    "https://www.lsjcs.org/apps/pages/index.jsp?uREC_ID=4461763&type=d&pREC_ID=2730296"
+   ],
+   "people": [
+    {
+     "name": "Allana Fraser",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://www.lsjcs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tashika Rawlins",
+     "title": "Director of Guidance & College Transition",
+     "where": "district",
+     "source": "https://www.lsjcs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Sharpe",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://www.lsjcs.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tristan Brown",
+     "title": "Manager Of Data, Information Systems & Testing",
+     "where": "district",
+     "source": "https://www.lsjcs.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601145",
+   "name": "MESA CHS EAST NEW YORK",
+   "status": "found",
+   "pages": [
+    "https://www.mesacharter.org/",
+    "https://www.mesacharter.org/about-mesa?department=Board+of+Trustees"
+   ],
+   "people": [
+    {
+     "name": "Yadira Martinez",
+     "title": "Career Connected Learning Coordinator & Attendance at Risk Specialist",
+     "where": "district",
+     "source": "https://www.mesacharter.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601162",
+   "name": "UNITED CHARTER HIGH SCHOOL FOR THE HUMANITIES IV",
+   "status": "found",
+   "pages": [
+    "https://unitedcharter.org/humiv-100-00-beach-channel-drive-queens-ny-11694/",
+    "https://unitedcharter.org/humiv-staff/",
+    "https://unitedcharter.org/hbcutour/legacy/",
+    "https://unitedcharter.org/about-us/uchs-staff/"
+   ],
+   "people": [
+    {
+     "name": "Lamar Pinkett",
+     "title": "Associate Director of Counseling",
+     "where": "HUM IV",
+     "source": "https://unitedcharter.org/humiv-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Angie Torres",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://unitedcharter.org/about-us/uchs-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3614310",
+   "name": "HEUVELTON CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.heuvelton.k12.ny.us/",
+    "https://www.heuvelton.k12.ny.us/apps/staff/",
+    "https://www.heuvelton.k12.ny.us/apps/pages/index.jsp?uREC_ID=4480541&type=d"
+   ],
+   "people": [
+    {
+     "name": "Lori Murray",
+     "title": "BOCES Supervisor",
+     "where": "district",
+     "source": "https://www.heuvelton.k12.ny.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3616960",
+   "name": "NORTH WARREN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.northwarrencsd.org/",
+    "https://www.northwarrencsd.org/apps/staff/",
+    "https://www.northwarrencsd.org/apps/pages/index.jsp?uREC_ID=4381809&type=d"
+   ],
+   "people": [
+    {
+     "name": "Adam Bombard",
+     "title": "Guidance Director, 7 - 12 Counselor",
+     "where": "district",
+     "source": "https://www.northwarrencsd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Gifford",
+     "title": "Special Education, Athletic Director",
+     "where": "district",
+     "source": "https://www.northwarrencsd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618990",
+   "name": "MENANDS UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.menands.org/",
+    "https://www.menands.org/contact-us/",
+    "https://www.menands.org/departments/"
+   ],
+   "people": [
+    {
+     "name": "Audrey Koslowski",
+     "title": "Coordinator of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.menands.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619530",
+   "name": "MINERVA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.minervasd.org/",
+    "https://www.minervasd.org/contactus",
+    "https://www.minervasd.org/",
+    "https://www.minervasd.org/specialeducationsecondary",
+    "https://www.minervasd.org/studentservices"
+   ],
+   "people": [
+    {
+     "name": "Eric McCauliffe",
+     "title": "Coordinator of Student Services & Dean of Students",
+     "where": "district",
+     "source": "https://www.minervasd.org/contactus",
+     "confidence": "high"
+    },
+    {
+     "name": "Lizbeth Ordway",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.minervasd.org/contactus",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3625410",
+   "name": "SAGAPONACK COMMON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://sagaponackschool.org/",
+    "https://sagaponackschool.org/mission-statement/",
+    "https://sagaponackschool.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680100",
+   "name": "ALBANY-SCHOHARIE-SCHENECTADY-SARATOGA BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.capitalregionboces.org/",
+    "https://www.capitalregionboces.org/contact-us/",
+    "https://www.capitalregionboces.org/about-us/meet-the-executive-leadership-team/",
+    "https://www.capitalregionboces.org/programs-services/",
+    "https://www.capitalregionboces.org/special-education-2/"
+   ],
+   "people": [
+    {
+     "name": "Kelly Masline",
+     "title": "Director of Educational Support Services",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Catie Magil",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Roys",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/special-education-2/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Palmer",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kate Lapham",
+     "title": "Supervisor of Adult Education and Programming",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mandy D'Andrea",
+     "title": "Coordinator of Workforce Development and Postsecondary Pathways",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/contact-us/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Louise Bigando",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.capitalregionboces.org/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680340",
+   "name": "FRANKLIN-ESSEX-HAMILTON BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.fehb.org/",
+    "https://www.fehb.org/about-feh-boces/careers/",
+    "https://www.fehb.org/new-vision-government-and-law-students-create-paver-map-and-directory-for-malones-veterans-memorial-park/",
+    "https://www.fehb.org/contact-feh-boces/",
+    "https://www.fehb.org/support-services/instructional-support/"
+   ],
+   "people": [
+    {
+     "name": "Darcy Rabideau",
+     "title": "Director of Instructional Support Services",
+     "where": "district",
+     "source": "https://www.fehb.org/support-services/instructional-support/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680940",
+   "name": "WASHINGTON-SARATOGA-WARREN-HAMILTON-ESSEX BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.wswheboces.org/",
+    "https://www.wswheboces.org/apps/news/article/2230647?categoryId=17065",
+    "https://www.wswheboces.org/apps/departments/index.jsp?show=ATH",
+    "https://www.wswheboces.org/apps/pages/index.jsp?uREC_ID=2040035&type=d"
+   ],
+   "people": [
+    {
+     "name": "Jared Davis",
+     "title": "Director of Career & Technical Education",
+     "where": "district",
+     "source": "https://www.wswheboces.org/apps/news/article/2230647?categoryId=17065",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandy Wagner",
+     "title": "Supervisor for Instructional & Network Technology",
+     "where": "district",
+     "source": "https://www.wswheboces.org/apps/news/article/2230647?categoryId=17065",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3609630",
+   "name": "EAST GREENBUSH CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://egcsd.org/",
+    "https://egcsd.org/contact-us/",
+    "https://egcsd.org/about-us/administration/",
+    "https://egcsd.org/academics/curriculum/",
+    "https://egcsd.org/academics/special-education"
+   ],
+   "people": [
+    {
+     "name": "Ryan Jones",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://egcsd.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Harris",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://egcsd.org/academics/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kara Herrington",
+     "title": "Assistant Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://egcsd.org/academics/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott LaGoy",
+     "title": "CSE/504 Coordinator (Grades 6-12)",
+     "where": "district",
+     "source": "https://egcsd.org/academics/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

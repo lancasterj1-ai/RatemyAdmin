@@ -9108,6 +9108,366 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4800062",
+   "name": "LEGACY TRADITIONAL SCHOOLS - TEXAS",
+   "status": "none_listed",
+   "pages": [
+    "https://legacytraditional.org/texas/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://legacytraditional.org/texas/",
+    "https://legacytraditional.org/texas/programs-and-curriculum/",
+    "https://legacytraditional.org/texas/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800073",
+   "name": "THE VARNETT PUBLIC SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.varnett.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800108",
+   "name": "ODYSSEY ACADEMY INC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.odyssey-academy.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.odyssey-academy.com/curriculum-assessments",
+    "https://www.odyssey-academy.com/leadership",
+    "https://www.odyssey-academy.com/special-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800246",
+   "name": "LIGHTHOUSE PUBLIC SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.lighthousesa.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.lighthousesa.org/apps/departments/index.jsp?show=MDE",
+    "https://www.lighthousesa.org/apps/pages/index.jsp?uREC_ID=1822314&type=d&pREC_ID=1981920",
+    "https://www.lighthousesa.org/apps/pages/index.jsp?uREC_ID=2013847&type=d&pREC_ID=2099410"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Angelica Adnan",
+     "title": "Section 504 Coordinator, Dyslexia Interventionist",
+     "where": "district",
+     "source": "https://www.lighthousesa.org/apps/pages/index.jsp?uREC_ID=1822314&type=d&pREC_ID=1981920",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Allyson Sanchez",
+     "title": "Nexus Site Coordinator",
+     "where": "district",
+     "source": "https://www.lighthousesa.org/apps/pages/index.jsp?uREC_ID=1822314&type=d&pREC_ID=1981920",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801416",
+   "name": "ARROW ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.arrowacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801427",
+   "name": "UT TYLER UNIVERSITY ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uttua.org/",
+    "https://www.uttua.org/departments/academics/",
+    "https://www.uttua.org/departments/academics/index.php",
+    "https://www.uttua.org/departments/food-service/",
+    "https://www.uttua.org/departments/health/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801439",
+   "name": "EL PASO LEADERSHIP ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://epla.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://epla.org/epla-faculty-and-staff-directory/",
+    "https://epla.org/special-programs/",
+    "https://epla.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4807980",
+   "name": "ALTO ISD",
+   "status": "found",
+   "pages": [
+    "https://www.alto.esc7.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.alto.esc7.net/o/aisd/page/curriculum-instruction",
+    "https://www.alto.esc7.net/page/curriculum-instruction",
+    "https://www.alto.esc7.net/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "LeAnn Jones",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.alto.esc7.net/page/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Donna Tugwell",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.alto.esc7.net/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808100",
+   "name": "ALVORD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.alvordisd.net/",
+    "https://www.alvordisd.net/administration",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.alvordisd.net/",
+    "https://www.alvordisd.net/police"
+   ],
+   "people": [
+    {
+     "name": "Jessica Bull",
+     "title": "Director of Special Programs and Instructional Services Assistant Superintendent",
+     "where": "district",
+     "source": "https://www.alvordisd.net/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4809540",
+   "name": "BARTLETT ISD",
+   "status": "found",
+   "pages": [
+    "https://bartlett.txed.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://bartlett.txed.net/apps/departments/index.jsp?show=ESD",
+    "https://bartlett.txed.net/apps/pages/index.jsp?uREC_ID=4436946&type=d&pREC_ID=2678345",
+    "https://bartlett.txed.net/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Sarah Perez",
+     "title": "ACE Director",
+     "where": "district",
+     "source": "https://bartlett.txed.net/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jared Cruddas",
+     "title": "Elementary PE / AD",
+     "where": "district",
+     "source": "https://bartlett.txed.net/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4810350",
+   "name": "BLAND ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blandisd.us/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.blandisd.us/14106_1",
+    "https://www.blandisd.us/15008_1",
+    "https://www.blandisd.us/34649_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4810590",
+   "name": "BLUE RIDGE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.brisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4810740",
+   "name": "BOLES ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bolesisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://bolesisd.com/administration",
+    "https://www.bolesisd.com/271696_2",
+    "https://www.bolesisd.com/administration"
+   ],
+   "people": [
+    {
+     "name": "Jeff Thomason",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.bolesisd.com/271696_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4810950",
+   "name": "BOVINA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bovinaisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4814760",
+   "name": "COMANCHE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.comancheisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.comancheisd.net/",
+    "https://www.comancheisd.net/page/Curriculum%20and%20Instruction",
+    "https://www.comancheisd.net/page/FoodServices"
+   ],
+   "people": [
+    {
+     "name": "Lindsey Hawvermale",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.comancheisd.net/page/Curriculum%20and%20Instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4814790",
+   "name": "COMFORT ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.comfort.txed.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.comfort.txed.net/13316_1",
+    "https://www.comfort.txed.net/33299_3",
+    "https://www.comfort.txed.net/33330_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815840",
+   "name": "CROSS ROADS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.crossroadsisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.crossroadsisd.org/110986_3",
+    "https://www.crossroadsisd.org/admin-support-directory",
+    "https://www.crossroadsisd.org/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819280",
+   "name": "FLATONIA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.flatoniaisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.flatoniaisd.net/299339_2",
+    "https://www.flatoniaisd.net/82342_1",
+    "https://www.flatoniaisd.net/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4819740",
+   "name": "FRANKLIN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.franklinisd.net/",
+    "https://www.franklinisd.net/230282_2",
+    "https://www.franklinisd.net/259272_2",
+    "https://www.franklinisd.net/259285_2",
+    "https://www.franklinisd.net/259287_2"
+   ],
+   "people": [
+    {
+     "name": "Susan Nelson",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.franklinisd.net/259285_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4819770",
+   "name": "FRANKSTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.frankstonisd.net/",
+    "https://www.frankstonisd.net/athletics",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.frankstonisd.net/",
+    "https://www.frankstonisd.net/curriculumandtesting"
+   ],
+   "people": [
+    {
+     "name": "Paul Gould",
+     "title": "District Athletic Director",
+     "where": "district",
+     "source": "https://www.frankstonisd.net/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
