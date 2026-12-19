@@ -6672,6 +6672,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602145",
+"name": "N.E.W. Academy Canoga Park District",
+"web": "http://newacademycanoga.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602165",
+"name": "Achieve Academy District",
+"web": "http://www.efcps.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602168",
+"name": "Coastal Grove Charter District",
+"web": "http://www.coastalgrove.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
