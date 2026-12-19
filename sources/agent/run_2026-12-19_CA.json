@@ -11385,6 +11385,400 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602043",
+   "name": "Ednovate - Legacy College Prep. District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ednovate.org/",
+    "https://www.ednovate.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602044",
+   "name": "Desert Trails Preparatory Academy District",
+   "status": "found",
+   "pages": [
+    "https://dtpacademy.com/",
+    "https://dtpacademy.com/contact-us/",
+    "https://dtpacademy.com/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Ms.Belsy Salguero",
+     "title": "Director of School Development & Curriculum",
+     "where": "district",
+     "source": "https://dtpacademy.com/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs.Grace Letner-Alfaro",
+     "title": "Director of Staff Development & Assessment",
+     "where": "district",
+     "source": "https://dtpacademy.com/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602045",
+   "name": "STEM Preparatory Elementary District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stemprepelementary.org/",
+    "https://www.stemprepelementary.org/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602046",
+   "name": "Aspire Berkley Maynard Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602047",
+   "name": "KIPP San Jose Collegiate District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-san-jose-collegiate/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602048",
+   "name": "Grace Hopper STEM Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.gracehopperstemacademy.org/",
+    "https://www.gracehopperstemacademy.org/administration",
+    "https://www.gracehopperstemacademy.org/specialeducation",
+    "https://www.gracehopperstemacademy.org/contact-us",
+    "https://www.gracehopperstemacademy.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Tamika Jones",
+     "title": "Director of Student Support Services",
+     "where": "Grace Hopper STEM Academy",
+     "source": "https://www.gracehopperstemacademy.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Martha Camacho Rodriguez",
+     "title": "EL Coordinator / Teacher",
+     "where": "Grace Hopper STEM Academy",
+     "source": "https://www.gracehopperstemacademy.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Iniguez, Fabian",
+     "title": "Science / PLTW Coordinator/Teacher",
+     "where": "Grace Hopper STEM Academy",
+     "source": "https://www.gracehopperstemacademy.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602049",
+   "name": "High Tech Elementary Mesa District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602050",
+   "name": "Citizens of the World Charter School Hollywood District",
+   "status": "thin_page",
+   "pages": [
+    "http://cwchollywood.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.65:1797714105.806"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'cwchollywood.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable c'"
+  },
+  {
+   "id": "0602051",
+   "name": "Samueli Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://samueliacademy.org/",
+    "https://samueliacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602052",
+   "name": "Animo Leadership High District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.greendot.org/leadership"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0602053",
+   "name": "Maria Montessori Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.mmcharter.org/",
+    "https://www.mmcharter.org/contact-us-staff-contacts"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Solinsky",
+     "title": "Intervention Teacher/Special Education Coordinator",
+     "where": "Maria Montessori Charter Academy",
+     "source": "https://www.mmcharter.org/contact-us-staff-contacts",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602054",
+   "name": "Thomas Edison Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.teca-sf.org/",
+    "https://www.teca-sf.org/apps/pages/index.jsp?uREC_ID=2208399&type=d",
+    "https://www.teca-sf.org/apps/pages/index.jsp?uREC_ID=2208565&type=d&pREC_ID=2194406",
+    "https://www.teca-sf.org/apps/pages/index.jsp?uREC_ID=2208805&type=d&pREC_ID=2194538"
+   ],
+   "people": [
+    {
+     "name": "Lupe Aguilera",
+     "title": "Coordinator Categorical/Specialized Programs, Student Assessment Data",
+     "where": "district",
+     "source": "https://www.teca-sf.org/apps/pages/index.jsp?uREC_ID=2208399&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Cara Sternberg",
+     "title": "TSA - Dual & EL Coordinator/RTI",
+     "where": "district",
+     "source": "https://www.teca-sf.org/apps/pages/index.jsp?uREC_ID=2208399&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Madison Bruno",
+     "title": "TSA -Instructional Support RtI Coordinator",
+     "where": "district",
+     "source": "https://www.teca-sf.org/apps/pages/index.jsp?uREC_ID=2208399&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602055",
+   "name": "Paragon Collegiate Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.paragoncollegiateacademy.com/",
+    "https://www.paragoncollegiateacademy.com/apps/pages/index.jsp?uREC_ID=3800362&type=d&pREC_ID=2460398",
+    "https://www.paragoncollegiateacademy.com/apps/staff",
+    "https://www.paragoncollegiateacademy.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Javier Lopez",
+     "title": "Principal, Foster Youth Liaison, ELPAC/CAASPP Coordinator, Athletic Director",
+     "where": "district",
+     "source": "https://www.paragoncollegiateacademy.com/apps/pages/index.jsp?uREC_ID=3800362&type=d&pREC_ID=2460398",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602056",
+   "name": "KIPP Philosophers Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/philosophers/index",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Lonneshia Burrell",
+     "title": "Director of KIPP Forward",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602057",
+   "name": "STREAM Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.streamcharterschool.org/",
+    "https://www.streamcharterschool.org/elementary-and-secondary-education-curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602058",
+   "name": "Union Street Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://unionstreetcharter.org/",
+    "https://unionstreetcharter.org/curriculum/",
+    "https://unionstreetcharter.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602059",
+   "name": "Aspire Rosa Parks Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602060",
+   "name": "iLEAD Lancaster Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://ileadlancaster.org/",
+    "https://ileadlancaster.org/contact-us/",
+    "https://ileadlancaster.org/team-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602061",
+   "name": "High Tech High Chula Vista District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602062",
+   "name": "Blue Ridge Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.theblueridgeacademy.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.theblueridgeacademy.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
   }
  ]
 }

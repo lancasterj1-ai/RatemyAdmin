@@ -6540,6 +6540,66 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602049",
+"name": "High Tech Elementary Mesa District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602050",
+"name": "Citizens of the World Charter School Hollywood District",
+"web": "http://cwchollywood.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602052",
+"name": "Animo Leadership High District",
+"web": "http://www.greendot.org/leadership",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602061",
+"name": "High Tech High Chula Vista District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602062",
+"name": "Blue Ridge Academy District",
+"web": "http://www.theblueridgeacademy.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
