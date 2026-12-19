@@ -9222,6 +9222,381 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601898",
+   "name": "Vaughn Next Century Learning Center District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at http://myvaughncharter.com/\nCall log:\nnavigating to \"http://myvaug"
+  },
+  {
+   "id": "0601899",
+   "name": "Animo Ralph Bunche Charter High District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/ralphbunche/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0601900",
+   "name": "Alliance Piera Barbaglia Shaheen HLT SRVs Acad DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://allianceshaheen.org/",
+    "https://allianceshaheen.org/special-education/",
+    "https://allianceshaheen.org/event-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601901",
+   "name": "East Palo Alto Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.epaahs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.epaahs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0601902",
+   "name": "El Camino Real Charter High District",
+   "status": "thin_page",
+   "pages": [
+    "https://ecrchs.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ecrchs.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ver'"
+  },
+  {
+   "id": "0601903",
+   "name": "Children's Community Charter District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.paradisecccs.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.135:1797709798.478"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'paradisecccs.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable c'"
+  },
+  {
+   "id": "0601904",
+   "name": "Larchmont Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.larchmontcharter.org/",
+    "https://www.larchmontcharter.org/leadership",
+    "https://www.larchmontcharter.org/studentsupportservices",
+    "https://www.larchmontcharter.org/studentsupportteam",
+    "https://www.larchmontcharter.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Edwin Co",
+     "title": "Director of Student Affairs",
+     "where": "LCHS - High School",
+     "source": "https://www.larchmontcharter.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Brent Neyer",
+     "title": "Professional Learning Coordinator",
+     "where": "district",
+     "source": "https://www.larchmontcharter.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Alissa Chariton",
+     "title": "Director of Alignment & Growth",
+     "where": "district",
+     "source": "https://www.larchmontcharter.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Charlie Seo",
+     "title": "Director of Alignment & Growth",
+     "where": "district",
+     "source": "https://www.larchmontcharter.org/leadership",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601905",
+   "name": "PUC Milagro Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.pucmilagro.org/",
+    "https://www.pucmilagro.org/apps/pages/index.jsp?uREC_ID=3801855&type=d&pREC_ID=2462080",
+    "https://www.pucmilagro.org/apps/pages/sped-inclusion",
+    "https://www.pucmilagro.org/apps/contact/",
+    "https://www.pucmilagro.org/apps/pages/index.jsp?uREC_ID=3798385&type=d&pREC_ID=2458150"
+   ],
+   "people": [
+    {
+     "name": "Martha Moran",
+     "title": "Instructional Leader",
+     "where": "PUC Milagro Charter School",
+     "source": "https://www.pucmilagro.org/apps/pages/index.jsp?uREC_ID=3798385&type=d&pREC_ID=2458150",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601906",
+   "name": "Escuela Popular Accelerated Family Learning District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.escuelapopular.org/\", waiting until \"domcontent"
+  },
+  {
+   "id": "0601907",
+   "name": "Downtown Value District",
+   "status": "found",
+   "pages": [
+    "https://dvs.valueschools.com/",
+    "https://dvs.valueschools.com/apps/pages/index.jsp?uREC_ID=1640244&type=d&pREC_ID=2107641",
+    "https://dvs.valueschools.com/apps/pages/index.jsp?uREC_ID=1645076&type=d&pREC_ID=1782848",
+    "https://dvs.valueschools.com/apps/pages/index.jsp?uREC_ID=1645076&type=d&pREC_ID=2077476",
+    "https://dvs.valueschools.com/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Rosemary Barrios",
+     "title": "After School All-Stars Program Coordinator",
+     "where": "district",
+     "source": "https://dvs.valueschools.com/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601909",
+   "name": "Northern United - Humboldt Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nucharters.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601912",
+   "name": "Summit Public School K2 District",
+   "status": "found",
+   "pages": [
+    "https://summitps.org/our-schools/summit-k2-el-cerrito-richmond/",
+    "https://summitps.org/our-schools/summit-k2-el-cerrito-richmond/summit-k2-curriculum/",
+    "https://summitps.org/who-we-are/summit-leadership/",
+    "https://summitps.org/join-our-team/",
+    "https://summitps.org/our-schools/summit-k2-el-cerrito-richmond/contact-summit-k2/"
+   ],
+   "people": [
+    {
+     "name": "Dina Le",
+     "title": "Director of Postsecondary Pathways",
+     "where": "district",
+     "source": "https://summitps.org/who-we-are/summit-leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601913",
+   "name": "Charter School of Morgan Hill District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.csmh.org/",
+    "https://www.csmh.org/core-curriculum",
+    "https://www.csmh.org/student-support-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601914",
+   "name": "California School of the Arts - San Gabriel Valley District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.sgv.csarts.net/\nCall log:\nnavigating to \"http://www.sgv.csart"
+  },
+  {
+   "id": "0601915",
+   "name": "Odyssey Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.odysseycharterschool.org/",
+    "https://www.odysseycharterschool.org/about-us/our-team",
+    "https://www.odysseycharterschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Sylvia Corona",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://www.odysseycharterschool.org/about-us/our-team",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Chasityflame Price",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.odysseycharterschool.org/about-us/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601916",
+   "name": "Willits Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://www.willitscharter.net/\nCall log:\nnavigating to \"http://www.willitschart"
+  },
+  {
+   "id": "0601917",
+   "name": "Our Community District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at http://ourcommunityschool.org/\nCall log:\nnavigating to \"http://our"
+  },
+  {
+   "id": "0601918",
+   "name": "ICEF Vista Middle Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.icefps.org/",
+    "https://www.icefps.org/curriculum.html",
+    "https://www.icefps.org/senior-leadership.html",
+    "https://www.icefps.org/specialeducation.html"
+   ],
+   "people": [
+    {
+     "name": "Dr. Taylor Moore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.icefps.org/specialeducation.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601919",
+   "name": "Ballington Acad for the Arts and Scis - San Bernardino DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ballingtonacademy.org/",
+    "https://www.ballingtonacademy.org/apps/pages/index.jsp?uREC_ID=4395222&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601920",
+   "name": "KIPP Corazon Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/corazon",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Lonneshia Burrell",
+     "title": "Director of KIPP Forward",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

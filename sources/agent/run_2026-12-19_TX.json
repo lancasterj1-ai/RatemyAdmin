@@ -10821,6 +10821,470 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4801394",
+   "name": "VISTA DEL FUTURO CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [
+    "http://www.burnhamwood.org/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; Error: Page.title: Execution context was destroyed, most likely because of a navigation"
+  },
+  {
+   "id": "4810860",
+   "name": "BORDEN COUNTY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bcisd.net/",
+    "https://www.bcisd.net/administration",
+    "https://www.bcisd.net/departments",
+    "https://www.bcisd.net/special-education"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Becky Nix",
+     "title": "Bi-County SSA Director",
+     "where": "district",
+     "source": "https://www.bcisd.net/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Kyle Kuehler",
+     "title": "Principal of Curriculum/Technology Director",
+     "where": "district",
+     "source": "https://www.bcisd.net/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4812870",
+   "name": "CARLISLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.carlisleisd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4826610",
+   "name": "LAMESA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lamesaisd.net/",
+    "https://www.lamesaisd.net/article/3172194",
+    "https://www.lamesaisd.net/page/parent-resources-for-special-education-students",
+    "https://www.lamesaisd.net/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Melissa Carpenter",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.lamesaisd.net/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4839900",
+   "name": "SHAMROCK ISD",
+   "status": "found",
+   "pages": [
+    "https://www.shamrockisd.net/",
+    "https://www.shamrockisd.net/13746_1",
+    "https://www.shamrockisd.net/13748_1",
+    "https://www.shamrockisd.net/47604_2"
+   ],
+   "people": [
+    {
+     "name": "Chelsey Robertson",
+     "title": "EPSSA Director",
+     "where": "district",
+     "source": "https://www.shamrockisd.net/47604_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Bella Rangel",
+     "title": "Special Education Coordinator/504 Coordinator/Certified Teacher/Provider of Dyslexia Instruction",
+     "where": "district",
+     "source": "https://www.shamrockisd.net/47604_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4842570",
+   "name": "TEXLINE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.texlineisd.net/",
+    "https://www.texlineisd.net/",
+    "https://www.texlineisd.net/specialservices",
+    "https://www.texlineisd.net/contact"
+   ],
+   "people": [
+    {
+     "name": "Reinda Alvarez",
+     "title": "Special Services Coordinator",
+     "where": "district",
+     "source": "https://www.texlineisd.net/specialservices",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4842840",
+   "name": "TIMPSON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.timpsonisd.com/",
+    "https://www.timpsonisd.com/administrative-staff",
+    "https://www.timpsonisd.com/child-nutrition-department-informat",
+    "https://www.timpsonisd.com/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Sherry Scruggs",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.timpsonisd.com/administrative-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaela Ward",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.timpsonisd.com/administrative-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4823430",
+   "name": "HONDO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hondoisd.net/",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3758434&type=d",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3759162&type=d",
+    "https://www.hondoisd.net/apps/pages/index.jsp?uREC_ID=3759413&type=d&pREC_ID=2439729"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4824180",
+   "name": "INGLESIDE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.inglesideisd.org/",
+    "https://www.inglesideisd.org/page/directory"
+   ],
+   "people": [
+    {
+     "name": "Lorena Ceballos",
+     "title": "Chief Academic Officer of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.inglesideisd.org/page/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kenneth Dykes",
+     "title": "Chief Academic Officer of Student Services & Federal Programs",
+     "where": "district",
+     "source": "https://www.inglesideisd.org/page/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Yolanda Alvaro",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.inglesideisd.org/page/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Travis Chrisman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.inglesideisd.org/page/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4827390",
+   "name": "LIBERTY-EYLAU ISD",
+   "status": "found",
+   "pages": [
+    "https://www.leisd.net/",
+    "https://www.leisd.net/162058_3",
+    "https://www.leisd.net/162087_3",
+    "https://www.leisd.net/162102_3"
+   ],
+   "people": [
+    {
+     "name": "McGraw, Tamara",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.leisd.net/162087_3",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4830180",
+   "name": "MEMPHIS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.memphisisd.net/",
+    "https://www.qisd.net/district/district-directory",
+    "https://www.memphisisd.net/central-office",
+    "https://www.memphisisd.net/departments"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4835310",
+   "name": "PONDER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ponderisd.net/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4835570",
+   "name": "BUSHLAND ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bushlandisd.net/",
+    "https://www.bushlandisd.net/126053_2",
+    "https://www.bushlandisd.net/126054_2",
+    "https://www.bushlandisd.net/126056_2"
+   ],
+   "people": [
+    {
+     "name": "Kiersten Diamond",
+     "title": "COORDINATOR OF INSTRUCTIONAL TECHNOLOGY",
+     "where": "district",
+     "source": "https://www.bushlandisd.net/126054_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brandi Rankin",
+     "title": "504 AND TESTING COORDINATOR",
+     "where": "district",
+     "source": "https://www.bushlandisd.net/126054_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4835580",
+   "name": "POTTSBORO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pottsboroisd.org/",
+    "http://www.pottsboroisd.org/special-education",
+    "https://www.pottsboroisd.org/special-education",
+    "https://www.pottsboroisd.org/staff-directory"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4836390",
+   "name": "RALLS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.rallsisd.org/",
+    "https://www.rallsisd.org/apps/staff/",
+    "https://www.rallsisd.org/apps/pages/index.jsp?uREC_ID=216873&type=d&pREC_ID=538208",
+    "https://www.rallsisd.org/apps/directory/"
+   ],
+   "people": [
+    {
+     "name": "Amy Feaster",
+     "title": "SpEd Coordinator",
+     "where": "district",
+     "source": "https://www.rallsisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Avery Bryant",
+     "title": "Student Affairs Coordinator",
+     "where": "district",
+     "source": "https://www.rallsisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Prather",
+     "title": "Director of Teacher Development and Innovation",
+     "where": "district",
+     "source": "https://www.rallsisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Torres",
+     "title": "Athletic Director / Secondary Teacher",
+     "where": "district",
+     "source": "https://www.rallsisd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4837590",
+   "name": "ROCKDALE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rockdaleisd.net/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4839630",
+   "name": "SEALY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sealyisd.com/",
+    "https://www.sealyisd.com/departments/special_programs",
+    "https://www.sealyisd.com/about_us/administration",
+    "https://www.sealyisd.com/departments"
+   ],
+   "people": [
+    {
+     "name": "Mary Gajewski",
+     "title": "Executive Director of Special Programs",
+     "where": "district",
+     "source": "https://www.sealyisd.com/departments/special_programs",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4843920",
+   "name": "VAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.vanisd.org/",
+    "https://www.vanisd.org/article/3173607",
+    "https://www.vanisd.org/page/curriculum",
+    "https://www.vanisd.org/page/special-programs",
+    "https://www.vanisd.org/page/instructional-plans"
+   ],
+   "people": [
+    {
+     "name": "Karla Rainey",
+     "title": "Deputy Director of Curriculum, Instruction, and Assessment",
+     "where": "district",
+     "source": "https://www.vanisd.org/page/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelli Cassell",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.vanisd.org/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4845040",
+   "name": "WEST ISD",
+   "status": "found",
+   "pages": [
+    "https://www.westisd.net/",
+    "https://www.westisd.net/district-administration-and-departm",
+    "https://www.westisd.net/director-of-athletics",
+    "https://www.westisd.net/219383_2"
+   ],
+   "people": [
+    {
+     "name": "Steve Hale",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.westisd.net/district-administration-and-departm",
+     "confidence": "high"
+    },
+    {
+     "name": "Ria Michener",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.westisd.net/district-administration-and-departm",
+     "confidence": "high"
+    },
+    {
+     "name": "Jarra Exum",
+     "title": "Director of Teaching and Learning",
+     "where": "district",
+     "source": "https://www.westisd.net/district-administration-and-departm",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4845090",
+   "name": "WEST ORANGE-COVE CISD",
+   "status": "found",
+   "pages": [
+    "https://www.woccisd.net/",
+    "https://www.woccisd.net/page/administration",
+    "https://www.woccisd.net/page/curriculum",
+    "https://www.woccisd.net/page/police-department"
+   ],
+   "people": [
+    {
+     "name": "Dr. Betty Washington",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.woccisd.net/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Hiawatha Hickman, M. Ed",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.woccisd.net/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Vanessa Bennett",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.woccisd.net/page/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
   }
  ]
 }

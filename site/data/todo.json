@@ -6252,6 +6252,54 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601899",
+"name": "Animo Ralph Bunche Charter High District",
+"web": "http://ca.greendot.org/ralphbunche/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601901",
+"name": "East Palo Alto Academy District",
+"web": "http://www.epaahs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601902",
+"name": "El Camino Real Charter High District",
+"web": "http://ecrchs.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601903",
+"name": "Children's Community Charter District",
+"web": "http://www.paradisecccs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
