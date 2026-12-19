@@ -12245,6 +12245,338 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602090",
+   "name": "Learning by Design Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.learningbydesignschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Reconnect Your Domain | Wix.com'; text: \"Create a Website This domain isn't connected to a site If this domain is yours, head to the Domains page in your Wix dashboard. Dreaming of your own domain? Cla\""
+  },
+  {
+   "id": "0602092",
+   "name": "Alain Leroy Locke College Preparatory Academy District",
+   "status": "found",
+   "pages": [
+    "https://greendot.org/locke/",
+    "https://greendot.org/locke/contact-us/",
+    "https://greendot.org/locke/our-team/",
+    "https://greendot.org/locke/our-team/?section=staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Evelyn Alaniz",
+     "title": "ELD Program Coordinator",
+     "where": "Alain Leroy Locke College Preparatory Academy",
+     "source": "https://greendot.org/locke/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602093",
+   "name": "Bert Corona Charter District",
+   "status": "found",
+   "pages": [
+    "https://bccs.ypics.org/",
+    "https://bccs.ypics.org/apps/pages/index.jsp?uREC_ID=3393764&type=d&pREC_ID=2382530",
+    "https://bccs.ypics.org/apps/pages/index.jsp?uREC_ID=3393764&type=d&pREC_ID=2778183",
+    "https://bccs.ypics.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Tawanda Sanon",
+     "title": "Coordinator of Special Education",
+     "where": "Bert Corona Charter Middle School",
+     "source": "https://bccs.ypics.org/apps/pages/index.jsp?uREC_ID=3393764&type=d&pREC_ID=2778183",
+     "confidence": "high"
+    },
+    {
+     "name": "Mariana Myers",
+     "title": "Coordinator of Instruction",
+     "where": "Bert Corona Charter Middle School",
+     "source": "https://bccs.ypics.org/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph Arreola",
+     "title": "Coordinator of School Culture and Climate",
+     "where": "Bert Corona Charter Middle School",
+     "source": "https://bccs.ypics.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ryan Leticia Sepulveda",
+     "title": "Coordinator of Community Schools",
+     "where": "Bert Corona Charter Middle School",
+     "source": "https://bccs.ypics.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602094",
+   "name": "St. HOPE Public School 7 District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.ps7.org/\nCall log:\nnavigating to \"http://www.ps7.org/\", waiti"
+  },
+  {
+   "id": "0602095",
+   "name": "Aspire Summit Charter Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602096",
+   "name": "Animo Florence-Firestone Charter Middle District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/florence-firestone/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602097",
+   "name": "High Tech Elementary Chula Vista District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602098",
+   "name": "Literacy First Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lfcsinc.org/",
+    "https://www.lfcsinc.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602101",
+   "name": "Santa Rosa Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.sra.mn/",
+    "https://www.sra.mn/apps/departments/index.jsp?show=ESD",
+    "https://www.sra.mn/apps/pages/index.jsp?uREC_ID=2196642&type=d&pREC_ID=2252344",
+    "https://www.sra.mn/apps/pages/index.jsp?uREC_ID=2202007&type=d&pREC_ID=2192628",
+    "https://www.sra.mn/apps/pages/index.jsp?uREC_ID=2202818&type=d&pREC_ID=2192638"
+   ],
+   "people": [
+    {
+     "name": "Sofia Chapman",
+     "title": "Education Services Coordinator",
+     "where": "district",
+     "source": "https://www.sra.mn/apps/pages/index.jsp?uREC_ID=2196642&type=d&pREC_ID=2252344",
+     "confidence": "high"
+    },
+    {
+     "name": "Terri Marek",
+     "title": "Coordinator - MTSS",
+     "where": "district",
+     "source": "https://www.sra.mn/apps/pages/index.jsp?uREC_ID=2196642&type=d&pREC_ID=2252344",
+     "confidence": "high"
+    },
+    {
+     "name": "Elzie Gatson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sra.mn/apps/pages/index.jsp?uREC_ID=2196642&type=d&pREC_ID=2252344",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602102",
+   "name": "PUC Excel Charter Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pucexcel.org/",
+    "https://www.pucexcel.org/apps/pages/index.jsp?uREC_ID=3843483&type=d&pREC_ID=2474912",
+    "https://www.pucexcel.org/apps/pages/sped-inclusion",
+    "https://www.pucexcel.org/apps/contact/",
+    "https://www.pucexcel.org/apps/pages/index.jsp?uREC_ID=3843482&type=d&pREC_ID=2474906"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602103",
+   "name": "City Arts & Leadership Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://es-cal.org/",
+    "https://es-cal.org/student-support-services",
+    "https://es-cal.org/contact",
+    "https://es-cal.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602104",
+   "name": "Escalon Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.escalonusd.org/",
+    "https://www.escalonusd.org/apps/pages/index.jsp?uREC_ID=1556557&type=d",
+    "https://www.escalonusd.org/apps/pages/index.jsp?uREC_ID=1556614&type=d",
+    "https://www.escalonusd.org/apps/pages/index.jsp?uREC_ID=2210271&type=d",
+    "https://www.escalonusd.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Robert Bornmann",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.escalonusd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nelia Teles",
+     "title": "Admin Sec/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.escalonusd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602106",
+   "name": "Museum District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.museumschool.org/",
+    "https://www.museumschool.org/academics/curriculum",
+    "https://www.museumschool.org/family-student-resources/special-education-resources",
+    "https://www.museumschool.org/about-us/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602108",
+   "name": "San Diego Workforce Innovation High District",
+   "status": "none_listed",
+   "pages": [
+    "https://innovationsandiego.org/",
+    "https://innovationsandiego.org/contact-us",
+    "https://innovationsandiego.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602110",
+   "name": "School for Entrepreneurship and Technology District",
+   "status": "none_listed",
+   "pages": [
+    "https://sethigh.org/",
+    "https://sethigh.org/student-support/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602111",
+   "name": "Center for Advanced Learning District",
+   "status": "found",
+   "pages": [
+    "https://www.centeradvancedlearning.org/",
+    "https://www.centeradvancedlearning.org/apps/pages/index.jsp?uREC_ID=197674&type=d&pREC_ID=423755",
+    "https://www.centeradvancedlearning.org/apps/pages/index.jsp?uREC_ID=4456096&type=d&pREC_ID=2717275",
+    "https://www.centeradvancedlearning.org/apps/pages/index.jsp?uREC_ID=4406535&type=d&pREC_ID=2634294",
+    "https://www.centeradvancedlearning.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Isela Chavez",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.centeradvancedlearning.org/apps/pages/index.jsp?uREC_ID=4456096&type=d&pREC_ID=2717275",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602112",
+   "name": "Aspire College Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602115",
+   "name": "Public Safety Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.psasb.us/",
+    "https://www.psasb.us/departments/academics",
+    "https://www.psasb.us/departments/accountability/index",
+    "https://www.psasb.us/departments/admissions/index",
+    "https://www.psasb.us/departments/counseling/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602116",
+   "name": "Bert Corona Charter High District",
+   "status": "none_listed",
+   "pages": [
+    "https://bcchs.ypics.org/",
+    "https://bcchs.ypics.org/apps/news/article/2092672?categoryId=19701",
+    "https://bcchs.ypics.org/apps/news/article/2113386?categoryId=19701",
+    "https://bcchs.ypics.org/apps/news/article/2113412?categoryId=19701",
+    "https://bcchs.ypics.org/apps/pages/index.jsp?uREC_ID=3405240&type=d&pREC_ID=2383318"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602117",
+   "name": "Gorman Learning Center District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.gormanlc.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -6600,6 +6600,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602090",
+"name": "Learning by Design Charter District",
+"web": "http://www.learningbydesignschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602096",
+"name": "Animo Florence-Firestone Charter Middle District",
+"web": "http://ca.greendot.org/florence-firestone/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602097",
+"name": "High Tech Elementary Chula Vista District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
