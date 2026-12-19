@@ -9926,6 +9926,485 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4834800",
+   "name": "PEWITT CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pewittcisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.pewittcisd.net/65867_3",
+    "https://www.pewittcisd.net/97122_2",
+    "https://www.pewittcisd.net/72113_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4835040",
+   "name": "PLAINS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.plainsisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4835340",
+   "name": "POOLVILLE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.poolville.net/",
+    "https://www.poolville.net/administration",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.poolville.net/departments",
+    "https://www.poolville.net/special-education"
+   ],
+   "people": [
+    {
+     "name": "Kevin Herron",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.poolville.net/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sally Herrell",
+     "title": "Campus Behavior Coordinators",
+     "where": "Elementary",
+     "source": "https://www.poolville.net/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Jennifer Shifflett",
+     "title": "Campus Behavior Coordinators",
+     "where": "Junior High",
+     "source": "https://www.poolville.net/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Darren Grudt",
+     "title": "Campus Behavior Coordinators",
+     "where": "High School",
+     "source": "https://www.poolville.net/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4835490",
+   "name": "POST ISD",
+   "status": "found",
+   "pages": [
+    "https://www.postisd.net/",
+    "https://www.postisd.net/152688_3",
+    "https://www.postisd.net/195667_2",
+    "https://www.postisd.net/196122_2",
+    "https://www.postisd.net/196132_2"
+   ],
+   "people": [
+    {
+     "name": "Walters, Hayden",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.postisd.net/152688_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Wright, John",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.postisd.net/152688_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Hayden Walters",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.postisd.net/196132_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4836300",
+   "name": "QUITMAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.quitmanisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [
+    {
+     "name": "Coach Webber",
+     "title": "QISD Athletic Director",
+     "where": "district",
+     "source": "https://www.quitmanisd.net/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4836450",
+   "name": "RANDOLPH FIELD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.rfisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+    "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=767014&type=d",
+    "https://www.rfisd.net/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Allana Hemenway",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Olivera",
+     "title": "Director of Sports Medicine",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Saleha Sultan",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high"
+    },
+    {
+     "name": "Creighton Reed",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Hackman",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lisa Youens",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Tania Grace",
+     "title": "Girls' Athletic Coordinator",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=4390044&type=d&pREC_ID=2601920",
+     "confidence": "high"
+    },
+    {
+     "name": "William Woodland",
+     "title": "Education Secondary 504 Coordinator",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=767014&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Youens",
+     "title": "Special Education Coordinator (Grades 6-10)",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=767014&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Hackman",
+     "title": "Special Education Coordinator for Pre-K-5 and Grades 11-12, 504 Coordinator for K-5",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=767014&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Jamie Williamson",
+     "title": "Elementary School GT Coordinator (Grades K-5)",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=767014&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandra McClain",
+     "title": "GT Coordinator (Grades 6-12)",
+     "where": "district",
+     "source": "https://www.rfisd.net/apps/pages/index.jsp?uREC_ID=767014&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4836570",
+   "name": "REAGAN COUNTY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.reagancountyisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.reagancountyisd.net/page/specialprograms"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4837110",
+   "name": "RIESEL ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rieselisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4838820",
+   "name": "SAN DIEGO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sdisd.us/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.sdisd.us/documents/departments/academic-services/813987",
+    "https://www.sdisd.us/documents/departments/academic-services/accountability-notices/813990",
+    "https://www.sdisd.us/documents/departments/academic-services/summer-reading/813994"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4839570",
+   "name": "SCURRY-ROSSER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.scurry-rosser.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.scurry-rosser.com/documents/departments/athletics/schedules/785932",
+    "https://www.scurry-rosser.com/page/curriculum-instruction",
+    "https://www.scurry-rosser.com/page/district-wide-administration-contact-info"
+   ],
+   "people": [
+    {
+     "name": "Melanie Bowers",
+     "title": "Director of Curriculum and Federal Programs",
+     "where": "district",
+     "source": "https://www.scurry-rosser.com/page/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4840110",
+   "name": "SHINER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.shinerisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4840770",
+   "name": "SOMERVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.somervilleisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4841010",
+   "name": "SPEARMAN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spearmanisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842090",
+   "name": "TAHOKA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.tahokaisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.tahokaisd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "CODY BOUNDS",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.tahokaisd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4842120",
+   "name": "RIVERCREST ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rivercrestisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.rivercrestisd.net/article/3165794"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842630",
+   "name": "THORNDALE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.thorndale.txed.net/",
+    "https://www.thorndale.txed.net/215795_2",
+    "http://thorndale.txed.net/50796"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843140",
+   "name": "TRENTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trentonisd.org/",
+    "https://www.trentonisd.org/o/tisd/page/tisd-student-services",
+    "https://www.trentonisd.org/page/tisd-student-services",
+    "https://www.trentonisd.org/page/help-contact-us",
+    "https://www.trentonisd.org/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843230",
+   "name": "TROUP ISD",
+   "status": "found",
+   "pages": [
+    "https://www.troupisd.org/",
+    "https://www.troupisd.org/apps/pages/index.jsp?uREC_ID=1580956&type=d&pREC_ID=1708345",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.troupisd.org/apps/pages/index.jsp?uREC_ID=1580957&type=d&pREC_ID=2759268",
+    "https://www.troupisd.org/apps/pages/index.jsp?uREC_ID=1580548&type=d&pREC_ID=1708331"
+   ],
+   "people": [
+    {
+     "name": "David Smith",
+     "title": "Executive Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.troupisd.org/apps/pages/index.jsp?uREC_ID=1580956&type=d&pREC_ID=1708345",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephen Cooksey",
+     "title": "Director of Teaching & Training",
+     "where": "district",
+     "source": "https://www.troupisd.org/apps/pages/index.jsp?uREC_ID=1580956&type=d&pREC_ID=1708345",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4843860",
+   "name": "VALLEY VIEW ISD",
+   "status": "found",
+   "pages": [
+    "https://www.vvisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.vvisd.net/10133_1",
+    "https://www.vvisd.net/26804_3",
+    "https://www.vvisd.net/28721_3"
+   ],
+   "people": [
+    {
+     "name": "Jesse Newton",
+     "title": "Title IX Coordinator",
+     "where": "district",
+     "source": "https://www.vvisd.net/26804_3",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Tara Harford",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.vvisd.net/26804_3",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4846350",
+   "name": "WOLFE CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.wcisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.wcisd.net/page/special-programs",
+    "https://www.wcisd.net/page/parent-portal-instructions",
+    "https://www.wcisd.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Billy Eldridge",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.wcisd.net/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Billy Eldridge",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.wcisd.net/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Riccardo Rodriguez",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wcisd.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

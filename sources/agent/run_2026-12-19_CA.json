@@ -8616,6 +8616,282 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0601850",
+   "name": "Port of Los Angeles High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.polahs.net/",
+    "https://www.polahs.net/apps/pages/index.jsp?uREC_ID=1923485&type=d",
+    "https://www.polahs.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601851",
+   "name": "California Online Public Schools Southern California DIST",
+   "status": "found",
+   "pages": [
+    "https://californiaops.org/",
+    "https://californiaops.org/curriculum/",
+    "https://californiaops.org/elementary/",
+    "https://californiaops.org/high-school",
+    "https://californiaops.org/middle-school"
+   ],
+   "people": [
+    {
+     "name": "MACKENZIE DURAN",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://californiaops.org/high-school",
+     "confidence": "high"
+    },
+    {
+     "name": "JJ KELM",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://californiaops.org/high-school",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601852",
+   "name": "ACE Esperanza Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://acecharter.org/",
+    "https://acecharter.org/ace-leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601854",
+   "name": "Antelope Valley Learning Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://avlearning.org/",
+    "https://avlearning.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601855",
+   "name": "Altus Schools Coastal District",
+   "status": "thin_page",
+   "pages": [
+    "https://altusaudeo2.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'altusaudeo2.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0601856",
+   "name": "Fusion Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.fusioncharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601857",
+   "name": "Aspire Ollin University Preparatory Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601858",
+   "name": "Ingenium Charter Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://ingeniumcharterms.org/lander"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601861",
+   "name": "Gateway Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://gatewaypublicschools.org/gms",
+    "https://gatewaypublicschools.org/about/faculty-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601862",
+   "name": "Kepler Neighborhood District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.keplerschool.org/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "0601863",
+   "name": "ISANA Cardinal Academy District",
+   "status": "found",
+   "pages": [
+    "https://isana.org/",
+    "https://isana.org/the-five/special-education/",
+    "https://isana.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Anthony Castellanos",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosemary Garcia",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ifeyinwa Njubigbo",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601865",
+   "name": "Alliance College-Ready Middle Academy 4 District",
+   "status": "thin_page",
+   "pages": [
+    "https://crma4.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'crma4.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "0601866",
+   "name": "New Los Angeles Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.newlosangeles.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601867",
+   "name": "Synergy Quantum Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.synergyquantumacademy.org/",
+    "https://www.synergyquantumacademy.org/apps/contact",
+    "https://www.synergyquantumacademy.org/apps/contact/",
+    "https://www.synergyquantumacademy.org/apps/pages/index.jsp?uREC_ID=355970&type=d&pREC_ID=2607757",
+    "https://www.synergyquantumacademy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Sommer Jones",
+     "title": "Director of Special Education & Student Services",
+     "where": "Synergy Quantum Academy",
+     "source": "https://www.synergyquantumacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Gant",
+     "title": "Instructional Coordinator - Literature",
+     "where": "Synergy Quantum Academy",
+     "source": "https://www.synergyquantumacademy.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christopher Tavares",
+     "title": "Instructional Coordinator, Science 9-12",
+     "where": "Synergy Quantum Academy",
+     "source": "https://www.synergyquantumacademy.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601868",
+   "name": "Rising Sun Montessori District",
+   "status": "none_listed",
+   "pages": [
+    "https://risingsunmontessori.org/",
+    "https://risingsunmontessori.org/leadership/board-of-directors/",
+    "https://risingsunmontessori.org/leadership/board-policies/",
+    "https://risingsunmontessori.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601870",
+   "name": "Options for Youth-San Bernardino District",
+   "status": "none_listed",
+   "pages": [
+    "https://ofyoflschools.org/",
+    "https://ofyoflschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601871",
+   "name": "Vista Charter Middle District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://vistacharterms.org/\", waiting until \"domcontentload"
+  },
+  {
+   "id": "0601872",
+   "name": "John Henry High District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601873",
+   "name": "The Education Corps District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.laedcorps.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601875",
+   "name": "MIT Griffin Academy Middle District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.griffinvallejo.org/"
+   ],
+   "people": [],
+   "note": "title: '403 Forbidden'; text: '403 Forbidden Access to this resource on the server is denied!'"
   }
  ]
 }

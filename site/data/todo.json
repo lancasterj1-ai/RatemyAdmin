@@ -6144,6 +6144,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601855",
+"name": "Altus Schools Coastal District",
+"web": "http://www.audeo2.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601865",
+"name": "Alliance College-Ready Middle Academy 4 District",
+"web": "http://crma4.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601875",
+"name": "MIT Griffin Academy Middle District",
+"web": "http://www.griffinvallejo.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
