@@ -8601,6 +8601,513 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4818120",
+   "name": "EDGEWOOD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.edgewood-isd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4818750",
+   "name": "EVADALE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.evadalek12.net/en-US",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://evadalek12.net/en-US/athletics-a9f2dff0",
+    "https://www.evadalek12.net/en-US/pages/b0a846ef-b181-4b10-b02a-9a2c234299eb"
+   ],
+   "people": [
+    {
+     "name": "Katie Parish",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.evadalek12.net/en-US/pages/b0a846ef-b181-4b10-b02a-9a2c234299eb",
+     "confidence": "high"
+    },
+    {
+     "name": "Jay Buckner",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.evadalek12.net/en-US/pages/b0a846ef-b181-4b10-b02a-9a2c234299eb",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4819980",
+   "name": "FRIONA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.frionaisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.frionaisd.com/287570_2",
+    "https://www.frionaisd.com/287574_2",
+    "https://www.frionaisd.com/administration"
+   ],
+   "people": [
+    {
+     "name": "Chadwick, Jodi",
+     "title": "Transition Coordinator/Diagnostician",
+     "where": "district",
+     "source": "https://www.frionaisd.com/287570_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Moreno, Mario",
+     "title": "Operations and Special Programs Director",
+     "where": "district",
+     "source": "https://www.frionaisd.com/287574_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jeter, M'Kell",
+     "title": "Academics and Accountability Director",
+     "where": "district",
+     "source": "https://www.frionaisd.com/287574_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Gonzales, Jennifer",
+     "title": "Curriculum, Instruction and Testing Coordinator",
+     "where": "district",
+     "source": "https://www.frionaisd.com/287574_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Padilla, JoAnn",
+     "title": "Student Services and PEIMS Coordinator",
+     "where": "district",
+     "source": "https://www.frionaisd.com/287574_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrillo, Elias",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.frionaisd.com/287574_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4820400",
+   "name": "GARRISON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.garrisonisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.garrisonisd.com/page/administration",
+    "https://www.garrisonisd.com/page/departments",
+    "https://www.garrisonisd.com/page/special-education"
+   ],
+   "people": [
+    {
+     "name": "Scott Tyler",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.garrisonisd.com/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Kerry Therwhanger",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.garrisonisd.com/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lauren Tyler",
+     "title": "CTE Coordinator",
+     "where": "district",
+     "source": "https://www.garrisonisd.com/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Amanda Pinckard",
+     "title": "504/District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.garrisonisd.com/page/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Travis Weeks",
+     "title": "Life Skills Coordinator",
+     "where": "district",
+     "source": "https://www.garrisonisd.com/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4824480",
+   "name": "ITASCA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.itascaisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.itascaisd.org/page/iisd-administration"
+   ],
+   "people": [
+    {
+     "name": "Adalia Stenner",
+     "title": "PEIMS Coordinator, Director of Special Programs",
+     "where": "district",
+     "source": "https://www.itascaisd.org/page/iisd-administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4824730",
+   "name": "JEFFERSON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.jeffersonisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.jeffersonisd.org/144834_3",
+    "https://www.jeffersonisd.org/24175_1",
+    "https://www.jeffersonisd.org/55769_3"
+   ],
+   "people": [
+    {
+     "name": "Michelle Morales",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.jeffersonisd.org/55769_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4827750",
+   "name": "LITTLEFIELD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lfdisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.lfdisd.org/269607_2",
+    "https://www.lfdisd.org/administrative-office",
+    "https://www.lfdisd.org/central-office-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4827890",
+   "name": "LOCKNEY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lockneyisd.net/",
+    "https://www.lockneyisd.net/apps/staff/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.lockneyisd.net/apps/pages/index.jsp?uREC_ID=4481155&type=d&pREC_ID=2768282",
+    "https://www.lockneyisd.net/apps/pages/index.jsp?uREC_ID=4481157&type=d&pREC_ID=2768291"
+   ],
+   "people": [
+    {
+     "name": "Amber Riley",
+     "title": "STUDENT SUCCESS COORDINATOR",
+     "where": "district",
+     "source": "https://www.lockneyisd.net/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4830930",
+   "name": "MINEOLA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mineolaisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.mineolaisd.net/page/misd-police-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4832340",
+   "name": "NEW BOSTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nbschools.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://nbschools.net/91428_2",
+    "https://www.nbschools.net/272260_3",
+    "https://www.nbschools.net/27898_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4832640",
+   "name": "NEW WAVERLY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.new-waverly.k12.tx.us/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4833720",
+   "name": "ORANGE GROVE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.ogisd.net/",
+    "http://www.ogisd.net/apps/departments/index.jsp?show=TDE",
+    "https://www.ogisd.net/apps/pages/index.jsp?uREC_ID=159199&type=d&pREC_ID=1829712",
+    "https://www.ogisd.net/apps/pages/index.jsp?uREC_ID=159199&type=d&pREC_ID=865736",
+    "https://www.ogisd.net/apps/pages/index.jsp?uREC_ID=159648&type=d&pREC_ID=321557"
+   ],
+   "people": [
+    {
+     "name": "Marta L. Salazar",
+     "title": "Curriculum & Instruction Director",
+     "where": "district",
+     "source": "https://www.ogisd.net/apps/pages/index.jsp?uREC_ID=159648&type=d&pREC_ID=321557",
+     "confidence": "high"
+    },
+    {
+     "name": "Ashley Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.ogisd.net/apps/pages/index.jsp?uREC_ID=159648&type=d&pREC_ID=321557",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4835370",
+   "name": "PORT ARANSAS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.paisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://paisd.net/food-services-department-home",
+    "https://www.paisd.net/140764_3",
+    "https://www.paisd.net/administration"
+   ],
+   "people": [
+    {
+     "name": "Jamie Preston",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.paisd.net/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Steve Reaves",
+     "title": "Athletic Director/Safety & Security",
+     "where": "district",
+     "source": "https://www.paisd.net/administration",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4838400",
+   "name": "S AND S CISD",
+   "status": "found",
+   "pages": [
+    "https://www.sscisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://sites.google.com/sscisd.net/ssramsathletics/coaches",
+    "https://www.sscisd.net/administration",
+    "https://www.sscisd.net/childfind"
+   ],
+   "people": [
+    {
+     "name": "Brandy Courville",
+     "title": "Asst. Athletic Director",
+     "where": "district",
+     "source": "https://sites.google.com/sscisd.net/ssramsathletics/coaches",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4842240",
+   "name": "TATUM ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tatumisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.tatumisd.org/o/tisd/page/special-programs",
+    "https://www.tatumisd.org/page/curriculum-instruction",
+    "https://www.tatumisd.org/page/special-programs"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842810",
+   "name": "TIDEHAVEN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.tidehavenisd.com/",
+    "https://www.tidehavenisd.com/district-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Amy Kubecka",
+     "title": "TISD Curriculum Director/District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.tidehavenisd.com/district-staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "David Lucio",
+     "title": "Athletic Director",
+     "where": "Tidehaven High School",
+     "source": "https://www.tidehavenisd.com/district-staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4845480",
+   "name": "WHITE OAK ISD",
+   "status": "found",
+   "pages": [
+    "https://www.woisd.net/",
+    "https://www.whiteoakathletics.com/directory",
+    "https://www.woisd.net/17749_2",
+    "https://www.woisd.net/23504_2",
+    "https://www.woisd.net/4802_1"
+   ],
+   "people": [
+    {
+     "name": "Tanner Thiel",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.whiteoakathletics.com/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4846200",
+   "name": "WINNSBORO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.winnsboroisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.winnsboroisd.org/o/wisd/page/district-contact-information"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800019",
+   "name": "ARISTOI CLASSICAL ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.aristoiclassical.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.aristoiclassical.org/district-resources/special-education",
+    "https://www.aristoiclassical.org/about-us/our-faculty",
+    "https://www.aristoiclassical.org/community/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Mr. Blaine Locheed",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.aristoiclassical.org/about-us/our-faculty",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Vikki Camper",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.aristoiclassical.org/about-us/our-faculty",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Christi Hicks",
+     "title": "ARD Facilitator and Section 504 Coordinator for Katy Logic & Rhetoric and Missouri City",
+     "where": "district",
+     "source": "https://www.aristoiclassical.org/about-us/our-faculty",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Niza Montero",
+     "title": "ESL Coordinator",
+     "where": "district",
+     "source": "https://www.aristoiclassical.org/about-us/our-faculty",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Tiffany Madison",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.aristoiclassical.org/about-us/our-faculty",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800042",
+   "name": "RAPOPORT ACADEMY PUBLIC SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.rapoportacademy.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "http://www.rapoportacademy.org/60846_3",
+    "https://www.rapoportacademy.org/90147_2",
+    "https://www.rapoportacademy.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Sarah Blair",
+     "title": "ESL District Coordinator",
+     "where": "district",
+     "source": "https://www.rapoportacademy.org/90147_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Fuller",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://www.rapoportacademy.org/90147_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -7200,6 +7200,521 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3614610",
+   "name": "HOLLEY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.holleycsd.org/",
+    "https://www.holleycsd.org/SpecialPrograms.aspx",
+    "https://www.holleycsd.org/departments.aspx",
+    "https://www.holleycsd.org/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Sanchez",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.holleycsd.org/SpecialPrograms.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3614730",
+   "name": "HOOSIC VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://hoosicvalley.org/",
+    "https://hoosicvalley.org/athletics/",
+    "https://hoosicvalley.org/2026/11/12/join-us-in-december-for-the-music-departments-winter-concerts/",
+    "https://hoosicvalley.org/departments/academics/",
+    "https://hoosicvalley.org/departments/building-and-grounds/"
+   ],
+   "people": [
+    {
+     "name": "James Acker",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://hoosicvalley.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3616470",
+   "name": "LAKE GEORGE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.lkgeorge.org/",
+    "https://www.lkgeorge.org/athletics/",
+    "https://www.lkgeorge.org/departments-services/",
+    "https://www.lkgeorge.org/departments-services/budget-finance/",
+    "https://www.lkgeorge.org/departments-services/budget-finance/advocacy-giving-a-voice-to-our-schools/"
+   ],
+   "people": [
+    {
+     "name": "Kyle Manny",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.lkgeorge.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618090",
+   "name": "MADRID-WADDINGTON CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mwcsk12.org/",
+    "https://www.mwcsk12.org/Athletics.aspx",
+    "https://www.mwcsk12.org/",
+    "https://www.mwcsk12.org/DistrictOffices.aspx",
+    "https://www.mwcsk12.org/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Brenda McCall",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.mwcsk12.org/Athletics.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618750",
+   "name": "MAYFIELD CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mayfieldk12.com/",
+    "https://www.mayfieldk12.com/athletics/",
+    "https://mayfieldk12.com/departments/",
+    "https://mayfieldk12.com/departments/budget-finance/",
+    "https://mayfieldk12.com/departments/budget-finance/taxes/"
+   ],
+   "people": [
+    {
+     "name": "Jon Caraco",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mayfieldk12.com/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618900",
+   "name": "MECHANICVILLE CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.mechanicville.org/",
+    "https://www.mechanicville.org/administrators-directors-and-superv",
+    "https://www.mechanicville.org/238512_3",
+    "https://www.mechanicville.org/74620_4",
+    "https://www.mechanicville.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Molly Peluso",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.mechanicville.org/administrators-directors-and-superv",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Berrigan",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mechanicville.org/administrators-directors-and-superv",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly Peluso",
+     "title": "Director of Student Support Services for grades PreK-12",
+     "where": "district",
+     "source": "https://www.mechanicville.org/74620_4",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619260",
+   "name": "MIDDLEBURGH CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.middleburghcsd.org/",
+    "https://www.middleburghcsd.org/athletics/",
+    "https://www.middleburghcsd.org/departments/",
+    "https://www.middleburghcsd.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Gregg Johns",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.middleburghcsd.org/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stella Ritter",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.middleburghcsd.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619800",
+   "name": "MORAVIA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.moraviaschool.org/",
+    "https://www.moraviaschool.org/administration",
+    "https://www.moraviaschool.org/165708_3",
+    "https://www.moraviaschool.org/curriculum-instruction-assessments",
+    "https://www.moraviaschool.org/curriculum-instruction-assessments-"
+   ],
+   "people": [
+    {
+     "name": "Julie McChesney",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.moraviaschool.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Mulvaney",
+     "title": "Director of Health, PE, Wellness, and Athletics",
+     "where": "district",
+     "source": "https://www.moraviaschool.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsay Berkeley",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.moraviaschool.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3619830",
+   "name": "MORIAH CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://moriahk12.org/",
+    "https://moriahk12.org/athletics/",
+    "https://moriahk12.org/",
+    "https://moriahk12.org/special-education",
+    "https://moriahk12.org/faculty-staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Casey Nephew",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://moriahk12.org/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Dinsmore",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://moriahk12.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3621300",
+   "name": "NORTHVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.northvillecsd.org/",
+    "https://www.northvillecsd.org/athletics/",
+    "https://www.northvillecsd.org/departments-services/",
+    "https://www.northvillecsd.org/departments-services/nurses-office/",
+    "https://www.northvillecsd.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "John Karbowski",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.northvillecsd.org/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Reidell",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.northvillecsd.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Izzo",
+     "title": "School Counselor; Dignity Act Coordinator",
+     "where": "district",
+     "source": "https://www.northvillecsd.org/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3622140",
+   "name": "SOUTH SENECA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.southseneca.org/",
+    "https://www.southseneca.org/athletics-home",
+    "https://www.southseneca.org/departments",
+    "https://www.southseneca.org/guidance-student-support-services",
+    "https://www.southseneca.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Colleen Kenney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.southseneca.org/athletics-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3623070",
+   "name": "PINE VALLEY CENTRAL SCHOOL DISTRICT (SOUTH DAYTON)",
+   "status": "found",
+   "pages": [
+    "https://www.pval.org/",
+    "https://www.pval.org/athletics",
+    "https://www.pval.org/201493_2",
+    "https://www.pval.org/59412_1"
+   ],
+   "people": [
+    {
+     "name": "Paige Cobb",
+     "title": "Director of Special Education & Curriculum",
+     "where": "district",
+     "source": "https://www.pval.org/201493_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Cody Troutman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.pval.org/athletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3623370",
+   "name": "POLAND CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.polandcs.org/",
+    "https://www.polandcs.org/contact-us-directory/",
+    "https://www.polandcs.org/departments-services/"
+   ],
+   "people": [
+    {
+     "name": "Greg Haver",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.polandcs.org/contact-us-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3624450",
+   "name": "RENSSELAER CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.rcsd.k12.ny.us/",
+    "https://www.rcsd.k12.ny.us/athletics",
+    "https://www.rcsd.k12.ny.us/198041_3",
+    "https://www.rcsd.k12.ny.us/curriculum-and-instruction",
+    "https://www.rcsd.k12.ny.us/departments"
+   ],
+   "people": [
+    {
+     "name": "Bill Spath",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.rcsd.k12.ny.us/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Radez",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.rcsd.k12.ny.us/198041_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3628110",
+   "name": "STILLWATER CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.scsd.org/",
+    "https://www.scsd.org/athletics/",
+    "https://www.scsd.org/departments-services/",
+    "https://www.scsd.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Mike Kinney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.scsd.org/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mikal Benamati",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.scsd.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3628890",
+   "name": "TRI-VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.trivalleycsd.org/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "3629130",
+   "name": "TULLY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.tullyschools.org/",
+    "https://www.tullyschools.org/athletics",
+    "https://www.tullyschools.org/",
+    "https://www.tullyschools.org/teacherpage.cfm?teacher=446",
+    "https://www.tullyschools.org/teacherpage.cfm?teacher=1606"
+   ],
+   "people": [
+    {
+     "name": "Adam O'Neill",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.tullyschools.org/teacherpage.cfm?teacher=446",
+     "confidence": "high"
+    },
+    {
+     "name": "Paul Schiener",
+     "title": "Director of Instructional Support Services",
+     "where": "district",
+     "source": "https://www.tullyschools.org/teacherpage.cfm?teacher=446",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Dando",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tullyschools.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3630060",
+   "name": "WATERFORD-HALFMOON UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.whufsd.org/",
+    "https://www.whufsd.org/56933_2",
+    "https://www.whufsd.org/13452_1",
+    "https://www.whufsd.org/46807_2",
+    "https://www.whufsd.org/61583_2"
+   ],
+   "people": [
+    {
+     "name": "Kyle Williams",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.whufsd.org/56933_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Thibault",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "https://www.whufsd.org/46807_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3630420",
+   "name": "WEEDSPORT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.weedsport.org/",
+    "https://www.weedsport.org/athletics-home",
+    "https://www.weedsport.org/administration",
+    "https://www.weedsport.org/curriculum-guide",
+    "https://www.weedsport.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Jon Sgarlata",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.weedsport.org/athletics-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Sherri Monell",
+     "title": "Director of Special Education/High School Principal",
+     "where": "district",
+     "source": "https://www.weedsport.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
