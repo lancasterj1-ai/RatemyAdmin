@@ -6797,6 +6797,253 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0601697",
+   "name": "San Jose Conservation Corps Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.sjcccharterschool.org/\nCall log:\nnavigating to \"http://www.sjccchart"
+  },
+  {
+   "id": "0601698",
+   "name": "Millennium Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.tracylc.net/",
+    "https://www.tracylc.net/60735_1",
+    "https://www.tracylc.net/specialeducation",
+    "https://tracylc.net/contactus",
+    "https://tracylc.net/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Renu Singh",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tracylc.net/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601699",
+   "name": "Watts Learning Center Charter Middle District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601700",
+   "name": "City Heights Preparatory Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cityheightsprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601701",
+   "name": "Empire Springs Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://springscs.org/",
+    "https://springscs.org/about-us/leadership",
+    "https://springscs.org/about-us/leadership-administrative-staff/leadership/pupil-services",
+    "https://springscs.org/contact/administration-contacts",
+    "https://springscs.org/programs/homeschool/homeschool-k-12/curriculum-warehouse"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601702",
+   "name": "Global Education Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.geaschool.com/",
+    "https://www.geaschool.com/apps/pages/index.jsp?uREC_ID=1973090&type=d",
+    "https://www.geaschool.com/apps/pages/index.jsp?uREC_ID=414267&type=d&pREC_ID=904402",
+    "https://www.geaschool.com/apps/pages/index.jsp?uREC_ID=4422498&type=d&pREC_ID=2560220"
+   ],
+   "people": [
+    {
+     "name": "Mr. Danny Hermosillo",
+     "title": "ASP Coordinator",
+     "where": "Global Education Academy",
+     "source": "https://www.geaschool.com/apps/pages/index.jsp?uREC_ID=4422498&type=d&pREC_ID=2560220",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601703",
+   "name": "Aspire Alexander Twilight Secondary Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601704",
+   "name": "ASCEND District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.efcps.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.efcps.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0601705",
+   "name": "Guajome Park Academy Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.guajome.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.guajome.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0601706",
+   "name": "Magnolia Science Academy District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://msal.magnoliapublicschools.org/\nCall log:\nnavigating to \"http://m"
+  },
+  {
+   "id": "0601707",
+   "name": "Alliance Margaret M. Bloomfield Tech Acad High DIST",
+   "status": "thin_page",
+   "pages": [
+    "https://bloomfieldhs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'bloomfieldhs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "0601708",
+   "name": "Environmental Charter Middle - Gardena District",
+   "status": "none_listed",
+   "pages": [
+    "https://ecsonline.org/",
+    "https://ecsonline.org/about-us/contact-us/",
+    "https://ecsonline.org/contact-us-2/",
+    "https://ecsonline.org/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601709",
+   "name": "New Vision Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.realjourney.org/",
+    "https://www.realjourney.org/apps/pages/index.jsp?uREC_ID=1484397&type=d&pREC_ID=1633541"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601711",
+   "name": "ASA Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.asacharterschool.com/",
+    "https://www.asacharterschool.com/apps/pages/index.jsp?uREC_ID=1320811&type=d&pREC_ID=2729583",
+    "https://www.asacharterschool.com/apps/contact/",
+    "https://www.asacharterschool.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Kari Ramos",
+     "title": "Attendance/CALPADS/CSIS/ELPAC Coordinator",
+     "where": "ASA Charter School",
+     "source": "https://www.asacharterschool.com/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601712",
+   "name": "Kid Street Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kstreet.org/",
+    "https://www.kstreet.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601714",
+   "name": "Aspen Valley Prep Academy District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.aspenps.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0601715",
+   "name": "Vista Norte Public Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://vistanortecharter.org/",
+    "https://vistanortecharter.org/special-education/",
+    "https://vistanortecharter.org/contact-us",
+    "https://vistanortecharter.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601716",
+   "name": "California Virtual Academy @ Los Angeles District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601718",
+   "name": "Cox Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.efcps.org/",
+    "https://www.efcps.org/contact-us",
+    "https://www.efcps.org/efc-approach/our-instructional-vision"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601719",
+   "name": "Manzanita Public Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.manzanitacharterschool.com/",
+    "https://www.manzanitacharterschool.com/contactus"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

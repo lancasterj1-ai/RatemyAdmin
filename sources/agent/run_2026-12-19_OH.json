@@ -6696,6 +6696,628 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3910018",
+   "name": "Warren Local",
+   "status": "found",
+   "pages": [
+    "https://www.warrenlocal.org/",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429228&type=d&pREC_ID=2667377",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429210&type=d",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429242&type=d",
+    "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429252&type=d"
+   ],
+   "people": [
+    {
+     "name": "Lori Lynn",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429228&type=d&pREC_ID=2667377",
+     "confidence": "high"
+    },
+    {
+     "name": "Larry Ryan",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429228&type=d&pREC_ID=2667377",
+     "confidence": "high"
+    },
+    {
+     "name": "Larry Ryan",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.warrenlocal.org/apps/pages/index.jsp?uREC_ID=4429242&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910033",
+   "name": "Northwestern Local",
+   "status": "found",
+   "pages": [
+    "https://www.northwestern-wayne.k12.oh.us/",
+    "https://www.northwestern-wayne.k12.oh.us/athletics",
+    "https://www.northwestern-wayne.k12.oh.us/161182_3",
+    "https://www.northwestern-wayne.k12.oh.us/175554_3",
+    "https://www.northwestern-wayne.k12.oh.us/curriculum-instruction"
+   ],
+   "people": [
+    {
+     "name": "Kyle Grabowski",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.northwestern-wayne.k12.oh.us/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Hillary Rios",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.northwestern-wayne.k12.oh.us/161182_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachel Beun",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.northwestern-wayne.k12.oh.us/175554_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Tyler Keener",
+     "title": "Director of Curriculum & Personnel",
+     "where": "district",
+     "source": "https://www.northwestern-wayne.k12.oh.us/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904367",
+   "name": "Bryan City",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/bryanschools.net/bryanbuilt/home",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/athletics",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/gifted",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/health-services",
+    "https://sites.google.com/bryanschools.net/bryanbuilt/departments/human-resources"
+   ],
+   "people": [
+    {
+     "name": "Jason Brown",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://sites.google.com/bryanschools.net/bryanbuilt/departments/athletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Betsy Zuver",
+     "title": "Gifted Services Coordinator",
+     "where": "district",
+     "source": "https://sites.google.com/bryanschools.net/bryanbuilt/departments/gifted",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904469",
+   "name": "Reading Community City",
+   "status": "found",
+   "pages": [
+    "https://www.readingschools.org/",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412087&type=d&pREC_ID=staff",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3397708&type=d",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412087&type=d&pREC_ID=2388227",
+    "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412914&type=d&pREC_ID=2388211"
+   ],
+   "people": [
+    {
+     "name": "Mandy Franklin",
+     "title": "Athletic Director",
+     "where": "Reading Junior Senior High School",
+     "source": "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412087&type=d&pREC_ID=staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Kara Gummel",
+     "title": "Gifted Coordinator",
+     "where": "Reading Junior Senior High School",
+     "source": "https://www.readingschools.org/apps/pages/index.jsp?uREC_ID=3412087&type=d&pREC_ID=staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904578",
+   "name": "Perry Local",
+   "status": "found",
+   "pages": [
+    "https://www.mycommodores.org/",
+    "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1232427&type=d&pREC_ID=968534",
+    "https://www.mycommodores.org/apps/contact/",
+    "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1233185&type=d&pREC_ID=2277055",
+    "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1233186&type=d&pREC_ID=2277051"
+   ],
+   "people": [
+    {
+     "name": "Seth Evans",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1232427&type=d&pREC_ID=968534",
+     "confidence": "high"
+    },
+    {
+     "name": "Linda Hoersten",
+     "title": "Assistant Athletic Directors",
+     "where": "district",
+     "source": "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1232427&type=d&pREC_ID=968534",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Amanda Kennedy",
+     "title": "Assistant Athletic Directors",
+     "where": "district",
+     "source": "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1232427&type=d&pREC_ID=968534",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Steve Mittendorf",
+     "title": "Assistant Athletic Directors",
+     "where": "district",
+     "source": "https://www.mycommodores.org/apps/pages/index.jsp?uREC_ID=1232427&type=d&pREC_ID=968534",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904595",
+   "name": "New Bremen Local",
+   "status": "found",
+   "pages": [
+    "https://www.newbremenschools.org/",
+    "https://www.newbremenschools.org/athletics.aspx",
+    "https://www.newbremenschools.org/contactus.aspx"
+   ],
+   "people": [
+    {
+     "name": "Chad Wells",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.newbremenschools.org/athletics.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Chad Wells",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.newbremenschools.org/contactus.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904597",
+   "name": "Waynesfield-Goshen Local",
+   "status": "found",
+   "pages": [
+    "https://www.wgschools.org/",
+    "https://www.wgschools.org/o/wga",
+    "https://www.wgschools.org/article/3049737"
+   ],
+   "people": [
+    {
+     "name": "Nathan Swaney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wgschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904670",
+   "name": "Ayersville Local",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/ayersvillepilots.org/ayersville",
+    "https://sites.google.com/ayersvillepilots.org/ayersville/athletics"
+   ],
+   "people": [
+    {
+     "name": "Mr. Jarrod Stober",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://sites.google.com/ayersvillepilots.org/ayersville/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904706",
+   "name": "Fayette Local",
+   "status": "found",
+   "pages": [
+    "https://www.fayettesch.org/",
+    "https://www.fayettesch.org/departments/athletics",
+    "https://www.fayettesch.org/departments",
+    "https://www.fayettesch.org/departments/art-department",
+    "https://www.fayettesch.org/departments/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Collin Coburn",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.fayettesch.org/departments/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904733",
+   "name": "Finneytown Local",
+   "status": "none_listed",
+   "pages": [
+    "http://finneytown.org/",
+    "https://finneytown.org/athletics/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904757",
+   "name": "Holgate Local",
+   "status": "found",
+   "pages": [
+    "https://www.holgateschools.org/",
+    "https://www.holgateschools.org/Athletics.aspx",
+    "https://www.holgateschools.org/Administration.aspx",
+    "https://www.holgateschools.org/Curriculum.aspx",
+    "https://www.holgateschools.org/Staff.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mr. Mike Gilliland",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.holgateschools.org/Athletics.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904771",
+   "name": "Monroeville Local",
+   "status": "found",
+   "pages": [
+    "https://www.monroevilleschools.org/",
+    "https://www.monroevilleschools.org/Athletics.aspx",
+    "https://www.monroevilleschools.org/",
+    "https://www.monroevilleschools.org/Curriculum.aspx",
+    "https://www.monroevilleschools.org/DramaDepartment.aspx"
+   ],
+   "people": [
+    {
+     "name": "Ben Paul",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.monroevilleschools.org/Athletics.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904863",
+   "name": "Newton Local",
+   "status": "found",
+   "pages": [
+    "https://www.newton.k12.oh.us/",
+    "https://www.newton.k12.oh.us/administration.aspx",
+    "https://www.newton.k12.oh.us/",
+    "https://www.newton.k12.oh.us/About.aspx",
+    "https://www.newton.k12.oh.us/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Elizabeth Taylor",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.newton.k12.oh.us/administration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Fiely",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.newton.k12.oh.us/About.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910005",
+   "name": "Jackson Center Local",
+   "status": "found",
+   "pages": [
+    "https://www.jctigers.org/",
+    "https://www.jctigers.org/Athletics.aspx",
+    "https://www.jctigers.org/",
+    "https://www.jctigers.org/StaffDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Scott Elchert",
+     "title": "HS Athletic Director",
+     "where": "Jackson Center High School",
+     "source": "https://www.jctigers.org/Athletics.aspx",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900022",
+   "name": "Autism Model School",
+   "status": "found",
+   "pages": [
+    "https://amstoledo.org/",
+    "https://amstoledo.org/about/directory/",
+    "https://amstoledo.org/curriculum/",
+    "https://amstoledo.org/research/"
+   ],
+   "people": [
+    {
+     "name": "Mary Cornell, M.A., BCBA, COBA",
+     "title": "Director of Education",
+     "where": "district",
+     "source": "https://amstoledo.org/about/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Miller, M.A., BCBA",
+     "title": "Director of Innovative Student Supports",
+     "where": "district",
+     "source": "https://amstoledo.org/about/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Mullins, OTR/L",
+     "title": "Director of Related Services",
+     "where": "district",
+     "source": "https://amstoledo.org/about/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alison Thomas, M.Ed., TTW",
+     "title": "Director of Transition Services",
+     "where": "district",
+     "source": "https://amstoledo.org/about/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900042",
+   "name": "Horizon Science Academy Columbus",
+   "status": "found",
+   "pages": [
+    "https://www.hsach.org/",
+    "https://www.hsach.org/apps/staff/",
+    "https://www.hsach.org/apps/pages/index.jsp?uREC_ID=2643143&type=d&pREC_ID=2273491"
+   ],
+   "people": [
+    {
+     "name": "Han Annamyradov",
+     "title": "ELL Teacher & Coordinator (Westerville Campus)",
+     "where": "Westerville Campus",
+     "source": "https://www.hsach.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hulya Cankara",
+     "title": "ELL Teacher & Coordinator (Morse Rd)",
+     "where": "Morse Rd",
+     "source": "https://www.hsach.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ismail Kucuk",
+     "title": "RTI and MTSS Coordinator",
+     "where": "district",
+     "source": "https://www.hsach.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristin Shuman",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.hsach.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Wilson",
+     "title": "Test Coordinator",
+     "where": "district",
+     "source": "https://www.hsach.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Thomas Edwards",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hsach.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900646",
+   "name": "Noble Academy-Cleveland",
+   "status": "found",
+   "pages": [
+    "https://www.nobleeuclid.org/",
+    "https://www.nobleeuclid.org/apps/staff/",
+    "https://www.nobleeuclid.org/apps/pages/index.jsp?uREC_ID=2779525&type=d&pREC_ID=2278682",
+    "https://www.nobleeuclid.org/apps/contact/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Kayla Parker",
+     "title": "SPED Department Coordinator",
+     "where": "Noble Academy Euclid",
+     "source": "https://www.nobleeuclid.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Kayla Jesberger",
+     "title": "CYSP Co-Coordinator",
+     "where": "Noble Academy Euclid",
+     "source": "https://www.nobleeuclid.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Kate LaSpada",
+     "title": "CYSP Co-Coordinator",
+     "where": "Noble Academy Euclid",
+     "source": "https://www.nobleeuclid.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maurice Rouse",
+     "title": "Athletic Director",
+     "where": "Noble Academy Euclid",
+     "source": "https://www.nobleeuclid.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905092",
+   "name": "Cuyahoga Valley Career Center",
+   "status": "found",
+   "pages": [
+    "https://cvccworks.edu/",
+    "https://cvccworks.edu/district/staff-directory/",
+    "https://cvccworks.edu/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Linda Banville",
+     "title": "Supervisor",
+     "where": "School of Nursing",
+     "source": "https://cvccworks.edu/district/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905171",
+   "name": "Wayne County JVSD",
+   "status": "found",
+   "pages": [
+    "https://www.wayne-jvs.k12.oh.us/",
+    "https://www.wayne-jvs.k12.oh.us/district/district-liaison-contacts",
+    "https://www.wayne-jvs.k12.oh.us/hs/student-services-department",
+    "https://www.wayne-jvs.k12.oh.us/request-information",
+    "https://www.wayne-jvs.k12.oh.us/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Amy Tietz",
+     "title": "Academic Supervisor",
+     "where": "district",
+     "source": "https://www.wayne-jvs.k12.oh.us/district/district-liaison-contacts",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910034",
+   "name": "Cincinnati Classical Academy",
+   "status": "found",
+   "pages": [
+    "https://www.cincyclassical.org/",
+    "https://www.cincyclassical.org/faculty-staff/",
+    "https://www.cincyclassical.org/hillsdales-1776-curriculum/",
+    "https://www.cincyclassical.org/our-classical-curriculum/",
+    "https://www.cincyclassical.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Brittany Berger",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cincyclassical.org/faculty-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Kevin Bissmeyer",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.cincyclassical.org/faculty-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. William Meriwether",
+     "title": "Director of Fine Arts",
+     "where": "district",
+     "source": "https://www.cincyclassical.org/faculty-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mrs. Ann Schmidt",
+     "title": "Director of College & Career Readiness",
+     "where": "district",
+     "source": "https://www.cincyclassical.org/faculty-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Jackie Di Nino",
+     "title": "Director of Student Health Services & Dean of Girls",
+     "where": "district",
+     "source": "https://www.cincyclassical.org/faculty-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

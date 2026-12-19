@@ -6107,6 +6107,297 @@
    "pages": [],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3680720",
+   "name": "ROCKLAND BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.rboces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.rboces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3680740",
+   "name": "SAINT LAWRENCE-LEWIS BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.sllboces.org/",
+    "https://www.sllboces.org/special-education/",
+    "https://www.sllboces.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Reginald McDonald",
+     "title": "Interim Director of Special Education",
+     "where": "district",
+     "source": "https://www.sllboces.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Reginald McDonald",
+     "title": "Interim Director of Special Education",
+     "where": "district",
+     "source": "https://www.sllboces.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Sheffield",
+     "title": "Director of Career, Alternative and Adult Education",
+     "where": "district",
+     "source": "https://www.sllboces.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Johnathan Hirschey",
+     "title": "Director of Instructional Resources",
+     "where": "district",
+     "source": "https://www.sllboces.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680780",
+   "name": "SCHUYLER-STEUBEN-CHEMUNG-TIOGA-ALLEGANY BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gstboces.org/",
+    "https://www.gstboces.org/o/gst-boces/page/contact-us1",
+    "https://www.gstboces.org/page/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680820",
+   "name": "EASTERN SUFFOLK BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esboces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esboces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3680860",
+   "name": "WESTERN SUFFOLK BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.wsboces.org/",
+    "https://www.wsboces.org/aboutus/purchasing/",
+    "https://www.wsboces.org/business-department/",
+    "https://www.wsboces.org/education-programs/special-education/",
+    "https://www.wsboces.org/instructionsupport/student-support-services/"
+   ],
+   "people": [
+    {
+     "name": "Alison Quinlan",
+     "title": "Executive Director",
+     "where": "district",
+     "source": "https://www.wsboces.org/education-programs/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680880",
+   "name": "SULLIVAN BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.scboces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.scboces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3680900",
+   "name": "TOMPKINS-SENECA-TIOGA BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.tstboces.org/",
+    "https://www.tstboces.org/page/administration",
+    "https://www.tstboces.org/page/administrative-services",
+    "https://www.tstboces.org/page/continuing-teacher-and-leadership-education",
+    "https://www.tstboces.org/page/home-instruction"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Gondek",
+     "title": "Director of Exceptional Education",
+     "where": "district",
+     "source": "https://www.tstboces.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Vakkas",
+     "title": "Director of Career and Technical Education",
+     "where": "district",
+     "source": "https://www.tstboces.org/page/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Wemmer",
+     "title": "Director of Regional School Success",
+     "where": "district",
+     "source": "https://www.tstboces.org/page/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Matt Hartz",
+     "title": "Work-Based Learning Coordinator, CTE & P-TECH",
+     "where": "district",
+     "source": "https://www.tstboces.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680920",
+   "name": "ULSTER BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ulsterboces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ulsterboces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3680960",
+   "name": "WESTCHESTER BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.swboces.org/",
+    "https://www.swboces.org/o/swbo/page/central-office-directory",
+    "https://www.swboces.org/page/central-administration",
+    "https://www.swboces.org/o/swbo/page/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680961",
+   "name": "LITTLE WATER PREPARATORY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.littlewaterprep.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680962",
+   "name": "BUFFALO COMMONS CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.buffalocommonscharter.org/",
+    "https://www.buffalocommonscharter.org/join-our-team",
+    "https://www.buffalocommonscharter.org/team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680963",
+   "name": "CITIZENSHIP AND SCIENCE ACADEMY OF ROCHESTER CHARTER SCHOOL",
+   "status": "thin_page",
+   "pages": [
+    "https://www.csarochester.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "3680964",
+   "name": "GENESEE COMMUNITY CHARTER SCHOOL-FLOUR CITY CAMPUS",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680965",
+   "name": "ROCHESTER ACADEMY OF SCIENCE CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.rocscicharterschools.org/\nCall log:\nnavigating to \"http://www.rocsci"
+  },
+  {
+   "id": "3680966",
+   "name": "STRIVE CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680967",
+   "name": "SUCCESS ACADEMY CHARTER SCHOOL-BRONX 5 UPPER",
+   "status": "none_listed",
+   "pages": [
+    "https://www.successacademies.org/",
+    "https://www.successacademies.org/leadership/",
+    "https://www.successacademies.org/special-education/",
+    "https://www.successacademies.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680968",
+   "name": "DREAM CHARTER SCHOOL HIGHBRIDGE",
+   "status": "none_listed",
+   "pages": [
+    "https://wearedream.org/",
+    "https://wearedream.org/our-leadership/",
+    "https://wearedream.org/contact-dream/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680969",
+   "name": "FAMILY LIFE ACADEMY CHARTER SCHOOLS HIGH SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.flacsnyc.com/",
+    "https://www.flacsnyc.com/apps/contact/",
+    "https://www.flacsnyc.com/apps/pages/index.jsp?uREC_ID=2001078&type=d&pREC_ID=2093203",
+    "https://www.flacsnyc.com/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680970",
+   "name": "OUR WORLD NEIGHBORHOOD CHARTER SCHOOL 3",
+   "status": "none_listed",
+   "pages": [
+    "https://owncs.org/",
+    "https://owncs.org/contact"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

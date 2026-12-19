@@ -5916,6 +5916,54 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601704",
+"name": "ASCEND District",
+"web": "http://www.efcps.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601705",
+"name": "Guajome Park Academy Charter District",
+"web": "http://www.guajome.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601707",
+"name": "Alliance Margaret M. Bloomfield Tech Acad High DIST",
+"web": "http://bloomfieldhs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601714",
+"name": "Aspen Valley Prep Academy District",
+"web": "http://www.aspenps.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -24412,6 +24460,66 @@
 "lid": "3680620",
 "name": "ORANGE-ULSTER BOCES",
 "web": "http://www.ouboces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680720",
+"name": "ROCKLAND BOCES",
+"web": "http://www.rboces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680820",
+"name": "EASTERN SUFFOLK BOCES",
+"web": "http://www.esboces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680880",
+"name": "SULLIVAN BOCES",
+"web": "http://www.scboces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680920",
+"name": "ULSTER BOCES",
+"web": "http://www.ulsterboces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680963",
+"name": "CITIZENSHIP AND SCIENCE ACADEMY OF ROCHESTER CHARTER SCHOOL",
+"web": "http://www.csarochester.org/",
 "why": [
 "ai"
 ],
