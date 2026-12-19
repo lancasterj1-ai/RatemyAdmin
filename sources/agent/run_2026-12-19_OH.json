@@ -5372,6 +5372,350 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3910066",
+   "name": "Northeast Ohio Classical Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://neocacademy.org/",
+    "https://neocacademy.org/curriculum/",
+    "https://neocacademy.org/our-school/curriculum/",
+    "https://neocacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910067",
+   "name": "Southeast Ohio Classical Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://socacademy.org/",
+    "https://socacademy.org/curriculum/",
+    "https://socacademy.org/support-from-hillsdale-college/",
+    "https://socacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910068",
+   "name": "Ginn-Thompson School for Girls",
+   "status": "none_listed",
+   "pages": [
+    "https://thompsonschoolforgirls.org/",
+    "https://thompsonschoolforgirls.org/about/team",
+    "https://thompsonschoolforgirls.org/contact",
+    "https://thompsonschoolforgirls.org/schedule-a-tour"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910069",
+   "name": "Lake Erie Bilingual Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://lebilingual.org/",
+    "https://lebilingual.org/about/team",
+    "https://lebilingual.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910070",
+   "name": "Huron Sports Academy",
+   "status": "found",
+   "pages": [
+    "https://huronsa.org/",
+    "https://huronsa.org/about/team",
+    "https://huronsa.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Raulla Simko",
+     "title": "SPED Coordinator",
+     "where": "Huron Sports Academy",
+     "source": "https://huronsa.org/about/team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910071",
+   "name": "Columbus Bilingual West",
+   "status": "none_listed",
+   "pages": [
+    "https://cbwschool.org/",
+    "https://cbwschool.org/about/team",
+    "https://cbwschool.org/contact",
+    "https://cbwschool.org/schedule-a-tour"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910072",
+   "name": "Career Prep Virtual High School. Inc.",
+   "status": "thin_page",
+   "pages": [
+    "http://www.careerprepvirtual.com/"
+   ],
+   "people": [],
+   "note": "title: 'SITE NOT FOUND'; text: 'Site not found This site is not published or does not have a domain assigned to it. If you have any questions, please contact your website administrator.'"
+  },
+  {
+   "id": "3910074",
+   "name": "LINC Academy Columbus",
+   "status": "none_listed",
+   "pages": [
+    "https://linccolumbus.org/",
+    "https://linccolumbus.org/",
+    "https://linccolumbus.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910076",
+   "name": "Jefferson Classical Academy of Ohio",
+   "status": "found",
+   "pages": [
+    "https://ohio.jeffersonclassicalacademy.com/",
+    "https://ohio.jeffersonclassicalacademy.com/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Kluchar",
+     "title": "SPECIAL EDUCATION COORDINATOR",
+     "where": "district",
+     "source": "https://ohio.jeffersonclassicalacademy.com/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910077",
+   "name": "PREMIER HIGH SCHOOL ONLINE",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ischoolvirtualoh.com/premier-online-high-school",
+    "https://www.ischoolvirtualoh.com/isva-curriculum",
+    "https://www.ischoolvirtualoh.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910078",
+   "name": "ISCHOOL VIRTUAL ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ischoolvirtualoh.com/",
+    "https://www.ischoolvirtualoh.com/isva-curriculum",
+    "https://www.ischoolvirtualoh.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910127",
+   "name": "Cleveland Sports Academy",
+   "status": "none_listed",
+   "pages": [
+    "http://accelschools.com/cleveland-sports-academy/",
+    "https://accelschools.com/leadership-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910129",
+   "name": "The Wayfinder School",
+   "status": "thin_page",
+   "pages": [
+    "http://thewayfinderschool.org/"
+   ],
+   "people": [],
+   "note": "title: 'Nexcess'; text: ''"
+  },
+  {
+   "id": "3910130",
+   "name": "Capital City Classical School",
+   "status": "thin_page",
+   "pages": [
+    "http://capitalcityclassical.org/"
+   ],
+   "people": [],
+   "note": "title: 'Nexcess'; text: ''"
+  },
+  {
+   "id": "3910137",
+   "name": "Virtual Preparatory Academy of Ohio",
+   "status": "found",
+   "pages": [
+    "https://ohio.virtualpreparatoryacademy.com/",
+    "https://ohio.virtualpreparatoryacademy.com/our-team"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Kluchar",
+     "title": "SPECIAL EDUCATION COORDINATOR",
+     "where": "district",
+     "source": "https://ohio.virtualpreparatoryacademy.com/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910138",
+   "name": "AchievePoint Virtual Academy",
+   "status": "found",
+   "pages": [
+    "https://achievepoint.org/",
+    "https://achievepoint.org/about/contact-us/",
+    "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+    "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/"
+   ],
+   "people": [
+    {
+     "name": "Lauren Agee",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "AchievePoint Career Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrea Bennett",
+     "title": "STUDENT SUCCESS COORDINATOR",
+     "where": "AchievePoint Career Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Hensley",
+     "title": "ASSISTANT DIRECTOR OF EDUCATION",
+     "where": "AchievePoint Career Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jacquelyn Lienesch",
+     "title": "STUDENT PROGRAM COORDINATOR & INTERVENTION SPECIALIST",
+     "where": "AchievePoint Career Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Montgomery",
+     "title": "STUDENT SUCCESS COORDINATOR",
+     "where": "AchievePoint Career Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Tipton",
+     "title": "COLLEGE AND CAREER COORDINATOR",
+     "where": "AchievePoint Career Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-career-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Agee",
+     "title": "DIRECTOR OF SPECIAL EDUCATION",
+     "where": "AchievePoint Virtual Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizabeth Crumpler",
+     "title": "OHIO STATE TESTING COORDINATOR",
+     "where": "AchievePoint Virtual Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lauren Kischer",
+     "title": "ASSISTANT DIRECTOR OF EDUCATION",
+     "where": "AchievePoint Virtual Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Damon Moss",
+     "title": "STUDENT SUCCESS COORDINATOR",
+     "where": "AchievePoint Virtual Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tiffany Patterson",
+     "title": "LEAD STUDENT SUCCESS COORDINATOR",
+     "where": "AchievePoint Virtual Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/",
+     "confidence": "high"
+    },
+    {
+     "name": "Taraya Rodriguez Williams",
+     "title": "STUDENT SUCCESS COORDINATOR",
+     "where": "AchievePoint Virtual Academy",
+     "source": "https://achievepoint.org/about/staff-directory-achievepoint-virtual-academy/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910139",
+   "name": "Cincinnati Career Prep High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.careerprepschool.org/cincinnati"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910140",
+   "name": "Columbus Bilingual Central",
+   "status": "none_listed",
+   "pages": [
+    "https://cbcschool.org/",
+    "https://cbcschool.org/about/team",
+    "https://cbcschool.org/contact",
+    "https://cbcschool.org/schedule-a-tour"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910141",
+   "name": "Ohio Cyber Academy",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ohiocyberacademy.com/Default.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910144",
+   "name": "Shoreway High School",
+   "status": "none_listed",
+   "pages": [
+    "https://shorewayhighschool.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

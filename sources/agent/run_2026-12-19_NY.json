@@ -5119,6 +5119,255 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3621540",
+   "name": "FIRE ISLAND UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.fi.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.fi.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websi'"
+  },
+  {
+   "id": "3621930",
+   "name": "OYSTERPONDS UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.oysterponds.org/",
+    "https://www.oysterponds.org/departments",
+    "https://www.oysterponds.org/special-education-office",
+    "https://www.oysterponds.org/422507_2",
+    "https://www.oysterponds.org/faculty-and-staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Karen Mc\u00adGrann",
+     "title": "Asst. Director for Special Education",
+     "where": "district",
+     "source": "https://www.oysterponds.org/special-education-office",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3622100",
+   "name": "OTSELIC VALLEY CSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ovcs.org/",
+    "https://www.ovcs.org/events?id=68575813",
+    "https://www.ovcs.org/events?id=68575825"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3622200",
+   "name": "VAN HORNESVILLE-OWEN D YOUNG CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.odyoungcsd.org/",
+    "https://www.odyoungcsd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "MARK DUNN",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.odyoungcsd.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3623340",
+   "name": "POCANTICO HILLS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://pocantico.pocanticohills.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: 'Oops! Site not found Go to where you were or visit our help center for more information.'"
+  },
+  {
+   "id": "3623790",
+   "name": "PRATTSBURGH CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.prattsburghcsd.org/",
+    "https://www.prattsburghcsd.org/20477_1",
+    "https://www.prattsburghcsd.org/47882_3",
+    "https://www.prattsburghcsd.org/48078_3",
+    "https://www.prattsburghcsd.org/68767_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3623970",
+   "name": "PUTNAM CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.putnamcsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3624060",
+   "name": "QUOGUE UNION FREE SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.quogueschool.com/\", waiting until \"domcontentlo"
+  },
+  {
+   "id": "3624420",
+   "name": "REMSENBURG-SPEONK UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.rsufsd.org/",
+    "https://www.rsufsd.org/61534_2",
+    "https://www.rsufsd.org/61581_2",
+    "https://www.rsufsd.org/95900_2",
+    "https://www.rsufsd.org/specialeducationplan"
+   ],
+   "people": [
+    {
+     "name": "Adrienne Cirone",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.rsufsd.org/61581_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3624660",
+   "name": "RIPLEY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ripleycsd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3624930",
+   "name": "ROMULUS CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.romuluscsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.romuluscsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3625110",
+   "name": "ROXBURY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.roxburycs.org/",
+    "https://www.roxburycs.org/407533_2",
+    "https://www.roxburycs.org/423012_2",
+    "https://www.roxburycs.org/staff-directory",
+    "https://www.roxburycs.org/staff-directory-home"
+   ],
+   "people": [
+    {
+     "name": "Rachel Andrews",
+     "title": "Teacher/Athletic Director",
+     "where": "district",
+     "source": "https://www.roxburycs.org/423012_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3626130",
+   "name": "SCHROON LAKE CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "http://www.schroonschool.org/"
+   ],
+   "people": [],
+   "note": "title: ''; text: ''"
+  },
+  {
+   "id": "3626190",
+   "name": "SCIO CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.scio.wnyric.org/\nCall log:\nnavigating to \"http://www.scio.wnyric.org"
+  },
+  {
+   "id": "3626580",
+   "name": "SHARON SPRINGS CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sharonsprings.org/",
+    "https://www.sharonsprings.org/academics/special-education/",
+    "https://www.sharonsprings.org/departments/",
+    "https://www.sharonsprings.org/departments/technology/",
+    "https://www.sharonsprings.org/ffa-members-attend-leadership-program-at-camp-oswegatchie/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3626640",
+   "name": "SHELTER ISLAND UNION FREE SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.shelterisland.k12.ny.us/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.shelterisland.k12.ny.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed whil'"
+  },
+  {
+   "id": "3627330",
+   "name": "SOUTH KORTRIGHT CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.skcs.org/",
+    "https://www.skcs.org/page/administration",
+    "https://www.skcs.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3627900",
+   "name": "SPRINGS UNION FREE SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3627990",
+   "name": "SAINT REGIS FALLS CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_RESET at http://www.stregisfallscsd.org/\nCall log:\nnavigating to \"http://www.stregisfalls"
   }
  ]
 }

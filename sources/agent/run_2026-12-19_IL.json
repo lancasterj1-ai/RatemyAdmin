@@ -4870,6 +4870,259 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "1700264",
+   "name": "DuPage Area Occup Educ Sys",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tcdupage.org/",
+    "https://www.tcdupage.org/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700265",
+   "name": "Ohio & Wabash Valley Reg Voc Sys",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roe20.org/partners/ohio-and-wabash-valley-regional-vocational-system"
+   ],
+   "people": [],
+   "note": "title: 'ROE 20'; text: 'Skip to main content Skip to navigation WELCOME TO THE ROE #20 WEBSITE! CRISIS HELP -click here ROE 20 HomeStudent AttendanceLicensurePROFESSIONAL LEARNINGJOB O'"
+  },
+  {
+   "id": "1700270",
+   "name": "Rend Lake Area Reg Del System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mvths.org/",
+    "https://www.mvths.org/browse/237037",
+    "https://www.mvths.org/events?id=51920825",
+    "https://www.mvths.org/events?id=61727267",
+    "https://www.mvths.org/page/meet-our-admin-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700271",
+   "name": "Western Area Career System 265",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe26.net/wacs",
+    "https://www.roe26.net/edgenuity-online-curriculum/index"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700273",
+   "name": "Delabar CTE System",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roe33.net/careerandtechnicaleducation"
+   ],
+   "people": [],
+   "note": "title: 'Page Not Found | Regional Office of Education #33'; text: 'Skip to content Regional Office of Education #33 Serving our schools and communities. SEARCH SITE TRANSLATE MENU Error: 404 Page not found Page not found: /care'"
+  },
+  {
+   "id": "1700276",
+   "name": "Kankakee Area Reg Voc Ed System",
+   "status": "found",
+   "pages": [
+    "https://www.kacc-il.org/vnews/display.v/SEC/KARVES",
+    "https://www.kacc-il.org/vnews/display.v/ART/46d6df0906240?in_archive=1",
+    "https://www.kacc-il.org/vnews/display.v/SEC/Career%20Services%20Department",
+    "https://www.kacc-il.org/vnews/display.v/SEC/Career%20Services%20Department%7CCareer%20Coaching%20and%20Portfolios",
+    "https://www.kacc-il.org/vnews/display.v/SEC/Career%20Services%20Department%7CCareer%20and%20KACC%20Program%20Exploration"
+   ],
+   "people": [
+    {
+     "name": "Jessica Rattin",
+     "title": "Career Services Department Coordinator",
+     "where": "district",
+     "source": "https://www.kacc-il.org/vnews/display.v/ART/46d6df0906240?in_archive=1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700278",
+   "name": "Valley Educ for Employ System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.valees.org/",
+    "https://www.valees.org/cte-resources/curriculum-and-instruction/",
+    "https://www.valees.org/program-committees/student-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700279",
+   "name": "Northern Kane Co Reg Voc System",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/central301.net/northernkanecounty/home",
+    "https://sites.google.com/central301.net/northernkanecounty/about-efe-program/administrative-council-meetings",
+    "https://sites.google.com/central301.net/northernkanecounty/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Terry Stroh",
+     "title": "Director",
+     "where": "district",
+     "source": "https://sites.google.com/central301.net/northernkanecounty/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700281",
+   "name": "Lake County Area Voc System",
+   "status": "thin_page",
+   "pages": [
+    "https://www.techcampus.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.techcampus.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "1700283",
+   "name": "Starved Rock for Voc Tech Ed",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.sravte.org/\nCall log:\nnavigating to \"http://www.sravte.org/\", waitin"
+  },
+  {
+   "id": "1700284",
+   "name": "Lincolnland Reg Del System",
+   "status": "found",
+   "pages": [
+    "https://sites.google.com/a/ltec41.org/ltec-home-website/",
+    "https://sites.google.com/a/ltec41.org/ltec-home-website/about-ltec/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "MATT PUCKETT",
+     "title": "Director",
+     "where": "district",
+     "source": "https://sites.google.com/a/ltec41.org/ltec-home-website/about-ltec/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700285",
+   "name": "Heartland Region",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tech-academy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700288",
+   "name": "Madison Co Career & Tech Ed Sys",
+   "status": "found",
+   "pages": [
+    "https://www.madisoncountycte.com/",
+    "https://www.madisoncountycte.com/about-uscontact-us"
+   ],
+   "people": [
+    {
+     "name": "Kaleb Smith",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.madisoncountycte.com/about-uscontact-us",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700289",
+   "name": "Central IL Voc Ed Coop",
+   "status": "none_listed",
+   "pages": [
+    "https://www.civec.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700292",
+   "name": "Okaw Regional Voc System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe45.net/",
+    "https://www.roe45.net/administrator-academies.html",
+    "https://www.roe45.net/contactus.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700293",
+   "name": "Two Rivers Career Educ System",
+   "status": "none_listed",
+   "pages": [
+    "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/view/tworiverscareereducationsystem/home&followup=https://sites.google.com/view/tworiverscareereducationsystem/home&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1221967857:1797694675694055"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700294",
+   "name": "Peoria Educ Reg for Empl Traing",
+   "status": "none_listed",
+   "pages": [
+    "https://perfectpeoria.com/",
+    "https://perfectpeoria.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700295",
+   "name": "United Township Area Career Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.uths.net/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700297",
+   "name": "Southwestern Illinois Career & Technical Education System",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oths.us/domain/25"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oths.us Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "1700298",
+   "name": "ESL Regional Vocational System",
+   "status": "thin_page",
+   "pages": [
+    "https://www.estl189.com/domain/37"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.estl189.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
   }
  ]
 }

@@ -6210,6 +6210,433 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4841250",
+   "name": "SPRINGLAKE-EARTH ISD",
+   "status": "found",
+   "pages": [
+    "https://www.springlake-earth.org/",
+    "https://www.springlake-earth.org/athletics.html",
+    "http://www.springlake-earth.org/directory.html"
+   ],
+   "people": [
+    {
+     "name": "Shawn Harrison",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.springlake-earth.org/athletics.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Samantha Roberson",
+     "title": "6th & 7th Math/Testing Coordinator",
+     "where": "district",
+     "source": "http://www.springlake-earth.org/directory.html",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4841340",
+   "name": "SPURGER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.spurgerisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842690",
+   "name": "THREE RIVERS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.trisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.trisd.org/documents/departments/business-office/147556",
+    "https://www.trisd.org/page/special-education",
+    "https://www.trisd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Jesse Garcia",
+     "title": "AD/Head Football Coach",
+     "where": "district",
+     "source": "https://www.trisd.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4843170",
+   "name": "TRINIDAD ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trinidadisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843560",
+   "name": "UNION HILL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.uhisd.com/",
+    "https://www.uhisd.com/91562_2",
+    "https://www.uhisd.com/25911_1",
+    "https://www.uhisd.com/86020_2",
+    "https://www.uhisd.com/ucssa"
+   ],
+   "people": [
+    {
+     "name": "Thomas Emerson",
+     "title": "Athletic Director / Head Powerlifting",
+     "where": "district",
+     "source": "https://www.uhisd.com/91562_2",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4845180",
+   "name": "WEST SABINE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.westsabineisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4846170",
+   "name": "WINK-LOVING ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wlisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4846380",
+   "name": "WOODSBORO ISD",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wisd.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wisd.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website v'"
+  },
+  {
+   "id": "4800001",
+   "name": "CROSBYTON CISD",
+   "status": "found",
+   "pages": [
+    "https://www.crosbyton.k12.tx.us/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.crosbyton.k12.tx.us/staff"
+   ],
+   "people": [
+    {
+     "name": "CARLOS MUNOZ",
+     "title": "Executive Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.crosbyton.k12.tx.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ROCKY WINN",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.crosbyton.k12.tx.us/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ALVA RODRIGUEZ",
+     "title": "Migrant Coordinator",
+     "where": "district",
+     "source": "https://www.crosbyton.k12.tx.us/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800041",
+   "name": "ADVANTAGE ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.advantageacademy.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800064",
+   "name": "CHAPARRAL STAR ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.chaparralstaracademy.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.chaparralstaracademy.com/apps/pages/index.jsp?uREC_ID=1661640&type=d&pREC_ID=1809388",
+    "https://www.chaparralstaracademy.com/apps/pages/index.jsp?uREC_ID=1661673&type=d&pREC_ID=1809453",
+    "https://www.chaparralstaracademy.com/apps/pages/index.jsp?uREC_ID=1661673&type=d&pREC_ID=1809454"
+   ],
+   "people": [
+    {
+     "name": "Tyler Nobles",
+     "title": "Director of Finance & Special Populations",
+     "where": "district",
+     "source": "https://www.chaparralstaracademy.com/apps/pages/index.jsp?uREC_ID=1661640&type=d&pREC_ID=1809388",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800109",
+   "name": "EAST TEXAS CHARTER SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.etchs.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4800171",
+   "name": "RANCH ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://raschools.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://raschools.com/special-education",
+    "https://raschools.com/directory"
+   ],
+   "people": [
+    {
+     "name": "Bree Treadway",
+     "title": "Special Populations Director",
+     "where": "district",
+     "source": "https://raschools.com/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800221",
+   "name": "EHRHART SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.ehrhartschool.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.ehrhartschool.org/administration",
+    "https://www.ehrhartschool.org/curriculum",
+    "https://www.ehrhartschool.org/departments"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Hoffpauir",
+     "title": "Secondary Principal/Director of Curriculum and Ins ...",
+     "where": "district",
+     "source": "https://www.ehrhartschool.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800251",
+   "name": "UNIVERSITY OF TEXAS ELEMENTARY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "http://utelementary.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://utelementary.org/administration/",
+    "https://utelementary.org/administration/management-board/",
+    "https://utelementary.org/administration/public-information/"
+   ],
+   "people": [
+    {
+     "name": "Andrea Menchaca, LMSW",
+     "title": "Social Work Coordinator",
+     "where": "district",
+     "source": "http://utelementary.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800253",
+   "name": "TEXAS SCH FOR THE DEAF",
+   "status": "found",
+   "pages": [
+    "https://www.tsd.texas.gov/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=170905&type=d",
+    "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4446558&type=d",
+    "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4476625&type=d"
+   ],
+   "people": [
+    {
+     "name": "Erin Bunce",
+     "title": "Supervisor of Special Education/Admissions",
+     "where": "district",
+     "source": "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4446558&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Lee Godbold",
+     "title": "Supervisor of Sign Language Services",
+     "where": "district",
+     "source": "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4446558&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Mowell",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4446558&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Sandstrom-Hill",
+     "title": "Supervisor of Educational Services",
+     "where": "district",
+     "source": "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4446558&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Brian Sipek",
+     "title": "Supervisor of Family Services",
+     "where": "district",
+     "source": "https://www.tsd.texas.gov/apps/pages/index.jsp?uREC_ID=4446558&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800255",
+   "name": "EAST FORT WORTH MONTESSORI ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.efwma.org/",
+    "https://www.efwma.org/about-efwma/administration-staff"
+   ],
+   "people": [
+    {
+     "name": "Ms. Deborah Dahman",
+     "title": "MTSS/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.efwma.org/about-efwma/administration-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Arelis Santiago-Nieves",
+     "title": "District Montessori Certified Coordinator",
+     "where": "district",
+     "source": "https://www.efwma.org/about-efwma/administration-staff",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801459",
+   "name": "LEGACY SCHOOL OF SPORT SCIENCES",
+   "status": "found",
+   "pages": [
+    "https://www.legacycmhs.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.legacycmhs.org/special-education",
+    "https://www.legacycmhs.org/sports-coaching-administration",
+    "https://www.legacycmhs.org/impact-players-faculty-staff"
+   ],
+   "people": [
+    {
+     "name": "Celina Reed",
+     "title": "Special Populations Coordinator",
+     "where": "district",
+     "source": "https://www.legacycmhs.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Bradley, Charlene",
+     "title": "Athletic Coordinator/Testing Coordinator",
+     "where": "district",
+     "source": "https://www.legacycmhs.org/impact-players-faculty-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Fisk, Patty",
+     "title": "Coordinator of Parent Involvement and Community Engagement",
+     "where": "district",
+     "source": "https://www.legacycmhs.org/impact-players-faculty-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Wiltz, Helen",
+     "title": "Counselor | Testing Coordinator | Dual Credit Counselor",
+     "where": "district",
+     "source": "https://www.legacycmhs.org/impact-players-faculty-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801467",
+   "name": "PROMESA ACADEMY CHARTER SCHOOL",
+   "status": "none_listed",
+   "pages": [
+    "https://www.promesaacademy.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.promesaacademy.org/our-curriculum",
+    "https://www.promesaacademy.org/contact-3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801474",
+   "name": "DORAL ACADEMY OF TEXAS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.doralacademytx.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.doralacademytx.com/",
+    "https://www.doralacademytx.com/departments/sped/home",
+    "https://www.doralacademytx.com/contact-us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

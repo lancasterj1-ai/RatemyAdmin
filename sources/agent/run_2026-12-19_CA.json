@@ -5740,6 +5740,342 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601607",
+   "name": "Summit Leadership Academy-High Desert District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.slahd.com/",
+    "https://www.slahd.com/",
+    "https://www.slahd.com/apps/spotlightmessages/1582",
+    "https://www.slahd.com/apps/contact/",
+    "https://www.slahd.com/apps/pages/index.jsp?uREC_ID=140252&type=d&pREC_ID=323242"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601609",
+   "name": "Sierra Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.sierracharter.org/",
+    "https://www.sierracharter.org/contactus",
+    "https://www.sierracharter.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Stewart, Dwayne",
+     "title": "Director of Assessment and Technology Support",
+     "where": "district",
+     "source": "https://www.sierracharter.org/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601610",
+   "name": "Redwood Collegiate Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.caredwoods.org/",
+    "http://caredwoods.org/District/Department/2-Accelerated-Achievement-Academy",
+    "http://caredwoods.org/District/Department/3-Redwood-Academy-of-Ukiah",
+    "https://caredwoods.org/District/Department/1-Board-of-Directors/2231-2026-27.html",
+    "https://caredwoods.org/District/Department/2-Accelerated-Achievement-Academy"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601611",
+   "name": "Orange County Workforce Innovation High District",
+   "status": "none_listed",
+   "pages": [
+    "https://innovationhigh.org/",
+    "https://innovationhigh.org/contact-us",
+    "https://innovationhigh.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601613",
+   "name": "Fenton STEM Acad: Elem CTR for Sci Tech Engr and Math DIST",
+   "status": "thin_page",
+   "pages": [
+    "https://stem.fentoncharter.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'stem.fentoncharter.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0601614",
+   "name": "Envision Academy for Arts & Technology District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.envisionscienceoakland.org/enroll/english",
+    "https://www.envisionscienceoakland.org/student-support-services",
+    "https://www.envisionscienceoakland.org/contact",
+    "https://www.envisionscienceoakland.org/our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601616",
+   "name": "California Virtual Academy at Fresno District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601617",
+   "name": "Lennox Mathematics Science and Technology Academy District",
+   "status": "found",
+   "pages": [
+    "http://lennoxacademy.org/",
+    "https://lennoxacademy.org/admissions",
+    "https://lennoxacademy.org/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Jimenez",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://lennoxacademy.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Lomeli",
+     "title": "Director of Instruction & Curriculum",
+     "where": "district",
+     "source": "https://lennoxacademy.org/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Rodriguez",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://lennoxacademy.org/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601619",
+   "name": "KIPP Heartwood Academy District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-heartwood/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601621",
+   "name": "Rocketship Discovery Prep District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocketshipschools.org/en/schools/discovery-prep/",
+    "https://www.rocketshipschools.org/en/about/leadership/",
+    "https://www.rocketshipschools.org/parent-leadership/",
+    "https://www.rocketshipschools.org/en/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601622",
+   "name": "High Tech Middle North County District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601624",
+   "name": "Animo Legacy Charter Middle District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/legacy"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0601625",
+   "name": "Alta Vista Innovation High District",
+   "status": "none_listed",
+   "pages": [
+    "https://innovationaltavista.org/",
+    "https://innovationaltavista.org/",
+    "https://innovationaltavista.org/contact-us",
+    "https://innovationaltavista.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601626",
+   "name": "KIPP San Francisco Bay Academy District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-san-francisco-bay-academy/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601627",
+   "name": "Innovations Academy District",
+   "status": "found",
+   "pages": [
+    "https://innovationsacademy.org/",
+    "https://innovationsacademy.org/blog/2026/09/meet-assistant-director-emily-luscomb/",
+    "https://innovationsacademy.org/our-programs/academic-curriculum/",
+    "https://innovationsacademy.org/our-programs/social-emotional-curriculum/",
+    "https://innovationsacademy.org/about-us/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Lisa Smith",
+     "title": "special education coordinator",
+     "where": "district",
+     "source": "https://innovationsacademy.org/our-programs/social-emotional-curriculum/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jen",
+     "title": "Reading Specialist, ELL & Title 1 Coordinator",
+     "where": "district",
+     "source": "https://innovationsacademy.org/about-us/our-team/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601628",
+   "name": "ABLE Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.ablecharter.com/",
+    "https://www.ablecharter.com/apps/pages/index.jsp?uREC_ID=4361271&type=d&pREC_ID=2560410",
+    "https://www.ablecharter.com/apps/pages/index.jsp?uREC_ID=4361283&type=d&pREC_ID=2560409",
+    "https://www.ablecharter.com/apps/staff",
+    "https://www.ablecharter.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Kerri Scroope",
+     "title": "Secondary Principal / Athletic Director",
+     "where": "district",
+     "source": "https://www.ablecharter.com/apps/pages/index.jsp?uREC_ID=4361283&type=d&pREC_ID=2560409",
+     "confidence": "high"
+    },
+    {
+     "name": "Flower Hagele",
+     "title": "ELOP Coordinator",
+     "where": "district",
+     "source": "https://www.ablecharter.com/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Karen Spurgeon",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.ablecharter.com/apps/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jason Velo",
+     "title": "Director of Student Data and Metrics",
+     "where": "district",
+     "source": "https://www.ablecharter.com/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601629",
+   "name": "Sage Oak Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sageoak.education/",
+    "https://www.sageoak.education/",
+    "https://www.sageoak.education/about-learning-programs/personalized-learning-academy-curriculum/",
+    "https://www.sageoak.education/about-learning-programs/virtual-learning-academy/high-school-curriculum/",
+    "https://www.sageoak.education/about-learning-programs/virtual-learning-academy/virtual-learning-academy-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601630",
+   "name": "Magnolia Science Academy Bell District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601631",
+   "name": "Trivium Charter School Adventure District",
+   "status": "none_listed",
+   "pages": [
+    "https://triviumcharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601632",
+   "name": "Pacific View Charter 2.0 District",
+   "status": "none_listed",
+   "pages": [
+    "https://pacificviewcharter.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

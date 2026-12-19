@@ -6258,6 +6258,164 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "2608730",
+   "name": "Charlevoix Public Schools",
+   "status": "found",
+   "pages": [
+    "https://www.rayder.net//",
+    "https://www.rayder.net/schools/charlevoix-elementary/our-staff/",
+    "https://www.rayder.net/schools/charlevoix-mshs/our-staff/",
+    "https://www.rayder.net/staff-directory/"
+   ],
+   "people": [
+    {
+     "name": "Katie Beaudoin",
+     "title": "Director, Little Rayders Preschool",
+     "where": "Charlevoix Elementary School",
+     "source": "https://www.rayder.net/schools/charlevoix-elementary/our-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "April Wadkins",
+     "title": "Supervisor, Rayder Kids Club",
+     "where": "Charlevoix Elementary School",
+     "source": "https://www.rayder.net/schools/charlevoix-elementary/our-staff/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Tammy Legenza",
+     "title": "Focus Room Supervisor",
+     "where": "Charlevoix Elementary School",
+     "source": "https://www.rayder.net/schools/charlevoix-elementary/our-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alex Tiseo",
+     "title": "Athletic Director",
+     "where": "Charlevoix Middle/High School",
+     "source": "https://www.rayder.net/schools/charlevoix-mshs/our-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandra Braddock",
+     "title": "Instructional Support Coordinator",
+     "where": "district",
+     "source": "https://www.rayder.net/staff-directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2618360",
+   "name": "Hillman Community Schools",
+   "status": "found",
+   "pages": [
+    "https://www.hillmanschools.com/",
+    "https://www.hillmanschools.com/athletics/",
+    "https://www.hillmanschools.com/district-office/staff-directory/",
+    "https://www.hillmanschools.com/district-office/board-of-education/neola-bylaws-admin-policies/",
+    "https://www.hillmanschools.com/district-office/operations-department/"
+   ],
+   "people": [
+    {
+     "name": "Eric Muszynski",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hillmanschools.com/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "2680920",
+   "name": "C.O.O.R. ISD",
+   "status": "found",
+   "pages": [
+    "https://www.coorisd.net//",
+    "https://www.coorisd.net/about-us/staff-directory/",
+    "https://www.coorisd.net/our-district/administration/",
+    "https://www.coorisd.net/about-us/se-staff/",
+    "https://www.coorisd.net/educational-services/general-education/leadership-systems/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Katie Harris",
+     "title": "Director of Instructional Services",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melisa Akers, Ed.S.",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeffrey Matheney, M. Ed.",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Keith",
+     "title": "Director of Early Childhood",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kimberly Young, M.Ed.",
+     "title": "Early On Coordinator",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Naomi Clouse",
+     "title": "Student Support System Coordinator",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Culton-Ekstrom, M.A., L.L.P.",
+     "title": "Behavioral Health Coordinator",
+     "where": "district",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kerri Smitz",
+     "title": "Transition Coordinator",
+     "where": "COOR Educational Center",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michael Evans",
+     "title": "CEPD Director / Principal",
+     "where": "CATIC",
+     "source": "https://www.coorisd.net/about-us/staff-directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

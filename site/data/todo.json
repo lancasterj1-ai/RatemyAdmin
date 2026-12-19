@@ -5760,6 +5760,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601613",
+"name": "Fenton STEM Acad: Elem CTR for Sci Tech Engr and Math DIST",
+"web": "http://stem.fentoncharter.net/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601622",
+"name": "High Tech Middle North County District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601624",
+"name": "Animo Legacy Charter Middle District",
+"web": "http://ca.greendot.org/legacy",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -10492,6 +10528,66 @@
 "lid": "1700235",
 "name": "Career Educ Assoc of N Central IL",
 "web": "http://www.ceanci.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1700265",
+"name": "Ohio & Wabash Valley Reg Voc Sys",
+"web": "http://www.roe20.org/partners/ohio-and-wabash-valley-regional-vocational-system",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1700273",
+"name": "Delabar CTE System",
+"web": "http://www.roe33.net/careerandtechnicaleducation",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1700281",
+"name": "Lake County Area Voc System",
+"web": "http://www.techcampus.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1700297",
+"name": "Southwestern Illinois Career & Technical Education System",
+"web": "http://www.oths.us/domain/25",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1700298",
+"name": "ESL Regional Vocational System",
+"web": "http://www.estl189.com/domain/37",
 "why": [
 "ai"
 ],
@@ -24036,6 +24132,66 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3621540",
+"name": "FIRE ISLAND UNION FREE SCHOOL DISTRICT",
+"web": "http://www.fi.k12.ny.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3623340",
+"name": "POCANTICO HILLS CENTRAL SCHOOL DISTRICT",
+"web": "http://pocantico.pocanticohills.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3624930",
+"name": "ROMULUS CENTRAL SCHOOL DISTRICT",
+"web": "http://www.romuluscsd.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3626130",
+"name": "SCHROON LAKE CENTRAL SCHOOL DISTRICT",
+"web": "http://www.schroonschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3626640",
+"name": "SHELTER ISLAND UNION FREE SCHOOL DISTRICT",
+"web": "http://www.shelterisland.k12.ny.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -26488,6 +26644,42 @@
 "lid": "3905160",
 "name": "Tri-County Career Center",
 "web": "http://www.tricounty.cc",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3910072",
+"name": "Career Prep Virtual High School. Inc.",
+"web": "http://www.careerprepvirtual.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3910129",
+"name": "The Wayfinder School",
+"web": "http://thewayfinderschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3910130",
+"name": "Capital City Classical School",
+"web": "http://capitalcityclassical.org",
 "why": [
 "ai"
 ],
@@ -33550,6 +33742,18 @@
 "schools": 2,
 "blockedSchools": 0,
 "hasSup": false
+},
+{
+"st": "TX",
+"lid": "4846380",
+"name": "WOODSBORO ISD",
+"web": "http://www.wisd.net/",
+"why": [
+"ai"
+],
+"schools": 2,
+"blockedSchools": 0,
+"hasSup": true
 },
 {
 "st": "TX",
