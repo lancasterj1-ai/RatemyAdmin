@@ -10458,6 +10458,503 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0601996",
+   "name": "Yuba City Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://yubacitycharter.org/",
+    "https://yubacitycharter.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601998",
+   "name": "Five Keys Charter (SF Sheriff's) District",
+   "status": "found",
+   "pages": [
+    "https://www.fivekeyscharter.org/",
+    "https://www.fivekeyscharter.org/the-good-news/aaron-roses-full-circle-journey-of-transformation-leadership-and-empowerment",
+    "https://www.fivekeyscharter.org/contact-us",
+    "https://www.fivekeyscharter.org/contact-us-btm-nav",
+    "https://www.fivekeyscharter.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "CAITLIN FERGUSON",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "DR. ERICA YOUNG-JACKSON",
+     "title": "Director of Career & Technical Education (CTE)",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "DOROTHY VELASCO",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "GABRIELA FARIAS",
+     "title": "Director of Technology & Assessments",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "CHRIS FAUCHER, M.A., M.S.",
+     "title": "Assistant Director of Career Technical Education, E.A.T. Program",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601999",
+   "name": "Three Rivers Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://sites.google.com/trcschool.org/threeriverscharterschool",
+    "https://sites.google.com/trcschool.org/threeriverscharterschool/programs/student-support",
+    "https://sites.google.com/trcschool.org/threeriverscharterschool/about-us/join-our-team",
+    "https://sites.google.com/trcschool.org/threeriverscharterschool/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602000",
+   "name": "Camino Nuevo High #2 District",
+   "status": "found",
+   "pages": [
+    "https://www.caminonuevo.org/apps/pages/index.jsp?urec_id=3531021&type=d&prec_id=2410417&",
+    "https://www.caminonuevo.org/apps/pages/index.jsp?uREC_ID=1998795&type=d",
+    "https://www.caminonuevo.org/apps/pages/index.jsp?uREC_ID=259901&type=d&pREC_ID=590165",
+    "https://www.caminonuevo.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Yanet Villanueva",
+     "title": "Interim Student and Family Services Coordinator",
+     "where": "Camino Nuevo High School \u2013 Dalzell Lance Campus",
+     "source": "https://www.caminonuevo.org/apps/pages/index.jsp?urec_id=3531021&type=d&prec_id=2410417&",
+     "confidence": "high"
+    },
+    {
+     "name": "Rodrigo Orellana",
+     "title": "Intervention Coordinator",
+     "where": "Camino Nuevo High School \u2013 Dalzell Lance Campus",
+     "source": "https://www.caminonuevo.org/apps/pages/index.jsp?urec_id=3531021&type=d&prec_id=2410417&",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Hsieh",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Harry Shin",
+     "title": "Director of Mathematics",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Colleen Trejo",
+     "title": "Senior Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandra Barillas",
+     "title": "Director of Mental Health",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602001",
+   "name": "NextGeneration STEAM Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riacademies.net/steam",
+    "https://www.riacademies.net/steam_staff-directory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602002",
+   "name": "Old Town Academy K-8 Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.oldtownacademy.org/",
+    "https://www.oldtownacademy.org/apps/pages/curriculum/core-knowledge",
+    "https://www.oldtownacademy.org/apps/pages/index.jsp?uREC_ID=2664317&type=d&pREC_ID=2278721",
+    "https://www.oldtownacademy.org/apps/pages/contact",
+    "https://www.oldtownacademy.org/apps/pages/index.jsp?uREC_ID=2660335&type=d&pREC_ID=2278616"
+   ],
+   "people": [
+    {
+     "name": "Robin Flores",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.oldtownacademy.org/apps/pages/index.jsp?uREC_ID=2664317&type=d&pREC_ID=2278721",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602003",
+   "name": "Natomas Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.natomascharter.org/",
+    "https://www.natomascharter.org/apps/pages/index.jsp?uREC_ID=3767967&type=d",
+    "https://www.natomascharter.org/apps/pages/index.jsp?uREC_ID=3767977&type=d&pREC_ID=2443254",
+    "https://www.natomascharter.org/apps/pages/index.jsp?uREC_ID=4420424&type=d",
+    "https://www.natomascharter.org/apps/pages/index.jsp?uREC_ID=3767977&type=d&pREC_ID=2444157"
+   ],
+   "people": [
+    {
+     "name": "Laura Bariel",
+     "title": "Teaching and Learning Director",
+     "where": "district",
+     "source": "https://www.natomascharter.org/apps/pages/index.jsp?uREC_ID=3767977&type=d&pREC_ID=2443254",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Kahler",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.natomascharter.org/apps/pages/index.jsp?uREC_ID=3767977&type=d&pREC_ID=2443254",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602004",
+   "name": "Ednovate - Esperanza College Prep District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ednovate.org/esperanza",
+    "https://www.ednovate.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602005",
+   "name": "Julian Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://julian.jcs-inc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602006",
+   "name": "Northwest Prep Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.pousd.org/",
+    "https://www.pousd.org/departments.html",
+    "https://www.pousd.org/student-support-services.html",
+    "https://www.pousd.org/contact-us.html",
+    "https://www.pousd.org/district-office-staff.html"
+   ],
+   "people": [
+    {
+     "name": "Tracy Whitaker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.pousd.org/student-support-services.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Venegas",
+     "title": "Director of Innovative Learning",
+     "where": "district",
+     "source": "https://www.pousd.org/district-office-staff.html",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602007",
+   "name": "Pasadena Rosebud Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.rosebudacademy.com/",
+    "https://www.rosebudacademy.com/apps/departments/index.jsp?show=CLU",
+    "https://www.rosebudacademy.com/apps/contact/",
+    "https://www.rosebudacademy.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Robin Turrentine",
+     "title": "Director of Community & Student Affairs",
+     "where": "district",
+     "source": "https://www.rosebudacademy.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rocio Galindo",
+     "title": "Afterschool Coordinator",
+     "where": "district",
+     "source": "https://www.rosebudacademy.com/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602008",
+   "name": "Gateway College and Career Academy District",
+   "status": "found",
+   "pages": [
+    "https://riversidegcca.org/",
+    "https://riversidegcca.org/administration/",
+    "https://riversidegcca.org/",
+    "https://riversidegcca.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Andrea Zacarias",
+     "title": "Director of Student Success Systems",
+     "where": "district",
+     "source": "https://riversidegcca.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jenifer Padilla Arellano",
+     "title": "Director of Student Engagement / Persistence",
+     "where": "district",
+     "source": "https://riversidegcca.org/administration/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602009",
+   "name": "Sycamore Academy of Science and Cultural Arts District",
+   "status": "found",
+   "pages": [
+    "https://www.sycamoreacademycharter.org/",
+    "https://www.sycamoreacademycharter.org/",
+    "https://www.sycamoreacademycharter.org/apps/pages/index.jsp?uREC_ID=2695267&type=d",
+    "https://www.sycamoreacademycharter.org/apps/pages/index.jsp?uREC_ID=4403937&type=d",
+    "https://www.sycamoreacademycharter.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Barbara Hale, Ed.D.",
+     "title": "Executive Director, SPED Director",
+     "where": "district",
+     "source": "https://www.sycamoreacademycharter.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602011",
+   "name": "UNIV Preparation Charter School at CSU Channel Islands DIST",
+   "status": "thin_page",
+   "pages": [
+    "https://universitycharterschools.csuci.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'universitycharterschools.csuci.edu Performing security verification This website uses a security service to protect against malicious bots. This page is display'"
+  },
+  {
+   "id": "0602012",
+   "name": "Golden Valley Charter District",
+   "status": "found",
+   "pages": [
+    "https://goldenvcs.org/",
+    "https://goldenvcs.org/our-community/our-people/gvcs-leadership-and-support-staff",
+    "https://goldenvcs.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Katie Reyes-Salcedo",
+     "title": "Director of Curriculum/Assessment",
+     "where": "district",
+     "source": "https://goldenvcs.org/our-community/our-people/gvcs-leadership-and-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Tristyne White",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://goldenvcs.org/our-community/our-people/gvcs-leadership-and-support-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602013",
+   "name": "Yu Ming Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.yumingschool.org/",
+    "https://www.yumingschool.org/our-model/mandarin-immersion/",
+    "https://www.yumingschool.org/",
+    "https://www.yumingschool.org/join-our-team/",
+    "https://www.yumingschool.org/our-team/"
+   ],
+   "people": [
+    {
+     "name": "Crystal Simmons",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.yumingschool.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Lee",
+     "title": "Associate Director of Academics (English)",
+     "where": "district",
+     "source": "https://www.yumingschool.org/our-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wenting Wang",
+     "title": "Director of Academics (Mandarin)",
+     "where": "district",
+     "source": "https://www.yumingschool.org/our-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602014",
+   "name": "Nord Country District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.nordcountryschool.org/",
+    "https://www.nordcountryschool.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602015",
+   "name": "King-Chavez Community Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sandiegoneighborhoodofschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602016",
+   "name": "Oxford Day Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://oxforddayacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Database Error'; text: 'Error establishing a database connection'"
+  },
+  {
+   "id": "0602017",
+   "name": "KIPP Promesa Prep District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/promesa/index",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

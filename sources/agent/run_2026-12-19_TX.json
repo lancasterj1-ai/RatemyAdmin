@@ -12887,6 +12887,509 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4834550",
+   "name": "PECOS-BARSTOW-TOYAH ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pbtisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.pbtisd.net/documents/about/policies/administrative-regulations/519519",
+    "https://www.pbtisd.net/documents/about/school-board/administrative-regulations/519519",
+    "https://www.pbtisd.net/documents/departments/academics/course-selection-guides/597794"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4835130",
+   "name": "PLEASANT GROVE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.pgisd.net/",
+    "https://www.pgisd.net/athletics-home",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.pgisd.net/424926_2",
+    "https://www.pgisd.net/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Patty Jameson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.pgisd.net/424926_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonathan Darby",
+     "title": "Athletics Director, Head Football Coach",
+     "where": "district",
+     "source": "https://www.pgisd.net/athletics-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Collvins",
+     "title": "Assistant Athletics Director, Head Volleyball Coach",
+     "where": "district",
+     "source": "https://www.pgisd.net/athletics-home",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Riley Fincher",
+     "title": "Assistant Athletics Director, Head Baseball Coach",
+     "where": "district",
+     "source": "https://www.pgisd.net/athletics-home",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4836240",
+   "name": "QUINLAN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.quinlanisd.net/",
+    "https://www.quinlanisd.net/apps/staff/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.quinlanisd.net/apps/pages/index.jsp?uREC_ID=360668&type=d&pREC_ID=783636",
+    "https://www.quinlanisd.net/apps/pages/index.jsp?uREC_ID=380579&type=d&pREC_ID=865706"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Bruton",
+     "title": "Elementary Curriculum Director",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marty Filip",
+     "title": "Director of Fine Arts/Bands",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Gibson",
+     "title": "QISD Learning Center Director/Blue Belles Assistant Director",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alice Lafferty",
+     "title": "Director of Secondary Instruction",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Tull",
+     "title": "PRIDE/SLP Director",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kathleen Witte",
+     "title": "Director of Family and Community Engagement and EL Support",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Todd Wallace",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Hayley Murphy",
+     "title": "Afterschool/Friday Program Director",
+     "where": "district",
+     "source": "https://www.quinlanisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4829760",
+   "name": "MCDADE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.mcdadeisd.com/",
+    "https://www.mcdadeisd.com/staff?page_no=4",
+    "https://www.mcdadeisd.com/staff?page_no=3",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.mcdadeisd.com/page/instructional-services"
+   ],
+   "people": [
+    {
+     "name": "GINA SANDERS",
+     "title": "Curriculum Director & Testing Coordinator",
+     "where": "district",
+     "source": "https://www.mcdadeisd.com/staff?page_no=4",
+     "confidence": "high"
+    },
+    {
+     "name": "JILL SMITH-MOTT",
+     "title": "Director of Counseling Services",
+     "where": "district",
+     "source": "https://www.mcdadeisd.com/staff?page_no=4",
+     "confidence": "high"
+    },
+    {
+     "name": "JONATHAN WELLS",
+     "title": "Athletic Director & Secondary Teacher Athletics",
+     "where": "district",
+     "source": "https://www.mcdadeisd.com/staff?page_no=4",
+     "confidence": "high"
+    },
+    {
+     "name": "ALLISON MOUSER",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.mcdadeisd.com/staff?page_no=3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4838430",
+   "name": "SABINAL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sabinalisd.net/",
+    "https://www.sabinalisd.net/staff-directory",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.sabinalisd.net/special-education"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Melton",
+     "title": "Director of Curriculum & School Improvement",
+     "where": "district",
+     "source": "https://www.sabinalisd.net/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Hank Stiteler",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.sabinalisd.net/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4834290",
+   "name": "PARIS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.parisisd.net/",
+    "https://www.parisisd.net/238654_2",
+    "https://www.parisisd.net/146932_3",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.parisisd.net/144086_3"
+   ],
+   "people": [
+    {
+     "name": "Steven Hohenberger",
+     "title": "Athletic Director and Head Football Coach",
+     "where": "district",
+     "source": "https://www.parisisd.net/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Stapleton, Kelly",
+     "title": "Director, Career & Technology Education",
+     "where": "district",
+     "source": "https://www.parisisd.net/238654_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ray, Jennifer",
+     "title": "Director Elementary Education & Coordinator G/T Programs",
+     "where": "district",
+     "source": "https://www.parisisd.net/238654_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Graham, D'Anna",
+     "title": "Director, Special Services",
+     "where": "district",
+     "source": "https://www.parisisd.net/238654_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Duncan, Brad",
+     "title": "Director, State/Federal Programs",
+     "where": "district",
+     "source": "https://www.parisisd.net/238654_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Williams, Eva",
+     "title": "Director, Head Start",
+     "where": "district",
+     "source": "https://www.parisisd.net/238654_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Ackley, Karol",
+     "title": "State/Federal Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.parisisd.net/146932_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Munguia, Yesica",
+     "title": "Bilingual/ESL Coordinator",
+     "where": "district",
+     "source": "https://www.parisisd.net/146932_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Pickerill, Lidia",
+     "title": "Parent & Family Engagement Coordinator/Grant Facilitator",
+     "where": "district",
+     "source": "https://www.parisisd.net/146932_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4828350",
+   "name": "LOUISE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.louiseisd.org/",
+    "https://www.louiseisd.org/faculty/listing",
+    "https://www.txel.org/dlgc",
+    "https://www.louiseisd.org/district/schools/curriculum_and_instruction",
+    "https://www.louiseisd.org/parents/special_education_resources"
+   ],
+   "people": [
+    {
+     "name": "Brenna Crane",
+     "title": "District Assistant Principal Testing / Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.louiseisd.org/faculty/listing",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Denise Weber",
+     "title": "GT Coordinator / Teacher",
+     "where": "district",
+     "source": "https://www.louiseisd.org/faculty/listing",
+     "confidence": "high"
+    },
+    {
+     "name": "Cameron Murrah",
+     "title": "Athletic Dir./ Head Football Coach",
+     "where": "district",
+     "source": "https://www.louiseisd.org/faculty/listing",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4825680",
+   "name": "KINGSVILLE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.kingsvilleisd.com/",
+    "https://www.kingsvilleisd.com/apps/staff/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.kingsvilleisd.com/apps/pages/index.jsp?uREC_ID=252642&type=d",
+    "https://www.kingsvilleisd.com/apps/pages/index.jsp?uREC_ID=252643&type=d"
+   ],
+   "people": [
+    {
+     "name": "Dr. Hilda Arnold",
+     "title": "Director of School Improvement",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Bayless",
+     "title": "Executive Director of Support Programs",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ms. Claudia Cadena",
+     "title": "Interim Special Education Director",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Ashley DeLaRosa",
+     "title": "CIS Prevention Coordinator",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Barbie Ezell",
+     "title": "PT SPED Coordinator",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Jennifer Flowers",
+     "title": "Director of Instruction, Grants, and Innovation",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Marcus Graham",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.kingsvilleisd.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4839990",
+   "name": "SHELDON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sheldonisd.com/",
+    "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Joseph",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Shlena Freeman",
+     "title": "Elementary ELA Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Rocio Castillo",
+     "title": "Elementary ELA Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Marilu Villarreal",
+     "title": "Elementary Math Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Moore",
+     "title": "Elementary Math Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon Jackson",
+     "title": "Elementary Science Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Diztorsha Lavan",
+     "title": "Social Studies Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Charity Bostick",
+     "title": "ELA Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Angelia Cornelius",
+     "title": "Secondary Math Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Wayne Richardson",
+     "title": "Secondary Math Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    },
+    {
+     "name": "Saleen Mitchell",
+     "title": "Secondary Science Coordinator",
+     "where": "district",
+     "source": "https://www.sheldonisd.com/departments/academics/curriculum-instruction",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4830390",
+   "name": "MESQUITE ISD",
+   "status": "unreachable",
+   "pages": [
+    "https://www.mesquiteisd.org/",
+    "https://www.mesquiteisd.org/central-administration",
+    "https://www.mesquiteisd.org/143230_3",
+    "https://www.mesquiteisd.org/143874_3",
+    "https://www.mesquiteisd.org/145002_3"
+   ],
+   "people": [],
+   "note": "JSONDecodeError: Expecting ',' delimiter: line 1 column 5096 (char 5095)"
   }
  ]
 }

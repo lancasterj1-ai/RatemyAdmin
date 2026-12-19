@@ -6492,6 +6492,30 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602011",
+"name": "UNIV Preparation Charter School at CSU Channel Islands DIST",
+"web": "http://universitycharterschools.csuci.edu",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602016",
+"name": "Oxford Day Academy District",
+"web": "http://www.oxforddayacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
