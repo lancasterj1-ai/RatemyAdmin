@@ -8094,6 +8094,1389 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3904732",
+   "name": "Hamilton County ESC",
+   "status": "found",
+   "pages": [
+    "https://www.hcesc.org/",
+    "https://www.hcesc.org/contact/",
+    "https://www.hcesc.org/2026-2027-school-psychology-department-meeting-4-review-of-updated-forms-4-9-2027/",
+    "https://www.hcesc.org/elevate-leadership-community-2-9-2027/",
+    "https://www.hcesc.org/elevate-leadership-community-4-13-2027/"
+   ],
+   "people": [
+    {
+     "name": "Mindy Fischer",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Liz Fenimore",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Abby Hanlon",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Paul Smith",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Stacie McMahon",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sandy Crowell",
+     "title": "Supervisor",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lisa Miller",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Bre Warden",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Michael Eckert",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Joan Lawrence",
+     "title": "Director",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Brown",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Melissa Heitzman",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Julie Hauck",
+     "title": "Coordinator",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Maggie Tapia",
+     "title": "Transition Coordinators",
+     "where": "district",
+     "source": "https://www.hcesc.org/contact/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904791",
+   "name": "Lawrence County ESC",
+   "status": "found",
+   "pages": [
+    "http://lawrencecountyesc.com/",
+    "https://lawrencecountyesc.com/esc-office-staff/",
+    "https://lawrencecountyesc.com/category/student-services/",
+    "https://lawrencecountyesc.com/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Julie Mayo",
+     "title": "School Psychology Coordinator",
+     "where": "district",
+     "source": "https://lawrencecountyesc.com/esc-office-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Gretta Taylor",
+     "title": "Student Services / Assistant Supervisor",
+     "where": "district",
+     "source": "https://lawrencecountyesc.com/esc-office-staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Andy Lovejoy",
+     "title": "Gifted Supervisor",
+     "where": "district",
+     "source": "https://lawrencecountyesc.com/esc-office-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gretta Taylor",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://lawrencecountyesc.com/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910098",
+   "name": "Seneca County Board of DD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.senecadd.org/",
+    "https://www.senecadd.org/ssa/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904609",
+   "name": "Edgewood City School District",
+   "status": "found",
+   "pages": [
+    "https://www.edgewoodschools.com/",
+    "https://edgewood.headlinesadx.com/athletic-department-staff/",
+    "https://www.edgewoodschools.com/curriculum",
+    "https://www.edgewoodschools.com/departments",
+    "https://www.edgewoodschools.com/special-services"
+   ],
+   "people": [
+    {
+     "name": "Scott Clemmons",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://edgewood.headlinesadx.com/athletic-department-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alesia Beckett",
+     "title": "DIRECTOR OF Curriculum",
+     "where": "district",
+     "source": "https://www.edgewoodschools.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Josh Stapleton",
+     "title": "Coordinator of Gifted and Learning District Test Coordinator",
+     "where": "district",
+     "source": "https://www.edgewoodschools.com/curriculum",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Lindsay White",
+     "title": "DIRECTOR OF SPECIAL SERVICES",
+     "where": "district",
+     "source": "https://www.edgewoodschools.com/special-services",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904912",
+   "name": "Eastern Local School District",
+   "status": "found",
+   "pages": [
+    "https://www.ep.k12.oh.us/",
+    "https://www.ep.k12.oh.us/staff?page_no=3",
+    "https://www.ep.k12.oh.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Tiffany Diddle",
+     "title": "Special Education Coordinator/School Psychologist",
+     "where": "district",
+     "source": "https://www.ep.k12.oh.us/staff?page_no=3",
+     "confidence": "high"
+    },
+    {
+     "name": "Rob Day",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ep.k12.oh.us/staff?page_no=3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904947",
+   "name": "Ontario Local",
+   "status": "found",
+   "pages": [
+    "http://www.ontarioschools.org/",
+    "http://www.ontarioschools.org/staff/professional-development/",
+    "http://www.ontarioschools.org/athletics/",
+    "http://www.ontarioschools.org/board/"
+   ],
+   "people": [
+    {
+     "name": "Ethan Pensante",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://www.ontarioschools.org/athletics/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905070",
+   "name": "North Baltimore Local",
+   "status": "found",
+   "pages": [
+    "https://www.nbls.org/",
+    "https://www.nbls.org/staff-directory",
+    "https://www.nbls.org/athletics",
+    "https://www.nbls.org/district/central-office",
+    "https://www.nbls.org/district/special-education"
+   ],
+   "people": [
+    {
+     "name": "Rod Hopton",
+     "title": "Special Ed Director",
+     "where": "district",
+     "source": "https://www.nbls.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Rod Hopton",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://www.nbls.org/district/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Davis",
+     "title": "Athletic Director",
+     "where": "Middle/High School",
+     "source": "https://www.nbls.org/staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Dan Davis",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.nbls.org/athletics",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901618",
+   "name": "Buckeye Community School",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Biehl",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator",
+     "where": "Fremont",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator",
+     "where": "London",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lori Cope",
+     "title": "Driver Education Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Winter Dojcinovski",
+     "title": "Arts Program & Marketing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901632",
+   "name": "Buckeye Community School - London",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator Mansfield & Marion",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Biehl",
+     "title": "Career Coordinator Fremont, Lima & Tiffin",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator All locations",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator Marion",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator Marion",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator Fremont",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Winter Dojcinovski",
+     "title": "Arts Program & Marketing Coordinator All locations",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator Mansfield & Marion",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education All locations",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director All locations",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator London",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3901633",
+   "name": "Buckeye Community School - Marion",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Biehl",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator",
+     "where": "Fremont",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator",
+     "where": "London",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910051",
+   "name": "Buckeye Community School - Fremont",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Cope",
+     "title": "Driver Education Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator",
+     "where": "Fremont",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Winter Dojcinovski",
+     "title": "Arts Program & Marketing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Biehl",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator",
+     "where": "London",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910073",
+   "name": "Buckeye Community School - Springfield",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Biehl",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Cope",
+     "title": "Driver Education Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Winter Dojcinovski",
+     "title": "Arts Program & Marketing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910142",
+   "name": "Buckeye Community School - Lima",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mollie Biehl",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator",
+     "where": "London",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910143",
+   "name": "Buckeye Community School - Tiffin",
+   "status": "found",
+   "pages": [
+    "https://www.buckeyecs.org/",
+    "https://www.buckeyecs.org/directory"
+   ],
+   "people": [
+    {
+     "name": "Diana Barthlow",
+     "title": "Associate Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Brett Ballinger",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Cahalan",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Crystal Durain",
+     "title": "Special Education Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Devin Durain",
+     "title": "Student Support Coordinator",
+     "where": "Marion",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Dziak",
+     "title": "Case Management Coordinator",
+     "where": "Fremont",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Flinner",
+     "title": "Career Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Cope",
+     "title": "Driver Education Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Angela Lowe",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ally Maloney",
+     "title": "Teacher & 21st Century Coordinator",
+     "where": "London",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Hudgel",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Winter Dojcinovski",
+     "title": "Arts Program & Marketing Coordinator",
+     "where": "district",
+     "source": "https://www.buckeyecs.org/directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904786",
+   "name": "Educational Service Center of the Western Reserve",
+   "status": "found",
+   "pages": [
+    "https://www.escwr.org/",
+    "https://www.escwr.org/apps/staff/",
+    "https://www.escwr.org/apps/events/2027/1/13/45224022/?REC_ID=45224022&id=1",
+    "https://www.escwr.org/apps/pages/index.jsp?uREC_ID=4456573&type=d&pREC_ID=2718989",
+    "https://www.escwr.org/apps/pages/index.jsp?uREC_ID=4457552&type=d&pREC_ID=2719863"
+   ],
+   "people": [
+    {
+     "name": "Alison Ciferno",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Haney",
+     "title": "Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wendy Bartolovich",
+     "title": "Early Childhood Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kenneth Bernacki",
+     "title": "Pupil Services Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelsey Schuenke",
+     "title": "Pupil Services Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Brown",
+     "title": "Director of State Support Team 4",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Kelly Moran",
+     "title": "Director of Instructional Programs",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gregory Morris",
+     "title": "Supervisor of Related Services",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Loretta Rodman",
+     "title": "Supervisor of Student Supports",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Santilli",
+     "title": "Director Superintendent Support Services/Gaitway Administrator",
+     "where": "Gaitway High School",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Robert Scott",
+     "title": "Director Superintendent Support Services",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christine Henninger",
+     "title": "Integrated Student Support and Wellness Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Solema",
+     "title": "Curriculum and Instructional Technology Coordinator",
+     "where": "district",
+     "source": "https://www.escwr.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910116",
+   "name": "Shelby County Board of DD",
+   "status": "found",
+   "pages": [
+    "https://shelbydd.org/",
+    "https://shelbydd.org/staff/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Bradford",
+     "title": "Director",
+     "where": "district",
+     "source": "https://shelbydd.org/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jess Baird",
+     "title": "Early Childhood Behavior Support Coordinator",
+     "where": "district",
+     "source": "https://shelbydd.org/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lucinda Morgan",
+     "title": "Preschool Director",
+     "where": "Shelby Hills Preschool",
+     "source": "https://shelbydd.org/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Brandewie",
+     "title": "Childcare Director/Preschool Coordinator",
+     "where": "Shelby Hills Preschool",
+     "source": "https://shelbydd.org/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910029",
+   "name": "Wadsworth City",
+   "status": "found",
+   "pages": [
+    "https://www.wadsworth.k12.oh.us/",
+    "https://www.wadsworthschools.org/departments/student-services-1",
+    "https://www.wadsworthschools.org/departments/instruction-and-professional-development-1",
+    "https://www.wadsworthschools.org/athletics-1"
+   ],
+   "people": [
+    {
+     "name": "Eric Jackson",
+     "title": "Director of Instruction and Professional Development",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/instruction-and-professional-development-1",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristen Rodkey",
+     "title": "Coordinator of Testing, Assessment, and Data",
+     "where": "district",
+     "source": "https://www.wadsworthschools.org/departments/instruction-and-professional-development-1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910015",
+   "name": "Painesville City Local",
+   "status": "found",
+   "pages": [
+    "https://www.painesville-city.k12.oh.us/",
+    "https://www.painesville-city.k12.oh.us/apps/staff/",
+    "https://www.painesville-city.k12.oh.us/apps/pages/index.jsp?uREC_ID=433281&type=d&pREC_ID=941849"
+   ],
+   "people": [
+    {
+     "name": "Wendy Camper",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Byers",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Cirino",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Heidi Fyffe",
+     "title": "Director of State/Federal Prog. & Tech",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Ruth Haines",
+     "title": "Director of English Language Development",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Annette Harris",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kelly Porcello",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/pages/index.jsp?uREC_ID=433281&type=d&pREC_ID=941849",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Horvath",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shyanna Lindberg",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Roderick Coffee",
+     "title": "Assistant Athletic Director",
+     "where": "district",
+     "source": "https://www.painesville-city.k12.oh.us/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910009",
+   "name": "Shelby City",
+   "status": "found",
+   "pages": [
+    "https://shelbyk12.org/",
+    "https://shelbyk12.org/departments/performing-arts/",
+    "https://shelbyk12.org/athletics/",
+    "https://shelbyk12.org/",
+    "https://shelbyk12.org/departments/eco-whippets/"
+   ],
+   "people": [
+    {
+     "name": "Charlie Ridenour",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://shelbyk12.org/athletics/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jeremy Miller",
+     "title": "Middle School Athletic Director",
+     "where": "district",
+     "source": "https://shelbyk12.org/athletics/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900178",
+   "name": "Focus Learning Academy of Southeastern Columbus",
+   "status": "found",
+   "pages": [
+    "https://focuslearn.org/",
+    "https://focuslearn.org/admin-team/",
+    "https://focuslearn.org/special-education/",
+    "https://focuslearn.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Natalie Murphy",
+     "title": "Director of Academic Development",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ryan Thompson",
+     "title": "CTE Director",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alyssa Harmon",
+     "title": "Intervention Director",
+     "where": "district",
+     "source": "https://focuslearn.org/admin-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

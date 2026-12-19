@@ -7373,6 +7373,314 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.skymountaincs.org/\", waiting until \"domcontentl"
+  },
+  {
+   "id": "0601744",
+   "name": "Ballington Academy for the Arts and Sciences District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ballingtonacademy.org/",
+    "https://www.ballingtonacademy.org/apps/pages/index.jsp?uREC_ID=4395222&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601745",
+   "name": "Insight School of California District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0601746",
+   "name": "Mission Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://missionacademy.elev8schools.org/",
+    "https://missionacademy.elev8schools.org/curriculum/6-8-middle-school-programs/",
+    "https://missionacademy.elev8schools.org/curriculum/9-12-high-school-programs/",
+    "https://missionacademy.elev8schools.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601748",
+   "name": "Dr. Lewis Dolphin Stallworth Sr. Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.stallworthcharter.org/",
+    "https://www.stallworthcharter.org/curriculum-instructional-services",
+    "https://www.stallworthcharter.org/eld-department",
+    "https://www.stallworthcharter.org/contact-us",
+    "https://www.stallworthcharter.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Claudia Espinoza",
+     "title": "ELD Coordinator",
+     "where": "district",
+     "source": "https://www.stallworthcharter.org/eld-department",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Claudia Espinoza",
+     "title": "ELD Coordinator",
+     "where": "district",
+     "source": "https://www.stallworthcharter.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Minnie Fridy",
+     "title": "After School & ELO-P Director",
+     "where": "district",
+     "source": "https://www.stallworthcharter.org/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601751",
+   "name": "Mojave River Academy - Marble City District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mojaveriver.net/",
+    "https://www.mojaveriver.net/apps/contact/",
+    "https://www.mojaveriver.net/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601752",
+   "name": "Hume Lake Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://humelakecharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601753",
+   "name": "High Tech High District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601754",
+   "name": "Scholarship Prep - Orange County District",
+   "status": "thin_page",
+   "pages": [
+    "https://scholarshipschools.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'scholarshipschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0601756",
+   "name": "River Islands Technology Academy II District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.riacademies.net/protected/GeneralError.aspx?aspxerrorpath=/riverislandstechnologyacademy_home.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601757",
+   "name": "Suncoast Preparatory Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.suncoastcharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601760",
+   "name": "Vista Condor Global Academy District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.vistacondor.org/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "0601763",
+   "name": "Classical Academy High District",
+   "status": "found",
+   "pages": [
+    "https://www.classicalacademy.com/",
+    "https://www.classicalacademy.com/leadership"
+   ],
+   "people": [
+    {
+     "name": "Becky Cannon",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.classicalacademy.com/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601764",
+   "name": "KIPP Raices Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/raices/index",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Lonneshia Burrell",
+     "title": "Director of KIPP Forward",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601765",
+   "name": "Rio Valley Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://pacificcharters.org/",
+    "https://pacificcharters.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601766",
+   "name": "Renaissance Arts Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.renarts.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601767",
+   "name": "Yav Pem Suab Acad - Preparing for the Future Charter DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ypsacharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601768",
+   "name": "High Tech Elementary Explorer District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0601769",
+   "name": "City Language Immersion Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://clic.citycharterschools.org/\nCall log:\nnavigating to \"http://clic.citych"
+  },
+  {
+   "id": "0601771",
+   "name": "Voices College-Bound Language Acad at Morgan Hill DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://voicesacademies.org/",
+    "https://voicesacademies.org/leadership-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601775",
+   "name": "Futures High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcccharters.org/",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Beliefs/index.html",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Core-Commitments/index.html",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Core-Values/index.html",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Dreams-and-Aspirations/index.html"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

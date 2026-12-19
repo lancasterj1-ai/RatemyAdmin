@@ -6652,6 +6652,554 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3615980",
+   "name": "JOHNSTOWN CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.johnstownschools.org/",
+    "https://www.johnstownschools.org/contact-us/",
+    "https://www.johnstownschools.org/departments-services",
+    "https://www.johnstownschools.org/departments-services/facilities/capital-project/",
+    "https://www.johnstownschools.org/michelle-ellis-named-director-of-student-services-for-the-greater-johnstown-school-district/"
+   ],
+   "people": [
+    {
+     "name": "Robert Kraemer",
+     "title": "Director of Student Engagement & Athletics",
+     "where": "district",
+     "source": "https://www.johnstownschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Lent",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.johnstownschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michelle Ellis",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.johnstownschools.org/michelle-ellis-named-director-of-student-services-for-the-greater-johnstown-school-district/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3616170",
+   "name": "AUSABLE VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://avcs.org/",
+    "https://avcs.org/superintendents-message/",
+    "https://avcs.org/avcs-special-education-study-2026/",
+    "https://avcs.org/departments/",
+    "https://avcs.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Kevin Hulbert",
+     "title": "Executive Principal of Athletics, Pre-K Education and Curriculum",
+     "where": "district",
+     "source": "https://avcs.org/superintendents-message/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Emily Barry",
+     "title": "District Coordinator of Student Services",
+     "where": "district",
+     "source": "https://avcs.org/superintendents-message/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Rogers",
+     "title": "Director of Counseling",
+     "where": "district",
+     "source": "https://avcs.org/superintendents-message/",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Barry",
+     "title": "Coordinator of Student Services",
+     "where": "district",
+     "source": "https://avcs.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3612360",
+   "name": "GOUVERNEUR CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.gcsk12.org/",
+    "https://www.gcsk12.org/directory/?fName=&lName=&chosenLocation=All+Areas",
+    "https://www.gcsk12.org/directory/?fName=&lName=&chosenLocation=Administration"
+   ],
+   "people": [
+    {
+     "name": "MR. AARON MCEATHRON",
+     "title": "Athletic Coordinator",
+     "where": "district",
+     "source": "https://www.gcsk12.org/directory/?fName=&lName=&chosenLocation=All+Areas",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3620760",
+   "name": "NEWFANE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.newfane.wnyric.org/",
+    "https://www.newfane.wnyric.org/266940_2",
+    "https://www.newfane.wnyric.org/103145_1",
+    "https://www.newfane.wnyric.org/413941_2",
+    "https://www.newfane.wnyric.org/413944_2"
+   ],
+   "people": [
+    {
+     "name": "Andrew Busch",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.newfane.wnyric.org/266940_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mrs. Carrie Miller",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.newfane.wnyric.org/413941_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Bower",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.newfane.wnyric.org/413944_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3621360",
+   "name": "NORWOOD-NORFOLK CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://nncsk12.org/",
+    "https://nncsk12.org/apps/pages/index.jsp?uREC_ID=3773727&type=d&pREC_ID=2444859",
+    "https://nncsk12.org/apps/pages/index.jsp?uREC_ID=3774599&type=d",
+    "https://nncsk12.org/apps/pages/index.jsp?uREC_ID=3777991&type=d",
+    "https://nncsk12.org/apps/pages/index.jsp?uREC_ID=3779994&type=d&pREC_ID=2446701"
+   ],
+   "people": [
+    {
+     "name": "Becky Byrns",
+     "title": "Athletic Coordinator",
+     "where": "district",
+     "source": "https://nncsk12.org/apps/pages/index.jsp?uREC_ID=3773727&type=d&pREC_ID=2444859",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3621660",
+   "name": "OGDENSBURG CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.ogdensburgk12.org/",
+    "https://www.ogdensburgk12.org/contact-us/",
+    "https://www.ogdensburgk12.org/departments-services/"
+   ],
+   "people": [
+    {
+     "name": "Amy Lemke",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.ogdensburgk12.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Fenlong",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ogdensburgk12.org/contact-us/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3607080",
+   "name": "CHATEAUGAY CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.chateaugaycsd.org/",
+    "https://www.chateaugaycsd.org/district-contacts-employees/instructional-faculty-staff",
+    "https://www.chateaugaycsd.org/links-resources/counseling-department",
+    "https://www.chateaugaycsd.org/links-resources/music-department",
+    "https://www.chateaugaycsd.org/links-resources/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3609060",
+   "name": "DEPOSIT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.depositcsd.org/",
+    "https://www.depositcsd.org/Athletics.aspx",
+    "https://www.depositcsd.org/",
+    "https://www.depositcsd.org/Administration.aspx",
+    "https://www.depositcsd.org/Music.aspx"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Ciara Bouhouris",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.depositcsd.org/Administration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Mastropietro",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.depositcsd.org/Athletics.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3609390",
+   "name": "DUNDEE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.dundeecs.org/",
+    "https://www.dundeecs.org/athletics",
+    "https://www.dundeecs.org/36410_2",
+    "http://www.dundeecs.org/9689_1"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Trank",
+     "title": "Director of Student Support Services",
+     "where": "district",
+     "source": "https://www.dundeecs.org/36410_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Scott Shepardson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.dundeecs.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3609930",
+   "name": "EAST ROCHESTER UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.erschools.org/",
+    "https://erschools.org/athletics-home",
+    "https://www.erschools.org/administration",
+    "https://www.erschools.org/curriculum",
+    "https://www.erschools.org/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Teddy Tuggles",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://erschools.org/athletics-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3610380",
+   "name": "ELBA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.elbacsd.org/",
+    "https://www.elbacsd.org/athletics",
+    "https://www.elbacsd.org/2746_1",
+    "https://www.elbacsd.org/35028_2",
+    "https://www.elbacsd.org/6913_2"
+   ],
+   "people": [
+    {
+     "name": "Tyler Winter",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.elbacsd.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3610860",
+   "name": "FABIUS-POMPEY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.fabiuspompey.org/",
+    "https://www.fabiuspompey.org/teacherpage.cfm?teacher=1944",
+    "https://www.fabiuspompey.org/",
+    "https://www.fabiuspompey.org/teacherpage.cfm?teacher=133",
+    "https://www.fabiuspompey.org/teacherpage.cfm?teacher=606"
+   ],
+   "people": [
+    {
+     "name": "Tim Wilcox",
+     "title": "Director of Athletics and Physical Education",
+     "where": "district",
+     "source": "https://www.fabiuspompey.org/teacherpage.cfm?teacher=1944",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3610950",
+   "name": "FALLSBURG CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.fallsburgcsd.net/",
+    "https://www.fallsburgcsd.net/athletics",
+    "https://www.fallsburgcsd.net/curriculum-and-instruction",
+    "https://www.fallsburgcsd.net/contact-us",
+    "https://www.fallsburgcsd.net/contact-us-home"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Amanda Stevens",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.fallsburgcsd.net/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3611370",
+   "name": "FORT PLAIN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.fortplain.org/",
+    "https://www.fortplain.org/athletics/",
+    "https://www.fortplain.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Brenna Kirkpatrick",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fortplain.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "David Bertram",
+     "title": "Director of Student Engagement & Athletics",
+     "where": "district",
+     "source": "https://www.fortplain.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "David Bertram",
+     "title": "Director of Student Engagement & Athletics/Dean of Students",
+     "where": "Jr./Sr. High School",
+     "source": "https://www.fortplain.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "David Bertram",
+     "title": "Director of Athletics/Dean of Students",
+     "where": "district",
+     "source": "https://www.fortplain.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3611730",
+   "name": "GALWAY CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.galwaycsd.org/",
+    "https://www.galwaycsd.org/13280_1",
+    "https://www.galwaycsd.org/17944_1",
+    "https://www.galwaycsd.org/index.php?pageID=smartSiteFeed&psqFeed=true&articleID=93510483",
+    "http://galwaycsd.org/16316_1"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Hall",
+     "title": "Director of Pupil Personnel Services",
+     "where": "district",
+     "source": "http://galwaycsd.org/16316_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Hall",
+     "title": "Director of Pupil Services/Special Ed",
+     "where": "district",
+     "source": "http://galwaycsd.org/16316_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Glenn",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "http://galwaycsd.org/16316_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Glenn",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "http://galwaycsd.org/16316_1",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Schaperjahn",
+     "title": "Director of Curriculum, Assessment & Professional Learning",
+     "where": "district",
+     "source": "http://galwaycsd.org/16316_1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3612030",
+   "name": "GERMANTOWN CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.germantowncsd.org/",
+    "https://www.germantowncsd.org/athletics",
+    "https://www.germantowncsd.org/428252_2",
+    "https://www.germantowncsd.org/additional-sources-of-information",
+    "https://www.germantowncsd.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Ryan Broast",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.germantowncsd.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613110",
+   "name": "HADLEY-LUZERNE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hlcs.org/",
+    "https://www.hlcs.org/athletics",
+    "https://www.hlcs.org/78575_1",
+    "https://hlcs.org/76759"
+   ],
+   "people": [
+    {
+     "name": "Robert Mark",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://hlcs.org/76759",
+     "confidence": "high"
+    },
+    {
+     "name": "Gary Wilson",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://hlcs.org/76759",
+     "confidence": "high"
+    },
+    {
+     "name": "Gary Wilson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hlcs.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613710",
+   "name": "HARPURSVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hcs.stier.org/",
+    "https://www.hcs.stier.org/administration",
+    "https://www.hcs.stier.org/departments",
+    "https://www.hcs.stier.org/music-department",
+    "https://www.hcs.stier.org/music-department-home"
+   ],
+   "people": [
+    {
+     "name": "Joshua Quick",
+     "title": "Athletic Director & CSE Chair",
+     "where": "district",
+     "source": "https://www.hcs.stier.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3613830",
+   "name": "HARTFORD CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.hartfordcsd.org/",
+    "https://www.hartfordcsd.org/athletics",
+    "https://www.hartfordcsd.org/departments-and-services",
+    "https://www.hartfordcsd.org/167417_3",
+    "https://www.hartfordcsd.org/176703_3"
+   ],
+   "people": [
+    {
+     "name": "Andrew Capone",
+     "title": "Director of Athletics Physical and Health Education",
+     "where": "district",
+     "source": "https://www.hartfordcsd.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

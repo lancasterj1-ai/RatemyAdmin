@@ -8225,6 +8225,382 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4839600",
+   "name": "SEAGRAVES ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.seagravesisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4840290",
+   "name": "SILVERTON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.silvertonisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.silvertonisd.net/vnews/display.v/SEC/Administration",
+    "https://www.silvertonisd.net/vnews/display.v/SEC/Administration%7CBoard",
+    "https://www.silvertonisd.net/vnews/display.v/SEC/Administration%7CBoard%3E%3EMembers"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4841700",
+   "name": "STRAWN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.strawnschool.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.strawnschool.net/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Denise Lee",
+     "title": "Athletic Director/Girls Athletics/Spanish Teacher",
+     "where": "district",
+     "source": "https://www.strawnschool.net/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Cassie Ellis",
+     "title": "Library Coordinator/PEIMS Coordinator",
+     "where": "district",
+     "source": "https://www.strawnschool.net/staff-directory",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4841790",
+   "name": "SULPHUR BLUFF ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sulphurbluffisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.sulphurbluffisd.net/administrator-pages",
+    "https://www.sulphurbluffisd.net/special-education-services",
+    "https://www.sulphurbluffisd.net/special-education-services-home"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842360",
+   "name": "TENAHA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.tenahaisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.tenahaisd.com/page/home",
+    "https://www.tenahaisd.com/page/special-services-home",
+    "https://www.tenahaisd.com/page/contact-us1"
+   ],
+   "people": [
+    {
+     "name": "Kylie Cryer",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.tenahaisd.com/page/home",
+     "confidence": "high"
+    },
+    {
+     "name": "Kylie Cryer",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.tenahaisd.com/page/contact-us1",
+     "confidence": "high"
+    },
+    {
+     "name": "Colette DePriest",
+     "title": "CTE/Dual Credit Director",
+     "where": "district",
+     "source": "https://www.tenahaisd.com/page/contact-us1",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Collins",
+     "title": "Daycare Director",
+     "where": "district",
+     "source": "https://www.tenahaisd.com/page/contact-us1",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4842780",
+   "name": "THROCKMORTON COLLEGIATE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.throck.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4842870",
+   "name": "TIOGA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tiogaisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.tiogaisd.net/vnews/display.v/SEC/Administration",
+    "https://www.tiogaisd.net/vnews/display.v/SEC/Administration%7CRequired%20Postings",
+    "https://www.tiogaisd.net/vnews/display.v/SEC/Administration%7CSchool%20Board"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843110",
+   "name": "TRENT ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.trentisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.trentisd.org/page/administration",
+    "https://www.trentisd.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843680",
+   "name": "UTOPIA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.utopiaisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.utopiaisd.net/page/student-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4844520",
+   "name": "WALNUT SPRINGS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.walnutspringsisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.walnutspringsisd.net/district",
+    "https://www.walnutspringsisd.net/leadership-staff",
+    "https://www.walnutspringsisd.net/special-education"
+   ],
+   "people": [
+    {
+     "name": "Richard Dye",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.walnutspringsisd.net/leadership-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Christy Halbert",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://www.walnutspringsisd.net/district",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Alexandria Fauntleroy",
+     "title": "Campus Behavior Coordinator & Discipline Contact",
+     "where": "district",
+     "source": "https://www.walnutspringsisd.net/district",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4844910",
+   "name": "WELLMAN-UNION CISD",
+   "status": "found",
+   "pages": [
+    "https://wellman.esc17.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://wellman.esc17.net/page/dis.Special%20Education",
+    "https://wellman.esc17.net/page/dis.contact",
+    "https://wellman.esc17.net/page/dis.staff_directory"
+   ],
+   "people": [
+    {
+     "name": "Staci Sanders",
+     "title": "Special Education/504 Coordinator",
+     "where": "district",
+     "source": "https://wellman.esc17.net/page/dis.Special%20Education",
+     "confidence": "high"
+    },
+    {
+     "name": "Megan Becker",
+     "title": "Counselor & Testing Coordinator",
+     "where": "district",
+     "source": "https://wellman.esc17.net/page/dis.staff_directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Staci Sanders",
+     "title": "Special Education/504 & ESL Coordinator",
+     "where": "district",
+     "source": "https://wellman.esc17.net/page/dis.staff_directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4844940",
+   "name": "WELLS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wells.esc7.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.wells.esc7.net/167347_2",
+    "https://www.wells.esc7.net/285199_2",
+    "https://www.wells.esc7.net/50431_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4845330",
+   "name": "WESTPHALIA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.westphaliaisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.westphaliaisd.org/documents/administration/agendas/829847",
+    "https://www.westphaliaisd.org/documents/administration/minutes/829854",
+    "https://www.westphaliaisd.org/page/administration"
+   ],
+   "people": [
+    {
+     "name": "Lisa Little",
+     "title": "Athletic Director/Girls Coach",
+     "where": "district",
+     "source": "https://www.westphaliaisd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4845420",
+   "name": "WHEELER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wheelerschools.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.wheelerschools.net/administrator-directory",
+    "https://www.wheelerschools.net/special-education-dyslexia-ell-serv"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4845570",
+   "name": "WHITEFACE CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitefaceschool.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4845690",
+   "name": "WHITHARRAL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.whitharralisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.whitharralisd.org/76039_1",
+    "https://www.whitharralisd.org/special-education",
+    "https://whitharralisd.org/school-faculty-directory"
+   ],
+   "people": [
+    {
+     "name": "Keely Kent",
+     "title": "SPECO Director",
+     "where": "district",
+     "source": "https://www.whitharralisd.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Robin Baccus",
+     "title": "SPECO Elementary /Secondary Supervisor",
+     "where": "district",
+     "source": "https://www.whitharralisd.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Gloria Gamez",
+     "title": "SPECO Life Skills Supervisor",
+     "where": "district",
+     "source": "https://www.whitharralisd.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4845990",
+   "name": "WILSON ISD",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://wilson.esc17.net/\nCall log:\nnavigating to \"http://wilson.esc17.ne"
+  },
+  {
+   "id": "4846410",
+   "name": "WOODSON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.woodsonisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.woodsonisd.net/state-health",
+    "https://www.woodsonisd.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4846770",
+   "name": "ZEPHYR ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://zephyrisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://zephyrisd.net/policies-and-reporting/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4899137",
+   "name": "PATHWAY ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pathwayhc.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.pathwayhc.org/board"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

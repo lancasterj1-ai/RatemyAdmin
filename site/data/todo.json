@@ -5988,6 +5988,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601753",
+"name": "High Tech High District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601754",
+"name": "Scholarship Prep - Orange County District",
+"web": "http://scholarshipschools.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601768",
+"name": "High Tech Elementary Explorer District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

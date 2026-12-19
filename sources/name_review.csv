@@ -6493,3 +6493,10 @@ Mariane Reffitt,Special Needs Coordinator,person,Name with Special Needs Coordin
 Assistant Principals,"Assistant Principal",not_person,"Section heading, not a human name",http://ams.eht.k12.nj.us/assistant-principals,2026-12-19
 Title IX Coordinator,"Assistant Superintendent",not_person,Job title used as the name,http://hackensackschools.org/superintendents-office,2026-12-19
 Affirmative Action Officer,"Assistant Superintendent",not_person,Job title used as the name,http://hackensackschools.org/superintendents-office,2026-12-19
+Lonneshia Burrell,Director of KIPP Forward,person,Full name with a school administrator title,https://www.kippsocal.org/about/our-team,2026-12-19
+Bre Warden,Coordinator,person,Personal name with a plausible staff coordinator role,https://www.hcesc.org/contact/,2026-12-19
+Winter Dojcinovski,Arts Program & Marketing Coordinator,person,Personal name with a program coordinator job title,https://www.buckeyecs.org/directory,2026-12-19
+Winter Dojcinovski,Arts Program & Marketing Coordinator All locations,person,Same person; the location tag doesn't change the verdict,https://www.buckeyecs.org/directory,2026-12-19
+Assistant Principals,"Assistant Principal",not_person,"Page heading, not a human name",http://ams.eht.k12.nj.us/assistant-principals,2026-12-19
+Title IX Coordinator,"Assistant Superintendent",not_person,Job title text used as a name,http://hackensackschools.org/superintendents-office,2026-12-19
+Affirmative Action Officer,"Assistant Superintendent",not_person,Job title text used as a name,http://hackensackschools.org/superintendents-office,2026-12-19
