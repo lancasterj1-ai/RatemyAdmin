@@ -14699,6 +14699,362 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602260",
+   "name": "Sonoma Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sonomacharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602261",
+   "name": "John Adams Academy - Roseville District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.johnadamsacademy.org/",
+    "https://www.johnadamsacademy.org/",
+    "https://www.johnadamsacademy.org/curriculum",
+    "https://www.johnadamsacademy.org/main/american-classical-leadership-education",
+    "https://www.johnadamsacademy.org/main/board-of-directors"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602262",
+   "name": "Aspire Firestone Academy Charter District",
+   "status": "found",
+   "pages": [
+    "https://aspirepublicschools.org/locations/los-angeles/aspire-firestone-academy/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [
+    {
+     "name": "Fatima Luna",
+     "title": "Expanded Learning Site Director",
+     "where": "Aspire Firestone Academy",
+     "source": "https://aspirepublicschools.org/locations/los-angeles/aspire-firestone-academy/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602263",
+   "name": "ICEF Innovation Los Angeles Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.icefps.org/",
+    "https://www.icefps.org/curriculum.html",
+    "https://www.icefps.org/senior-leadership.html",
+    "https://www.icefps.org/specialeducation.html"
+   ],
+   "people": [
+    {
+     "name": "Dr. Taylor Moore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.icefps.org/specialeducation.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602264",
+   "name": "Montague Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.montaguecharter.org/",
+    "https://www.montaguecharter.org/apps/departments/",
+    "https://www.montaguecharter.org/apps/pages/index.jsp?uREC_ID=148257&type=d",
+    "https://www.montaguecharter.org/apps/pages/index.jsp?uREC_ID=172675&type=d&pREC_ID=473326",
+    "https://www.montaguecharter.org/apps/pages/index.jsp?uREC_ID=211757&type=d&pREC_ID=473303"
+   ],
+   "people": [
+    {
+     "name": "J Salazar",
+     "title": "Attendance Recovery Coordinator",
+     "where": "Montague Charter Academy for the Arts and Sciences",
+     "source": "https://www.montaguecharter.org/apps/pages/index.jsp?uREC_ID=148257&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Jackie Hernandez",
+     "title": "ELA/ELD Coordinator",
+     "where": "Montague Charter Academy for the Arts and Sciences",
+     "source": "https://www.montaguecharter.org/apps/pages/index.jsp?uREC_ID=148257&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "M Tanchanco",
+     "title": "Academic Support Coordinator",
+     "where": "Montague Charter Academy for the Arts and Sciences",
+     "source": "https://www.montaguecharter.org/apps/pages/index.jsp?uREC_ID=148257&type=d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602265",
+   "name": "CATCH Prep Charter High Inc. District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.catchhighschool.com/",
+    "https://www.catchhighschool.com/new-page-3",
+    "https://www.catchhighschool.com/student-support-services"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602266",
+   "name": "Alliance Ouchi-O'Donovan 6-12 Complex District",
+   "status": "found",
+   "pages": [
+    "https://allianceouchiodonovan.org/",
+    "https://allianceouchiodonovan.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Jennifer Saltos",
+     "title": "Special Education Coordinator",
+     "where": "Ouchi High School",
+     "source": "https://allianceouchiodonovan.org/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Elizather Alvarez",
+     "title": "Special Education Coordinator",
+     "where": "O'Donovan Middle School",
+     "source": "https://allianceouchiodonovan.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602267",
+   "name": "Tree of Life Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.treeoflifeschool.net/",
+    "https://www.treeoflifeschool.net/contactus"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602268",
+   "name": "Rocklin Academy Gateway District",
+   "status": "found",
+   "pages": [
+    "https://gateway.rocklinacademy.org/",
+    "https://gateway.rocklinacademy.org/apps/departments/index.jsp?show=TDE",
+    "https://gateway.rocklinacademy.org/apps/pages/index.jsp?uREC_ID=2293181&type=d&pREC_ID=2208982",
+    "https://gateway.rocklinacademy.org/apps/contact/",
+    "https://gateway.rocklinacademy.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Keenan",
+     "title": "Health Services Coordinator",
+     "where": "Rocklin Academy Gateway",
+     "source": "https://gateway.rocklinacademy.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602269",
+   "name": "Credo High District",
+   "status": "found",
+   "pages": [
+    "https://www.credohigh.org/",
+    "https://www.credohigh.org/governance-and-leadership",
+    "https://www.credohigh.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Ryan Pepin",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.credohigh.org/governance-and-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Sebastian Schmid",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.credohigh.org/governance-and-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Willow Mata",
+     "title": "CTE Coordinator",
+     "where": "district",
+     "source": "https://www.credohigh.org/governance-and-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602270",
+   "name": "Citizens of the World Charter School Silver Lake District",
+   "status": "found",
+   "pages": [
+    "https://cwclosangeles.org/silverlake/",
+    "https://cwclosangeles.org/ourteam/"
+   ],
+   "people": [
+    {
+     "name": "Jaron Williams",
+     "title": "Director of Student Programs",
+     "where": "district",
+     "source": "https://cwclosangeles.org/ourteam/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602271",
+   "name": "Temecula International Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://temeculainternational.org/",
+    "https://temeculainternational.org/board-policies",
+    "https://temeculainternational.org/curriculum/",
+    "https://temeculainternational.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602272",
+   "name": "Tomorrow's Leadership Collaborative (TLC) Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://tlccharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602274",
+   "name": "Cabrillo Point Academy District",
+   "status": "found",
+   "pages": [
+    "https://cabrillopointacademy.org/",
+    "https://cabrillopointacademy.org/",
+    "https://cabrillopointacademy.org/about/school-leadership",
+    "https://cabrillopointacademy.org/academics/curriculum",
+    "https://cabrillopointacademy.org/contact/department-contacts"
+   ],
+   "people": [
+    {
+     "name": "Cori Bero",
+     "title": "Director of School Support Homeless/Foster Youth Liaison",
+     "where": "district",
+     "source": "https://cabrillopointacademy.org/about/school-leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Ostertag",
+     "title": "Senior Director of Special Education",
+     "where": "district",
+     "source": "https://cabrillopointacademy.org/about/school-leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602275",
+   "name": "McGill School of Success District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcgillschoolofsuccess.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602276",
+   "name": "KIPP Bridge Academy District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-bridge-upper/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602277",
+   "name": "Architecture Construction & Engr Charter High (ACE) DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acecharterhigh.org/",
+    "https://www.acecharterhigh.org/apps/departments/index.jsp?show=CLU",
+    "https://www.acecharterhigh.org/apps/staff/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602278",
+   "name": "Twin Rivers Charter District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602279",
+   "name": "Alliance Renee and Meyer Luskin Academy High District",
+   "status": "thin_page",
+   "pages": [
+    "https://luskinacademy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'luskinacademy.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0602284",
+   "name": "OCSA District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ocsarts.net/",
+    "https://www.ocsarts.net/About-Us/Contact-Us"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

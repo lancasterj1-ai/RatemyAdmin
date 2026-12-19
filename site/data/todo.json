@@ -6852,6 +6852,18 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602279",
+"name": "Alliance Renee and Meyer Luskin Academy High District",
+"web": "http://luskinacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
