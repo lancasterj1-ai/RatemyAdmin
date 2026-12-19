@@ -8339,6 +8339,655 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3609990",
+   "name": "EAST SYRACUSE MINOA CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.esmschools.org/",
+    "https://www.esmschools.org/who-to-contact-about-questionsconce",
+    "https://athletics.esmschools.org/",
+    "https://www.esmschools.org/about-our-counseling-department-pre",
+    "https://www.esmschools.org/academics-student-services"
+   ],
+   "people": [
+    {
+     "name": "Michael A. Clonan",
+     "title": "Director of Athletics, P.E. and Health",
+     "where": "district",
+     "source": "https://athletics.esmschools.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Morgan Mitchell",
+     "title": "Athletic Program Coordinator",
+     "where": "district",
+     "source": "https://athletics.esmschools.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3618330",
+   "name": "FAYETTEVILLE-MANLIUS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.fmschools.org/",
+    "https://www.fmschools.org/contact-us/",
+    "https://www.fmschools.org/athletics/",
+    "https://www.fmschools.org/departments-services/"
+   ],
+   "people": [
+    {
+     "name": "Dr. Scott Sugar",
+     "title": "Director of Physical Education and Athletics",
+     "where": "district",
+     "source": "https://www.fmschools.org/contact-us/",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Corbin",
+     "title": "Executive Director for School Programs and Services",
+     "where": "district",
+     "source": "https://www.fmschools.org/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600016",
+   "name": "AVERILL PARK CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.averillpark.k12.ny.us/",
+    "https://www.averillpark.k12.ny.us/our-schools/averill-park-high-school/contact-aphs/",
+    "https://www.averillpark.k12.ny.us/our-schools/averill-park-high-school/aphs-special-education/",
+    "https://www.averillpark.k12.ny.us/our-schools/averill-park-high-school/high-school-leadership-team/",
+    "https://www.averillpark.k12.ny.us/services/special-education-services/"
+   ],
+   "people": [
+    {
+     "name": "Sarah Flannery",
+     "title": "Director of Special Education and Student Supports",
+     "where": "district",
+     "source": "https://www.averillpark.k12.ny.us/services/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Mein",
+     "title": "Assistant Director of Special Education and Student Supports",
+     "where": "district",
+     "source": "https://www.averillpark.k12.ny.us/services/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kate Dorgan",
+     "title": "Director of Teacher and Student Supports",
+     "where": "Averill Park High School",
+     "source": "https://www.averillpark.k12.ny.us/our-schools/averill-park-high-school/contact-aphs/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mark Bubniak",
+     "title": "Athletic Director",
+     "where": "Averill Park High School",
+     "source": "https://www.averillpark.k12.ny.us/our-schools/averill-park-high-school/contact-aphs/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3602940",
+   "name": "AMITYVILLE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.amityvilleschools.org/",
+    "https://www.amityvilleschools.org/contact-us",
+    "https://www.amityvilleschools.org/curriculum-instruction",
+    "https://www.amityvilleschools.org/164161_2"
+   ],
+   "people": [
+    {
+     "name": "Evan Farkas",
+     "title": "Director of Athletics, Physical Education and Health",
+     "where": "district",
+     "source": "https://www.amityvilleschools.org/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Kemler",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.amityvilleschools.org/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Lopez",
+     "title": "Director for Pupil Personnel Services and Special Education",
+     "where": "district",
+     "source": "https://www.amityvilleschools.org/contact-us",
+     "confidence": "high"
+    },
+    {
+     "name": "Teresa Gandarillas",
+     "title": "Assistant Director for Pupil Personnel Services & Special Education",
+     "where": "district",
+     "source": "https://www.amityvilleschools.org/contact-us",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3623190",
+   "name": "PLAINEDGE UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.plainedgeschools.org/",
+    "https://www.plainedgeschools.org/meet-your-administration-home",
+    "https://www.plainedgeschools.org/business-and-administration",
+    "https://www.plainedgeschools.org/business-and-administration-2",
+    "https://www.plainedgeschools.org/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Bridget Murphy",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.plainedgeschools.org/meet-your-administration-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Duffy",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.plainedgeschools.org/meet-your-administration-home",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Sacks",
+     "title": "Director of Health Physical Education & Athletics",
+     "where": "district",
+     "source": "https://www.plainedgeschools.org/meet-your-administration-home",
+     "confidence": "high"
+    },
+    {
+     "name": "Greg Wasserman",
+     "title": "Director of Guidance and Support Services",
+     "where": "district",
+     "source": "https://www.plainedgeschools.org/meet-your-administration-home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3601087",
+   "name": "CENTRAL VALLEY CSD AT ILION-MOHAWK",
+   "status": "found",
+   "pages": [
+    "https://www.cvalleycsd.org/",
+    "https://www.cvalleycsd.org/57972_2",
+    "https://www.cvalleycsd.org/17382_1",
+    "https://www.cvalleycsd.org/57969_2",
+    "https://www.cvalleycsd.org/57970_2"
+   ],
+   "people": [
+    {
+     "name": "Jeremy Kozak",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.cvalleycsd.org/57972_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Sally McCann-Kramas",
+     "title": "Director of Elementary Education & Human Resources",
+     "where": "district",
+     "source": "https://www.cvalleycsd.org/57972_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jim Mott",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cvalleycsd.org/57972_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Hess",
+     "title": "Director of Student Services",
+     "where": "Central Valley Academy",
+     "source": "https://www.cvalleycsd.org/57970_2",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3622290",
+   "name": "OYSTER BAY-EAST NORWICH CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.obenschools.org/",
+    "https://www.obenschools.org/athletics-home",
+    "https://www.obenschools.org/administration",
+    "https://www.obenschools.org/curriculum-instruction",
+    "https://www.obenschools.org/elementary-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Dr. Joy-Anne D'Anca",
+     "title": "Director of Counseling and Student Services",
+     "where": "district",
+     "source": "https://www.obenschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Friedman",
+     "title": "Assistant Director of Special Services",
+     "where": "district",
+     "source": "https://www.obenschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Giglio-Pac",
+     "title": "Director of Fine, Performing & Media Arts",
+     "where": "district",
+     "source": "https://www.obenschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannon McEntee",
+     "title": "Director of Athletics, Health & Physical Education",
+     "where": "district",
+     "source": "https://www.obenschools.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Wang",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.obenschools.org/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3630330",
+   "name": "WAYNE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.waynecsd.org/",
+    "https://www.waynecsd.org/athletics-home",
+    "https://www.waynecsd.org/163134_3",
+    "https://www.waynecsd.org/187481_3",
+    "https://www.waynecsd.org/administrators"
+   ],
+   "people": [
+    {
+     "name": "Derek DeMass",
+     "title": "Director of Instruction",
+     "where": "district",
+     "source": "https://www.waynecsd.org/163134_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Yerkes",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.waynecsd.org/163134_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Anthony Carusone",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.waynecsd.org/163134_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3606780",
+   "name": "CAZENOVIA CENTRAL SCHOOL DISTRICT",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.caz.cnyric.org/\nCall log:\nnavigating to \"http://www.caz.cnyri"
+  },
+  {
+   "id": "3625650",
+   "name": "SANDY CREEK CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "http://www.sccs.cnyric.org/",
+    "https://www.cnyric.org/teacherpage.cfm?teacher=1845"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3604650",
+   "name": "BERNE-KNOX-WESTERLO CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.bkwschools.org/",
+    "https://www.bkwschools.org/contact/",
+    "https://www.bkwschools.org/departments-services/",
+    "https://www.bkwschools.org/district-curriculum-supports-forthcoming-ny-inspires-initiative/",
+    "https://www.bkwschools.org/music-department-now-accepting-instrument-donations/"
+   ],
+   "people": [
+    {
+     "name": "Karrie Diacetis",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bkwschools.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tom Galvin",
+     "title": "Athletic Director/Student Management Director",
+     "where": "district",
+     "source": "https://www.bkwschools.org/contact/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3623430",
+   "name": "PORT BYRON CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.pbcschools.org/",
+    "https://www.pbcschools.org/87678_3",
+    "https://www.pbcschools.org/131130_2",
+    "https://www.pbcschools.org/131134_2",
+    "https://www.pbcschools.org/131137_2"
+   ],
+   "people": [
+    {
+     "name": "Marisa Licari",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.pbcschools.org/87678_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Marisa Licari",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.pbcschools.org/131130_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike Hermann",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.pbcschools.org/131130_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Marisa Licari",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.pbcschools.org/131137_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3623880",
+   "name": "PULASKI CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.pulaskicsd.org/",
+    "https://www.pulaskicsd.org/146476_3",
+    "https://www.pulaskicsd.org/145703_3",
+    "https://www.pulaskicsd.org/68527?articleID=79513",
+    "https://www.pulaskicsd.org/officesdepartments"
+   ],
+   "people": [
+    {
+     "name": "Vanessa Phillips",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.pulaskicsd.org/146476_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Ken Isgar",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.pulaskicsd.org/145703_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3625320",
+   "name": "FLORIDA UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.floridaufsd.org/",
+    "https://www.floridaufsd.org/228473_2",
+    "https://www.floridaufsd.org/136663_3",
+    "https://www.floridaufsd.org/district-departments",
+    "https://www.floridaufsd.org/food-services-department"
+   ],
+   "people": [
+    {
+     "name": "Dana Castine",
+     "title": "Director of Instructional Services",
+     "where": "district",
+     "source": "https://www.floridaufsd.org/228473_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeanne-Marie Pavlik",
+     "title": "Supervisor of Pupil and Staff Support Services",
+     "where": "district",
+     "source": "https://www.floridaufsd.org/228473_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Joseph DiMattina",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.floridaufsd.org/136663_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3628620",
+   "name": "TACONIC HILLS CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.taconichills.k12.ny.us/",
+    "https://www.taconichills.k12.ny.us/page/thsports",
+    "https://www.taconichills.k12.ny.us/page/student-support-services",
+    "https://www.taconichills.k12.ny.us/page/instruction-learning-impact",
+    "https://www.taconichills.k12.ny.us/staff"
+   ],
+   "people": [
+    {
+     "name": "Josh Piper",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.taconichills.k12.ny.us/page/thsports",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Picariello",
+     "title": "Supervisor of Special Education",
+     "where": "district",
+     "source": "https://www.taconichills.k12.ny.us/page/student-support-services",
+     "confidence": "high"
+    },
+    {
+     "name": "Melissa Crozier",
+     "title": "Administrative Coordinator for Special Education Services",
+     "where": "district",
+     "source": "https://www.taconichills.k12.ny.us/page/student-support-services",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Miller",
+     "title": "Administrative Coordinator for Instruction, Learning, & Impact",
+     "where": "district",
+     "source": "https://www.taconichills.k12.ny.us/page/instruction-learning-impact",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629160",
+   "name": "TUPPER LAKE CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.tupperlakecsd.net/",
+    "https://www.tupperlakecsd.net/87089_3",
+    "https://www.tupperlakecsd.net/130766_2",
+    "https://www.tupperlakecsd.net/130767_2",
+    "https://www.tupperlakecsd.net/40052_1"
+   ],
+   "people": [
+    {
+     "name": "Mr. Hayden LaMere",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tupperlakecsd.net/87089_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3630210",
+   "name": "WATERVLIET CITY SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.watervlietcityschools.org/",
+    "https://www.watervlietcityschools.org/athletics/",
+    "https://www.watervlietcityschools.org/academics/watervliet-city-school-district-parent-portal/",
+    "https://www.watervlietcityschools.org/departments/",
+    "https://www.watervlietcityschools.org/departments/whitney-young-school-based-health-center/"
+   ],
+   "people": [
+    {
+     "name": "Brian Ford",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.watervlietcityschools.org/athletics/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rebecca Sweeney",
+     "title": "Director of Accountability and Technology",
+     "where": "district",
+     "source": "https://www.watervlietcityschools.org/academics/watervliet-city-school-district-parent-portal/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3631290",
+   "name": "WHITEHALL CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.railroaders.net/",
+    "https://www.railroaders.net/123241_1",
+    "https://www.railroaders.net/departments-and-services-3",
+    "https://www.railroaders.net/76732"
+   ],
+   "people": [
+    {
+     "name": "Dane Stutes",
+     "title": "Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.railroaders.net/76732",
+     "confidence": "high"
+    },
+    {
+     "name": "Kendra Holbritter",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.railroaders.net/76732",
+     "confidence": "high"
+    },
+    {
+     "name": "Keith Redmond",
+     "title": "Director of Athletics",
+     "where": "district",
+     "source": "https://www.railroaders.net/76732",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3600053",
+   "name": "JOHN V LINDSAY WILDCAT ACADEMY CHARTER SCHOOL",
+   "status": "found",
+   "pages": [
+    "https://www.jvlwildcat.org/",
+    "https://www.jvlwildcat.org/administrative-support-staff",
+    "https://www.jvlwildcat.org/administration",
+    "https://www.jvlwildcat.org/instructional-support-staff"
+   ],
+   "people": [
+    {
+     "name": "Shareef Watford",
+     "title": "Director of Student Engagement and Enrichment",
+     "where": "district",
+     "source": "https://www.jvlwildcat.org/instructional-support-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Luis Novoa",
+     "title": "Culinary Associate TBH 21CCLC Site Coordinator",
+     "where": "district",
+     "source": "https://www.jvlwildcat.org/instructional-support-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

@@ -6084,6 +6084,66 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601823",
+"name": "Gorman Learning CTR San Bernardino/Santa Clarita District",
+"web": "http://gormanlcn.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601831",
+"name": "Gilroy Prep (a Navigator School) District",
+"web": "http://www.gilroyprep.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601835",
+"name": "Alliance Marine - Innovation and Tech 6-12 Complex DIST",
+"web": "http://www.alliancemit.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601841",
+"name": "JCS - Manzanita District",
+"web": "http://www.jcs-inc.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601847",
+"name": "Altus Schools Mirus District",
+"web": "http://www.altusmirus.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

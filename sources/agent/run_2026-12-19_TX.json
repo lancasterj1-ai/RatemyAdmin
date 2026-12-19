@@ -9468,6 +9468,464 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4820070",
+   "name": "FRUITVALE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.fruitvaleisd.com/",
+    "https://www.fruitvaleisd.com/page/SpEd_Info",
+    "https://www.fruitvaleisd.com/page/contactus",
+    "https://www.fruitvaleisd.com/page/district_directory"
+   ],
+   "people": [
+    {
+     "name": "Anastasia Armstreet",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.fruitvaleisd.com/page/district_directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Kaela Brewington",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.fruitvaleisd.com/page/district_directory",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4823850",
+   "name": "HUGHES SPRINGS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hsisd.net/",
+    "https://www.hsisd.net/16985_1",
+    "https://www.hsisd.net/43823_3",
+    "https://www.hsisd.net/56805_2"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4824450",
+   "name": "ITALY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.italyisd.org/",
+    "https://www.italyisd.org/",
+    "https://www.italyisd.org/page/new-online-registration-instructions"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4824840",
+   "name": "JOHNSON CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.jc.txed.net/",
+    "https://www.jc.txed.net/page/administration",
+    "https://www.jc.txed.net/page/contact-information"
+   ],
+   "people": [
+    {
+     "name": "Shannon Helmke",
+     "title": "Director of Curriculum, Instruction and Assessment",
+     "where": "district",
+     "source": "https://www.jc.txed.net/",
+     "confidence": "high"
+    },
+    {
+     "name": "Penny Pulatie",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.jc.txed.net/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4826220",
+   "name": "LAPOYNOR ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lapoynorisd.net/",
+    "https://www.lapoynorisd.net/administration",
+    "https://www.lapoynorisd.net/101030_3",
+    "https://www.lapoynorisd.net/214660_2",
+    "https://www.lapoynorisd.net/administrativestaff"
+   ],
+   "people": [
+    {
+     "name": "Paige Shultz",
+     "title": "Special Populations Director",
+     "where": "district",
+     "source": "https://www.lapoynorisd.net/administrativestaff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jim Reid",
+     "title": "LaPoynor Athletic Director",
+     "where": "district",
+     "source": "https://www.lapoynorisd.net/101030_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4826340",
+   "name": "LA VILLA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lavillaisd.org/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4826370",
+   "name": "LACKLAND ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lacklandisd.net/",
+    "https://www.lacklandisd.net/151082_3",
+    "https://www.lacklandisd.net/252714_2",
+    "https://www.lacklandisd.net/administrative"
+   ],
+   "people": [
+    {
+     "name": "Dayna Guyton",
+     "title": "Director of Federal/Special Programs",
+     "where": "district",
+     "source": "https://www.lacklandisd.net/151082_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4827210",
+   "name": "LEONARD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.leonardisd.net/",
+    "https://www.leonardisd.net/",
+    "https://www.leonardisd.net/page/lisd.curriculum",
+    "https://www.leonardisd.net/page/lisd.police",
+    "https://www.leonardisd.net/page/lisd.special_education"
+   ],
+   "people": [
+    {
+     "name": "Lisa Jones",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.leonardisd.net/page/lisd.curriculum",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4827330",
+   "name": "LEXINGTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.lexingtonisd.net/",
+    "https://www.lexingtonisd.net/apps/staff/",
+    "https://www.lexingtonisd.net/apps/departments/index.jsp?show=ATH",
+    "https://www.lexingtonisd.net/apps/pages/index.jsp?uREC_ID=368567&type=d&pREC_ID=864900"
+   ],
+   "people": [
+    {
+     "name": "Mary Sargent",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.lexingtonisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kirk Muhl",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.lexingtonisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dana Matson",
+     "title": "LHS Discipline & LEAP Director",
+     "where": "LHS",
+     "source": "https://www.lexingtonisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christiana Graham",
+     "title": "Career & Technical Education Director",
+     "where": "district",
+     "source": "https://www.lexingtonisd.net/apps/pages/index.jsp?uREC_ID=368567&type=d&pREC_ID=864900",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4827540",
+   "name": "LINDEN-KILDARE CISD",
+   "status": "found",
+   "pages": [
+    "https://www.lkcisd.net/",
+    "https://www.lkcisd.net/79801_2",
+    "https://www.lkcisd.net/109713_3",
+    "https://www.lkcisd.net/16559_1"
+   ],
+   "people": [
+    {
+     "name": "Leverett, Amanda",
+     "title": "Director of State and Federal Programs",
+     "where": "district",
+     "source": "https://www.lkcisd.net/79801_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4828590",
+   "name": "LULING ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.luling.txed.net/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4828620",
+   "name": "LYFORD CISD",
+   "status": "found",
+   "pages": [
+    "https://www.lyfordcisd.net/",
+    "https://www.lyfordcisd.net/page/curriculum-instruction",
+    "https://www.lyfordcisd.net/page/police-department",
+    "https://www.lyfordcisd.net/page/specialeducation"
+   ],
+   "people": [
+    {
+     "name": "Victoria Zamora",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.lyfordcisd.net/page/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4829190",
+   "name": "MART ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.martisd.org/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4829220",
+   "name": "MARTINS MILL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.martinsmillisd.net/",
+    "https://www.martinsmillisd.net/district-testing-coordinator",
+    "https://www.martinsmillisd.net/overview-of-special-education-for-p",
+    "https://www.martinsmillisd.net/special-programs",
+    "https://www.martinsmillisd.net/special-programs-2"
+   ],
+   "people": [
+    {
+     "name": "Amanda Williams",
+     "title": "District Testing Coordinator",
+     "where": "district",
+     "source": "https://www.martinsmillisd.net/district-testing-coordinator",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Angela Fuller",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.martinsmillisd.net/special-programs-2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4829280",
+   "name": "MASON ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.masonisd.net/",
+    "https://www.masonisd.net/administration-and-staff-2",
+    "https://www.masonisd.net/administration-and-staff-3",
+    "https://www.masonisd.net/departments"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4829700",
+   "name": "MCCAMEY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.mcisd.esc18.net/",
+    "https://www.mcisd.esc18.net/page/misd-administraton-department",
+    "https://www.mcisd.esc18.net/staff"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Barnes",
+     "title": "TESTING COORDINATOR",
+     "where": "district",
+     "source": "https://www.mcisd.esc18.net/staff",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4831770",
+   "name": "MOUNT VERNON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.mtvernonisd.net/",
+    "https://www.mtvernonisd.net/athletics",
+    "https://www.mtvernonisd.net/115361_2",
+    "https://www.mtvernonisd.net/308481_2"
+   ],
+   "people": [
+    {
+     "name": "Stephen Ladd",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.mtvernonisd.net/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Staci Peterson",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.mtvernonisd.net/115361_2",
+     "confidence": "high"
+    },
+    {
+     "name": "McClain, Travis",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mtvernonisd.net/308481_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4831920",
+   "name": "MULLIN ISD",
+   "status": "found",
+   "pages": [
+    "https://www.mullinisd.net/",
+    "https://www.mullinisd.net/120094_1",
+    "https://www.mullinisd.net/admindirectory",
+    "https://www.mullinisd.net/262847_3"
+   ],
+   "people": [
+    {
+     "name": "Katherine Moreno",
+     "title": "Director of Special Populations",
+     "where": "district",
+     "source": "https://www.mullinisd.net/admindirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4832910",
+   "name": "NORMANGEE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.normangeeisd.org/",
+    "https://www.normangeeisd.org/athletics-director",
+    "https://www.normangeeisd.org/administration",
+    "https://www.normangeeisd.org/administrative-assistant-to-the-sup",
+    "https://www.normangeeisd.org/curriculum"
+   ],
+   "people": [
+    {
+     "name": "Tonya Bronikowski",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.normangeeisd.org/athletics-director",
+     "confidence": "high"
+    },
+    {
+     "name": "Chris Sexton",
+     "title": "Athletics Director",
+     "where": "district",
+     "source": "https://www.normangeeisd.org/athletics-director",
+     "confidence": "high"
+    },
+    {
+     "name": "Jena Stewart",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.normangeeisd.org/athletics-director",
+     "confidence": "high"
+    },
+    {
+     "name": "Haylee Sikes",
+     "title": "Daycare Director",
+     "where": "district",
+     "source": "https://www.normangeeisd.org/athletics-director",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4833690",
+   "name": "ONALASKA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.onalaskaisd.net/",
+    "https://www.onalaskaisd.net/athletics",
+    "https://www.onalaskaisd.net/administration",
+    "https://www.onalaskaisd.net/curriculum",
+    "https://www.onalaskaisd.net/departments"
+   ],
+   "people": [
+    {
+     "name": "Nick Tyerman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.onalaskaisd.net/athletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }
