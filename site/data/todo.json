@@ -6804,6 +6804,54 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602247",
+"name": "Guajome Learning Centers District",
+"web": "http://www.guajome.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602248",
+"name": "Altus Schools North County District",
+"web": "http://www.audeo3.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602253",
+"name": "Chrysalis Charter District",
+"web": "http://www.chrysalischarterschool.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602257",
+"name": "Animo Pat Brown District",
+"web": "http://ca.greendot.org/patbrown",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

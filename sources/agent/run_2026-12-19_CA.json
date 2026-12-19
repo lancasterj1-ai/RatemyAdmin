@@ -14412,6 +14412,293 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0602238",
+   "name": "Hayward Twin Oaks Montessori District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.haywardtwinoaks.org/",
+    "https://www.haywardtwinoaks.org/apps/pages/index.jsp?uREC_ID=2525060&type=d"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602239",
+   "name": "Wildflower Open Classroom District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wildflowerschool.com/",
+    "https://www.wildflowerschool.com/page/about-our-curriculum",
+    "https://www.wildflowerschool.com/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602240",
+   "name": "Kipp Prize Preparatory Academy District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-prize-preparatory/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602241",
+   "name": "ISANA Octavia Academy District",
+   "status": "found",
+   "pages": [
+    "https://isana.org/",
+    "https://isana.org/the-five/special-education/",
+    "https://isana.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Anthony Castellanos",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rosemary Garcia",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Ifeyinwa Njubigbo",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://isana.org/the-five/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602242",
+   "name": "Fenton Primary Center District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.fpc.fentoncharter.net/\nCall log:\nnavigating to \"http://www.fpc.fento"
+  },
+  {
+   "id": "0602243",
+   "name": "Orange County Academy of Sciences and Arts District",
+   "status": "found",
+   "pages": [
+    "https://www.ocasa.org/",
+    "https://www.ocasa.org/",
+    "https://www.ocasa.org/en-us/contact",
+    "https://www.ocasa.org/en-us/join-our-team",
+    "https://www.ocasa.org/en-us/ocasa-teachers-and-staff"
+   ],
+   "people": [
+    {
+     "name": "Ms. Lee",
+     "title": "Wellness Coordinator",
+     "where": "district",
+     "source": "https://www.ocasa.org/en-us/ocasa-teachers-and-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602244",
+   "name": "Great Valley Academy - Salida District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greatvalleyacademy.com/home/Homepage-en.html",
+    "https://www.greatvalleyacademy.com/pages/Contact-Us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602245",
+   "name": "Orange County Educational Arts Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://oceaa.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602246",
+   "name": "Sierra Foothill Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sierrafoothillcharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602247",
+   "name": "Guajome Learning Centers District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.guajome.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.guajome.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602248",
+   "name": "Altus Schools North County District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.altusnorthcounty.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.altusnorthcounty.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0602249",
+   "name": "Para Los Ninos Charter District",
+   "status": "found",
+   "pages": [
+    "http://paralosninos.org/charter-elementary-school/",
+    "https://paralosninos.org/leadership/",
+    "http://paralosninos.org/contact/",
+    "https://paralosninos.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Isabel Cueva",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "http://paralosninos.org/charter-elementary-school/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602250",
+   "name": "Alta-Dutch Flat Union Elementary",
+   "status": "none_listed",
+   "pages": [
+    "https://www.alta.k12.ca.us/",
+    "https://www.alta.k12.ca.us/departments",
+    "https://www.alta.k12.ca.us/departments/business-human-resources",
+    "https://www.alta.k12.ca.us/departments/caaspp",
+    "https://www.alta.k12.ca.us/departments/common-core"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602252",
+   "name": "Dixon Montessori Charter District",
+   "status": "found",
+   "pages": [
+    "https://dixonmontessori.org/",
+    "https://dixonmontessori.org/",
+    "https://dixonmontessori.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Danielle Shea",
+     "title": "Student Services Administrator",
+     "where": "district",
+     "source": "https://dixonmontessori.org/special-education/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602253",
+   "name": "Chrysalis Charter District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.chrysalischarterschool.com/"
+   ],
+   "people": [],
+   "note": "title: '404 Not Found'; text: 'Not Found The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.'"
+  },
+  {
+   "id": "0602254",
+   "name": "Magnolia Science Academy 7 District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602255",
+   "name": "Discovery Charter Preparatory #2 District",
+   "status": "none_listed",
+   "pages": [
+    "https://discoveryprep.org/",
+    "https://discoveryprep.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602257",
+   "name": "Animo Pat Brown District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/patbrown"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602258",
+   "name": "Coastal Academy Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.classicalacademy.com/",
+    "https://www.classicalacademy.com/leadership"
+   ],
+   "people": [
+    {
+     "name": "Becky Cannon",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.classicalacademy.com/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602259",
+   "name": "KIPP Heritage Academy District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.kippbayarea.org/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
