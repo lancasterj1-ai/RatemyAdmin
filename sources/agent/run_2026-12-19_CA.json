@@ -10955,6 +10955,436 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0602018",
+   "name": "Barack Obama Charter District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602019",
+   "name": "Jardin de la Infancia District",
+   "status": "none_listed",
+   "pages": [
+    "https://jardindelainfancia.wixsite.com/website"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602020",
+   "name": "KIPP Los Angeles College Preparatory District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/laprep",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602021",
+   "name": "Sierra Academy of Expeditionary Learning District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sierraacademy.net/",
+    "https://www.sierraacademy.net/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602022",
+   "name": "Camarillo Academy of Progressive Education District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.camarillocharter.org/\", waiting until \"domconte"
+  },
+  {
+   "id": "0602023",
+   "name": "Ingenium Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://ingeniumcharter.org/lander"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602024",
+   "name": "La Vida Charter District",
+   "status": "found",
+   "pages": [
+    "https://lavidaschool.org/",
+    "https://lavidaschool.org/administration/",
+    "https://lavidaschool.org/directory/"
+   ],
+   "people": [
+    {
+     "name": "Dory Haselswerdt",
+     "title": "Registrar, Special Ed Coordinator",
+     "where": "district",
+     "source": "https://lavidaschool.org/directory/",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrew Miller",
+     "title": "Testing Coordinator",
+     "where": "district",
+     "source": "https://lavidaschool.org/directory/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602025",
+   "name": "Ivy Academia District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.iaecs.org/",
+    "https://www.iaecs.org/about_us/leadership_team",
+    "https://www.iaecs.org/program/academics/curriculum",
+    "https://www.iaecs.org/program/student_services",
+    "https://www.iaecs.org/program/student_services/student_support_iep_504"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602026",
+   "name": "Summit Public School: Tamalpais District",
+   "status": "found",
+   "pages": [
+    "https://summitps.org/our-schools/summit-tamalpais-richmond/",
+    "https://summitps.org/our-schools/summit-tamalpais-richmond/summit-tamalpais-curriculum/",
+    "https://summitps.org/who-we-are/summit-leadership/",
+    "https://summitps.org/join-our-team/",
+    "https://summitps.org/our-schools/summit-tamalpais-richmond/contact-summit-tam/"
+   ],
+   "people": [
+    {
+     "name": "Diana Bernales Lock",
+     "title": "Director of Expeditions",
+     "where": "Summit Tamalpais Middle School",
+     "source": "https://summitps.org/our-schools/summit-tamalpais-richmond/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dina Le",
+     "title": "Director of Postsecondary Pathways",
+     "where": "district",
+     "source": "https://summitps.org/who-we-are/summit-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Zach Lilly",
+     "title": "Athletic Director",
+     "where": "Summit Tamalpais",
+     "source": "https://summitps.org/our-schools/summit-tamalpais-richmond/contact-summit-tam/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602027",
+   "name": "Antioch Charter Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://antiochcharteracademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602030",
+   "name": "KIPP Excelencia Community Preparatory District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-excelencia-community-prep-upper/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602034",
+   "name": "Gateway International District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.gcccharters.org/",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Beliefs/index.html",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Core-Commitments/index.html",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Core-Values/index.html",
+    "https://www.gcccharters.org/Administration-/About-Us/Blueprint-for-Excellence/Dreams-and-Aspirations/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602035",
+   "name": "Pacific Springs Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://springscs.org/",
+    "https://springscs.org/about-us/leadership",
+    "https://springscs.org/about-us/leadership-administrative-staff/leadership/pupil-services",
+    "https://springscs.org/contact/administration-contacts",
+    "https://springscs.org/programs/homeschool/homeschool-k-12/curriculum-warehouse"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602036",
+   "name": "Eleanor Roosevelt Community Learning Center District",
+   "status": "found",
+   "pages": [
+    "https://www.erclc.org/",
+    "https://www.erclc.org/tk-6",
+    "http://erclc.org/staff-directory",
+    "https://erclc.org/236582_2",
+    "https://www.erclc.org/staff-directory"
+   ],
+   "people": [
+    {
+     "name": "Allan Benton",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "http://erclc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Alisha Lewis",
+     "title": "Director of College and Career Counseling",
+     "where": "district",
+     "source": "http://erclc.org/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Ron Paez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "http://erclc.org/staff-directory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602037",
+   "name": "Invictus Academy of Richmond District",
+   "status": "found",
+   "pages": [
+    "https://www.invictusofrichmond.org/",
+    "https://www.invictusofrichmond.org/join-our-team",
+    "https://www.invictusofrichmond.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Robyn Shapiro",
+     "title": "Director of MTSS",
+     "where": "Invictus Academy of Richmond",
+     "source": "https://www.invictusofrichmond.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Henry Lincoln",
+     "title": "Restorative Justice Coordinator",
+     "where": "Invictus Academy of Richmond",
+     "source": "https://www.invictusofrichmond.org/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602038",
+   "name": "Luis Valdez Leadership Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sjlvla.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sjlvla.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0602039",
+   "name": "Golden Eagle Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.gecs.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0602040",
+   "name": "NOVA Academy - Coachella District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nova-academy.org/"
+   ],
+   "people": [],
+   "note": "title: 'Select Campus'; text: 'Orange County Middle School High School Desert Communities High School'"
+  },
+  {
+   "id": "0602041",
+   "name": "KIPP Vida Preparatory Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/vida",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602042",
+   "name": "Olive Grove Charter - Orcutt/Santa Maria District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.olivegrovecharter.org/",
+    "https://www.olivegrovecharter.org/contacts/special-education-2/",
+    "https://www.olivegrovecharter.org/events/governance-documents/student-services-policies/",
+    "https://www.olivegrovecharter.org/online-curriculum/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

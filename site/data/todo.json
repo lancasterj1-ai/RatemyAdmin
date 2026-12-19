@@ -6516,6 +6516,30 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602038",
+"name": "Luis Valdez Leadership Academy District",
+"web": "http://www.sjlvla.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602040",
+"name": "NOVA Academy - Coachella District",
+"web": "http://www.nova-academy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
