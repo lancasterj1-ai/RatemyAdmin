@@ -6394,6 +6394,409 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.alamedaclc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0601666",
+   "name": "Alliance Collins Family College-Ready High District",
+   "status": "thin_page",
+   "pages": [
+    "https://collinsfamilyjaguars.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'collinsfamilyjaguars.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0601667",
+   "name": "Aspire Pacific Academy District",
+   "status": "found",
+   "pages": [
+    "https://aspirepublicschools.org/locations/los-angeles/aspire-pacific-academy/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Arzate",
+     "title": "Special Education Administrator",
+     "where": "Aspire Pacific Academy",
+     "source": "https://aspirepublicschools.org/locations/los-angeles/aspire-pacific-academy/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601669",
+   "name": "Golden Valley River District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.goldenvalleycharter.org/\", waiting until \"domco"
+  },
+  {
+   "id": "0601670",
+   "name": "Richmond Charter Elementary-Benito Juarez District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601671",
+   "name": "Alpha: Cornerstone Academy Preparatory District",
+   "status": "found",
+   "pages": [
+    "https://www.alphapublicschools.org/",
+    "https://www.alphapublicschools.org/school-leadership/",
+    "https://www.alphapublicschools.org/special-education/",
+    "https://www.alphapublicschools.org/contact-us/",
+    "https://www.alphapublicschools.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Russell Michaud",
+     "title": "Managing Director of Special Education",
+     "where": "district",
+     "source": "https://www.alphapublicschools.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601677",
+   "name": "Crescent View West Public Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://cvwest.org/",
+    "https://cvwest.org/",
+    "https://cvwest.org/contact-us",
+    "https://cvwest.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601678",
+   "name": "Magnolia Science Academy 4 District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601679",
+   "name": "Valor Academy Middle District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.brightstarschools.org/vams\", waiting until \"dom"
+  },
+  {
+   "id": "0601681",
+   "name": "SIATech Academy South District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.siatechschools.org/",
+    "https://www.siatechschools.org/student-support-services",
+    "https://www.siatechschools.org/contact-siatech-charter-high-schools?hsLang=en"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601682",
+   "name": "MethodSchools District",
+   "status": "none_listed",
+   "pages": [
+    "https://methodschools.org/",
+    "https://methodschools.org/contact",
+    "https://methodschools.org/instructional-funds"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601684",
+   "name": "High Tech LA District",
+   "status": "found",
+   "pages": [
+    "https://www.ht-la.org/",
+    "https://www.ht-la.org/apps/pages/index.jsp?uREC_ID=1656484&type=d&pREC_ID=1803361",
+    "https://www.ht-la.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Ms. Nicole Dorfler",
+     "title": "Director of College Advising, Director of Community Outreach and Recruitment",
+     "where": "district",
+     "source": "https://www.ht-la.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601685",
+   "name": "Morrice Schaefer Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.pousd.org/",
+    "https://www.pousd.org/departments.html",
+    "https://www.pousd.org/student-support-services.html",
+    "https://www.pousd.org/contact-us.html",
+    "https://www.pousd.org/district-office-staff.html"
+   ],
+   "people": [
+    {
+     "name": "Tracy Whitaker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.pousd.org/student-support-services.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Venegas",
+     "title": "Director of Innovative Learning",
+     "where": "district",
+     "source": "https://www.pousd.org/district-office-staff.html",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601688",
+   "name": "JCS - Cedar Cove District",
+   "status": "none_listed",
+   "pages": [
+    "https://cedarcove.jcs-inc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601689",
+   "name": "Pivot Charter School - San Diego II District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pivotsandiego.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601690",
+   "name": "Alliance Leichtman-Levine FF High District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.llesat.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601691",
+   "name": "Community School for Creative Education District",
+   "status": "found",
+   "pages": [
+    "https://communityschoolforcreativeeducation.org/",
+    "https://communityschoolforcreativeeducation.org/",
+    "https://communityschoolforcreativeeducation.org/administration",
+    "https://communityschoolforcreativeeducation.org/curriculum",
+    "https://communityschoolforcreativeeducation.org/leadership"
+   ],
+   "people": [
+    {
+     "name": "MS. JESSICA BOOKER",
+     "title": "Expanded Learning Opportunities Program Coordinator",
+     "where": "district",
+     "source": "https://communityschoolforcreativeeducation.org/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Ms. Amy Gaerlan",
+     "title": "ELPAC Local Educational Agency (LEA) Coordinator",
+     "where": "district",
+     "source": "https://communityschoolforcreativeeducation.org/leadership",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601693",
+   "name": "KIPP Academy of Opportunity District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/opportunity",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601694",
+   "name": "Alliance Jack H. Skirball Middle District",
+   "status": "thin_page",
+   "pages": [
+    "https://skirballmiddle.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'skirballmiddle.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0601695",
+   "name": "San Jose Charter Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sanjosecharteracademy.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sanjosecharteracademy.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed wh'"
+  },
+  {
+   "id": "0601696",
+   "name": "KIPP Compton Community District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/compton",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

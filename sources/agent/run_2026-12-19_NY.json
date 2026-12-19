@@ -5681,6 +5681,432 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3680280",
+   "name": "DUTCHESS BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dcboces.org/",
+    "https://www.dcboces.org/resource/administrator",
+    "https://www.dcboces.org/programs/directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680300",
+   "name": "ERIE 1 BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.e1b.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.e1b.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "3680320",
+   "name": "ERIE 2-CHAUTAUQUA-CATTARAUGUS BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.e2ccb.org/",
+    "https://www.e2ccb.org/",
+    "https://www.e2ccb.org/about/administration/",
+    "https://www.e2ccb.org/programs/special-education/",
+    "https://www.e2ccb.org/services/administrative/"
+   ],
+   "people": [
+    {
+     "name": "Robin Brown",
+     "title": "Director of Alternative & Special Education",
+     "where": "district",
+     "source": "https://www.e2ccb.org/programs/special-education/",
+     "confidence": "high"
+    },
+    {
+     "name": "Carrie Davenport",
+     "title": "Associate Director of Alt. & Special Education",
+     "where": "district",
+     "source": "https://www.e2ccb.org/programs/special-education/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680380",
+   "name": "OTSEGO-DELAWARE-SCHOHARIE-GREENE BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.oncboces.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680400",
+   "name": "HAMILTON-FULTON-MONTGOMERY BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.hfmboces.org/",
+    "https://www.hfmboces.org/programs-services/special-education/",
+    "https://www.hfmboces.org/components/",
+    "https://www.hfmboces.org/contact/",
+    "https://www.hfmboces.org/programs-services/district-services/instructional-services/"
+   ],
+   "people": [
+    {
+     "name": "Michael DiMezza",
+     "title": "Director of Workforce Development and CTE",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Ott",
+     "title": "Administrative Coordinator, Career and Technical Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Christine Carioto",
+     "title": "Administrative Coordinator of Adult Literacy and Corrections Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dan Salvagni",
+     "title": "Director/Principal of Special Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Bellen",
+     "title": "Administrative Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexandria Green",
+     "title": "Administrative Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Matt Popp",
+     "title": "Administrative Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jill Reilly",
+     "title": "Administrative Coordinator of Special Education",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tara Caraco",
+     "title": "Administrative Coordinator of Instructional Services",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "David Itzo",
+     "title": "Administrative Coordinator of Adirondack Academy (Alternative Education)",
+     "where": "Adirondack Academy",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Molly White",
+     "title": "Administrative Coordinator of PTECH (Pathways in Technology Early College High School)",
+     "where": "PTECH (Pathways in Technology Early College High School)",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kristi J. Beedon",
+     "title": "Administrative Coordinator of School Library System & Instructional Resource Center",
+     "where": "district",
+     "source": "https://www.hfmboces.org/contact/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680420",
+   "name": "HERKIMER-FULTON-HAMILTON-OTSEGO BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.herkimer-boces.org/",
+    "https://www.herkimer-boces.org/page/professional-development"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680440",
+   "name": "JEFFERSON-LEWIS-HAMILTON-HERKIMER-ONEIDA BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.boces.com/",
+    "https://www.boces.com/district-leader",
+    "https://www.boces.com/pes",
+    "https://www.boces.com/contact",
+    "https://www.boces.com/our-locations"
+   ],
+   "people": [
+    {
+     "name": "Christopher Leins",
+     "title": "Director of Programs for Exceptional Students",
+     "where": "district",
+     "source": "https://www.boces.com/pes",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680460",
+   "name": "GENESEE VALLEY BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.gvboces.org/"
+   ],
+   "people": [
+    {
+     "name": "Kathryn Zuroski",
+     "title": "GV BOCES Director of Special Education",
+     "where": "district",
+     "source": "https://www.gvboces.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680480",
+   "name": "MADISON-ONEIDA BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.moboces.org/",
+    "https://www.moboces.org/administration",
+    "https://www.moboces.org/scd",
+    "https://moboces.org/directory",
+    "https://www.moboces.org/135028_3"
+   ],
+   "people": [
+    {
+     "name": "Rebecca Copp",
+     "title": "SCD Director",
+     "where": "district",
+     "source": "https://www.moboces.org/135028_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maria Smith",
+     "title": "Mid-State Teacher Center Director",
+     "where": "district",
+     "source": "https://www.moboces.org/135028_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Le\u00adBlanc",
+     "title": "SLS DIRECTOR / MEDIA SERVICES COORDINATOR",
+     "where": "district",
+     "source": "https://www.moboces.org/135028_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680500",
+   "name": "MONROE 1 BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.monroe.edu/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.monroe.edu Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3680520",
+   "name": "MONROE 2-ORLEANS BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.monroe2boces.org/",
+    "https://www.monroe2boces.org/Administration.aspx",
+    "https://www.monroe2boces.org/ExceptionalChildren_home.aspx",
+    "https://www.monroe2boces.org/officeofcurriculuminstructionandprofessionaldevelopment_home.aspx",
+    "https://www.monroe2boces.org/protected/ArticleView.aspx?iid=5UIABI&dasi=33AY"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680540",
+   "name": "NASSAU BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.nassauboces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.nassauboces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "3680560",
+   "name": "ONEIDA-HERKIMER-MADISON BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.oneida-boces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.oneida-boces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "3680580",
+   "name": "ONONDAGA-CORTLAND-MADISON BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.ocmboces.org/",
+    "https://www.ocmboces.org/management",
+    "https://www.ocmboces.org/specialeducation",
+    "https://www.ocmboces.org/teacherpage.cfm?teacher=2753",
+    "https://www.ocmboces.org/"
+   ],
+   "people": [
+    {
+     "name": "Bryan Finlon",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.ocmboces.org/specialeducation",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Cooper",
+     "title": "Assistant Director of Special Education",
+     "where": "district",
+     "source": "https://www.ocmboces.org/specialeducation",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680600",
+   "name": "ONTARIO-SENECA-YATES-CAYUGA-WAYNE BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wflboces.org/",
+    "https://www.wflboces.org/o/wflb/page/administration",
+    "https://www.wflboces.org/page/administration",
+    "https://www.wflboces.org/page/leadership-academy",
+    "https://www.wflboces.org/page/leadership-institute"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680620",
+   "name": "ORANGE-ULSTER BOCES",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ouboces.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ouboces.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3680640",
+   "name": "ORLEANS-NIAGARA BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.onboces.org/",
+    "https://www.onboces.org/page/leadership-opportunities",
+    "https://www.onboces.org/page/special-programs",
+    "https://www.onboces.org/page/our-team-adult-and-continuing-education",
+    "https://www.onboces.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Ronald J. Barstys, Ph.D.",
+     "title": "Director of Special Programs & Educational Services",
+     "where": "district",
+     "source": "https://www.onboces.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Danielle Leonardis",
+     "title": "Associate Director of Elementary Special Programs",
+     "where": "district",
+     "source": "https://www.onboces.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Lorrina Kostuk-Madonia",
+     "title": "Associate Director of Secondary Special Programs",
+     "where": "district",
+     "source": "https://www.onboces.org/page/special-programs",
+     "confidence": "high"
+    },
+    {
+     "name": "Michael Weyrauch, Ph.D.",
+     "title": "Director of CTE & Adult Education",
+     "where": "district",
+     "source": "https://www.onboces.org/page/our-team-adult-and-continuing-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Robinson",
+     "title": "Coordinator of Adult Education",
+     "where": "district",
+     "source": "https://www.onboces.org/page/our-team-adult-and-continuing-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680660",
+   "name": "OSWEGO BOCES",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.oswegoboces.org/\nCall log:\nnavigating to \"http://www.oswegoboces.org"
+  },
+  {
+   "id": "3680680",
+   "name": "PUTNAM-WESTCHESTER BOCES",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
   }
  ]
 }

@@ -5521,6 +5521,204 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "1734100",
+   "name": "Riverton CUSD 14",
+   "status": "found",
+   "pages": [
+    "https://www.rivertonschools.org/",
+    "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464289&type=d&pREC_ID=2736223",
+    "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464252&type=d&pREC_ID=2736118",
+    "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464188&type=d&pREC_ID=2742051",
+    "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464283&type=d&pREC_ID=2736144"
+   ],
+   "people": [
+    {
+     "name": "Katie Nichols",
+     "title": "District Activities Director",
+     "where": "district",
+     "source": "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464289&type=d&pREC_ID=2736223",
+     "confidence": "high"
+    },
+    {
+     "name": "Casey Acree",
+     "title": "Coordinator of Athletic Engagement & Program Development",
+     "where": "district",
+     "source": "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464289&type=d&pREC_ID=2736223",
+     "confidence": "high"
+    },
+    {
+     "name": "Brenda Brown",
+     "title": "Alternative Education Placement Supervisor",
+     "where": "Riverton High School",
+     "source": "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464252&type=d&pREC_ID=2736118",
+     "confidence": "high"
+    },
+    {
+     "name": "Eric Eaton",
+     "title": "Student Services Coordinator",
+     "where": "Riverton High School",
+     "source": "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464252&type=d&pREC_ID=2736118",
+     "confidence": "high"
+    },
+    {
+     "name": "Angelique Hamilton",
+     "title": "Director of Curriculum & Innovation",
+     "where": "district",
+     "source": "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464252&type=d&pREC_ID=2736118",
+     "confidence": "high"
+    },
+    {
+     "name": "Beth Flanders",
+     "title": "Students Services Coordinator",
+     "where": "Riverton Middle School",
+     "source": "https://www.rivertonschools.org/apps/pages/index.jsp?uREC_ID=4464188&type=d&pREC_ID=2742051",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1732550",
+   "name": "Prairie Hill CCSD 133",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://prairiehill.org/\", waiting until \"domcontentloaded\""
+  },
+  {
+   "id": "1742300",
+   "name": "Whiteside SD 115",
+   "status": "found",
+   "pages": [
+    "https://www.wssd115.org/",
+    "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+    "https://www.wssd115.org/vnews/display.v/SEC/Athletics%20%26%20Activities%7CSports"
+   ],
+   "people": [
+    {
+     "name": "Destiny Granger",
+     "title": "ALC Supervisor",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Tony Little",
+     "title": "ALC Supervisor",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Johnathan Marchbanks",
+     "title": "ESP Director",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Chris Stinnett",
+     "title": "Special Education Coordinator/School Psychologist",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Connolly",
+     "title": "Reading Intervention Coordinator",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Shelley Luetkemeyer",
+     "title": "Elementary Media Coordinator",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Walter Jackson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wssd115.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1708070",
+   "name": "Cairo USD 1",
+   "status": "found",
+   "pages": [
+    "https://www.cairoschooldistrict1.com/",
+    "https://www.cairoschooldistrict1.com/apps/staff/",
+    "https://www.cairoschooldistrict1.com/apps/pages/index.jsp?uREC_ID=1020858&type=d&pREC_ID=1327326",
+    "https://www.cairoschooldistrict1.com/apps/pages/index.jsp?uREC_ID=2203001&type=d&pREC_ID=2407072",
+    "https://www.cairoschooldistrict1.com/apps/pages/index.jsp?uREC_ID=996785&type=d"
+   ],
+   "people": [
+    {
+     "name": "Allen Pearman",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cairoschooldistrict1.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Petrie Stanback",
+     "title": "ECH Coordinator",
+     "where": "Cairo Elementary School",
+     "source": "https://www.cairoschooldistrict1.com/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Brazier",
+     "title": "EPI Supervisor",
+     "where": "district",
+     "source": "https://www.cairoschooldistrict1.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1711290",
+   "name": "Creve Coeur SD 76",
+   "status": "found",
+   "pages": [
+    "https://www.cc76.org/",
+    "https://www.cc76.org/lasalle-staff.html",
+    "https://www.cc76.org/parkview-staff.html",
+    "https://www.cc76.org/athletics.html",
+    "https://www.cc76.org/curriculum-maps.html"
+   ],
+   "people": [
+    {
+     "name": "Kathryn Sponholz",
+     "title": "PFAE Instructional Director",
+     "where": "LaSalle Elementary School",
+     "source": "https://www.cc76.org/lasalle-staff.html",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jason Thompson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cc76.org/athletics.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

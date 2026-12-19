@@ -6137,6 +6137,565 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.mcesc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904907",
+   "name": "Pickaway County ESC",
+   "status": "found",
+   "pages": [
+    "https://www.pickawayesc.org/",
+    "https://www.pickawayesc.org/page/curriculum-coordinators",
+    "https://www.pickawayesc.org/page/curriculum-director-network",
+    "https://www.pickawayesc.org/page/special-education",
+    "https://www.pickawayesc.org/page/special-education-director-network"
+   ],
+   "people": [
+    {
+     "name": "Amy Boston",
+     "title": "Curriculum Coordinator (Circleville K-5)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/curriculum-coordinators",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Ashley Gates",
+     "title": "Curriculum Coordinator (Circleville 6-12)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/curriculum-coordinators",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Amy Colburn",
+     "title": "Curriculum Coordinator (Logan Elm)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/curriculum-coordinators",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Beth Keplar",
+     "title": "Curriculum Coordinator (Teays Valley)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/curriculum-coordinators",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Olivia Thompson",
+     "title": "Curriculum Coordinator (Westfall)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/curriculum-coordinators",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lisa Heins",
+     "title": "Preschool coordinator",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Amanda Knotts",
+     "title": "Pickaway County Board of DD Education coordinator",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/special-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Sandra Elsea",
+     "title": "Logan Elm Local Special Education director",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica O'Keeffe",
+     "title": "Teays Valley Local Special Education director (6-12+)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Jaymi Brumfield",
+     "title": "Teays Valley Local Special Education director (K-5)",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Emily Fox",
+     "title": "Westfall Local Special Education director",
+     "where": "district",
+     "source": "https://www.pickawayesc.org/page/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904925",
+   "name": "Preble County ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.preblecountyesc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904930",
+   "name": "Putnam County ESC",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.putnamcountyesc.org/\", waiting until \"domconten"
+  },
+  {
+   "id": "3904996",
+   "name": "Summit County ESC",
+   "status": "found",
+   "pages": [
+    "https://www.summitesc.org/",
+    "https://www.summitesc.org/",
+    "https://www.summitesc.org/AdministrativeServices.aspx",
+    "https://www.summitesc.org/Curriculum.aspx",
+    "https://www.summitesc.org/LeadershipSymposium2026.aspx"
+   ],
+   "people": [
+    {
+     "name": "Andrea Patt",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.summitesc.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kimberly Monachino",
+     "title": "special education director",
+     "where": "district",
+     "source": "https://www.summitesc.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Zach Miley",
+     "title": "Director of Early Learning and Wellness",
+     "where": "district",
+     "source": "https://www.summitesc.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Jane Stanchina",
+     "title": "Career Technical Education (CTE) director, Six District Educational Compact",
+     "where": "district",
+     "source": "https://www.summitesc.org/LeadershipSymposium2026.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lisa Tripney",
+     "title": "Career Technical Education (CTE) director, Portage Lakes Career Center",
+     "where": "Portage Lakes Career Center",
+     "source": "https://www.summitesc.org/LeadershipSymposium2026.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "William DiMascio",
+     "title": "Career Technical Education (CTE) director, 4 Cities Compact",
+     "where": "district",
+     "source": "https://www.summitesc.org/LeadershipSymposium2026.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905026",
+   "name": "East Central Ohio ESC",
+   "status": "found",
+   "pages": [
+    "https://www.ecoesc.org/",
+    "https://www.ecoesc.org/curriculum/",
+    "https://www.ecoesc.org/guernsey-county-girls-day-builds-confidence-leadership-and-connection/",
+    "https://www.ecoesc.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Julie Rotruck",
+     "title": "ECOESC Gifted Coordinator",
+     "where": "district",
+     "source": "https://www.ecoesc.org/guernsey-county-girls-day-builds-confidence-leadership-and-connection/",
+     "confidence": "high"
+    },
+    {
+     "name": "Michele Carlisle",
+     "title": "distance education coordinator",
+     "where": "district",
+     "source": "https://www.ecoesc.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905040",
+   "name": "Warren County ESC",
+   "status": "found",
+   "pages": [
+    "https://warrencountyesc.com/",
+    "https://warrencountyesc.com/about-us/leadership/",
+    "https://warrencountyesc.com/services/special-education-supervision/",
+    "https://warrencountyesc.com/services/student-programs/coordinated-care-department/"
+   ],
+   "people": [
+    {
+     "name": "Kara Dirksing",
+     "title": "Senior Executive Director of Special Education",
+     "where": "district",
+     "source": "https://warrencountyesc.com/services/special-education-supervision/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Kathie MacNeil",
+     "title": "Director, Coordinated Care Department",
+     "where": "district",
+     "source": "https://warrencountyesc.com/services/student-programs/coordinated-care-department/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Stevens",
+     "title": "Clinical Committee Coordinator",
+     "where": "district",
+     "source": "https://warrencountyesc.com/services/student-programs/coordinated-care-department/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910080",
+   "name": "Athens County Board of DD",
+   "status": "found",
+   "pages": [
+    "https://athenscbdd.org/",
+    "https://athenscbdd.org/administration/",
+    "https://athenscbdd.org/administration/policies/",
+    "https://athenscbdd.org/ssa/",
+    "https://athenscbdd.org/ui/"
+   ],
+   "people": [
+    {
+     "name": "Jamie Bartee",
+     "title": "Director of Educational Services",
+     "where": "district",
+     "source": "https://athenscbdd.org/administration/",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kendrick, MSS",
+     "title": "Director of Service & Support Administration",
+     "where": "district",
+     "source": "https://athenscbdd.org/administration/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910095",
+   "name": "Medina County Board of DD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mcbdd.org/",
+    "https://www.mcbdd.org/preparing-leaders-for-today-and-tomorrow-celebrating-new-class-of-leadership-academy-graduates/",
+    "https://www.mcbdd.org/service-and-support-administration/",
+    "https://www.mcbdd.org/contact-us/",
+    "https://www.mcbdd.org/staff-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910109",
+   "name": "Portage County Board of DD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.portagedd.org/",
+    "https://www.portagedd.org/services/service-support-administration/",
+    "https://www.portagedd.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910112",
+   "name": "Carroll County Board of DD",
+   "status": "found",
+   "pages": [
+    "http://www.carrollcbdd.org/",
+    "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?About-Leadership-30",
+    "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?Services-and-Support-Service-and-Support-Administration-8",
+    "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?Contact-Us-CarrollBDD-Staff-Directory-69",
+    "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?Contact-Us-SSA-Directory-68"
+   ],
+   "people": [
+    {
+     "name": "Ryan Buck",
+     "title": "Director of Educational Services",
+     "where": "Carroll Hills School",
+     "source": "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?About-Leadership-30",
+     "confidence": "high"
+    },
+    {
+     "name": "Shannan Boone",
+     "title": "Service and Support Director",
+     "where": "district",
+     "source": "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?Services-and-Support-Service-and-Support-Administration-8",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Joann Hilliard",
+     "title": "Training Coordinator",
+     "where": "district",
+     "source": "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?Contact-Us-CarrollBDD-Staff-Directory-69",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Penny Hodgson",
+     "title": "Community Network Coordinator/Special Olympics Coordinator",
+     "where": "district",
+     "source": "http://www.carrollcbdd.org/CarrollCBDD_infomation.php?Contact-Us-CarrollBDD-Staff-Directory-69",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910118",
+   "name": "Union County Board of DD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ucbdd.org/",
+    "https://www.ucbdd.org/about-us/contact-us",
+    "https://www.ucbdd.org/about-us/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910124",
+   "name": "Meigs County Board of DD",
+   "status": "found",
+   "pages": [
+    "https://meigscbdd.org/",
+    "https://meigscbdd.org/services/mui-department/",
+    "https://meigscbdd.org/services/service-and-support-administration/",
+    "https://meigscbdd.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Andrea Jaworski",
+     "title": "SSA Director",
+     "where": "district",
+     "source": "https://meigscbdd.org/contact-us/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3910148",
+   "name": "Allen County Board of DD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.acbdd.org/",
+    "https://www.acbdd.org/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904883",
+   "name": "East Muskingum Local",
+   "status": "found",
+   "pages": [
+    "https://www.eastmschools.org/",
+    "https://www.eastmschools.org/district-office-staff",
+    "https://www.eastmschools.org/administration",
+    "https://www.eastmschools.org/curriculum-guide",
+    "https://www.eastmschools.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Anne Troendly",
+     "title": "Director of Instructional Services",
+     "where": "district",
+     "source": "https://www.eastmschools.org/district-office-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Mike House",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.eastmschools.org/district-office-staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905106",
+   "name": "Great Oaks Career Campuses",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greatoaks.com/",
+    "https://www.greatoaks.com/about-home",
+    "https://www.greatoaks.com/81290_1"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900094",
+   "name": "Monroe Local",
+   "status": "found",
+   "pages": [
+    "https://www.monroelocalschools.com/",
+    "https://www.monroelocalschools.com/contact/",
+    "https://www.monroelocalschools.com/",
+    "https://www.monroelocalschools.com/contact/monroe-local-schools-administrative-office",
+    "https://www.monroelocalschools.com/departments/"
+   ],
+   "people": [
+    {
+     "name": "Jody Long",
+     "title": "Curriculum Director",
+     "where": "district",
+     "source": "https://www.monroelocalschools.com/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nancy Stratton",
+     "title": "Pupil Personnel Director",
+     "where": "district",
+     "source": "https://www.monroelocalschools.com/contact/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lindsey Hudson",
+     "title": "Special Education Supervisor",
+     "where": "district",
+     "source": "https://www.monroelocalschools.com/contact/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904761",
+   "name": "Bright Local",
+   "status": "none_listed",
+   "pages": [
+    "https://www.blsd.us/",
+    "https://www.blsd.us/Forms.aspx",
+    "https://www.blsd.us/Guidance.aspx",
+    "https://www.blsd.us/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904879",
+   "name": "Cardington-Lincoln Local",
+   "status": "found",
+   "pages": [
+    "https://www.cardington.k12.oh.us/",
+    "https://www.cardington.k12.oh.us/leadership"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Zierden",
+     "title": "Director of Curriculum, School Improvement and Assessment",
+     "where": "district",
+     "source": "https://www.cardington.k12.oh.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy Hill",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cardington.k12.oh.us/leadership",
+     "confidence": "high"
+    },
+    {
+     "name": "Kyle Baughn",
+     "title": "Director Athletics and Activities",
+     "where": "district",
+     "source": "https://www.cardington.k12.oh.us/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905013",
+   "name": "Champion Local",
+   "status": "found",
+   "pages": [
+    "https://www.championlocal.org/",
+    "https://www.championlocal.org/athletics",
+    "https://www.championlocal.org/athletics/athletic_department",
+    "https://www.championlocal.org/services/special_education"
+   ],
+   "people": [
+    {
+     "name": "Emily Metheny",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.championlocal.org/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3905017",
+   "name": "Joseph Badger Local",
+   "status": "found",
+   "pages": [
+    "https://badgerbraves.org/",
+    "https://badgerbraves.org/athletics/",
+    "https://badgerbraves.org/departments/",
+    "https://badgerbraves.org/from-the-trumbull-county-sheriffs-department/",
+    "https://badgerbraves.org/contact/"
+   ],
+   "people": [
+    {
+     "name": "Patrick Carney",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://badgerbraves.org/athletics/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

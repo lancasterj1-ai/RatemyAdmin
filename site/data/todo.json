@@ -5880,6 +5880,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601666",
+"name": "Alliance Collins Family College-Ready High District",
+"web": "http://collinsfamilyjaguars.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601694",
+"name": "Alliance Jack H. Skirball Middle District",
+"web": "http://skirballmiddle.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601695",
+"name": "San Jose Charter Academy District",
+"web": "http://www.sanjosecharteracademy.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -24316,6 +24352,66 @@
 "lid": "3631860",
 "name": "WYOMING CENTRAL SCHOOL DISTRICT",
 "web": "http://www.wyomingcsd.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680300",
+"name": "ERIE 1 BOCES",
+"web": "http://www.e1b.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680500",
+"name": "MONROE 1 BOCES",
+"web": "http://www.monroe.edu",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680540",
+"name": "NASSAU BOCES",
+"web": "http://www.nassauboces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680560",
+"name": "ONEIDA-HERKIMER-MADISON BOCES",
+"web": "http://www.oneida-boces.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3680620",
+"name": "ORANGE-ULSTER BOCES",
+"web": "http://www.ouboces.org",
 "why": [
 "ai"
 ],
