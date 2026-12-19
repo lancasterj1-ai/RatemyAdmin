@@ -5368,6 +5368,319 @@
    "pages": [],
    "people": [],
    "note": "Error: Page.goto: net::ERR_CONNECTION_RESET at http://www.stregisfallscsd.org/\nCall log:\nnavigating to \"http://www.stregisfalls"
+  },
+  {
+   "id": "3600067",
+   "name": "GLOBAL CONCEPTS CHARTER SCHOOL",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.globalconceptscs.org/\nCall log:\nnavigating to \"http://www.globalconc"
+  },
+  {
+   "id": "3628020",
+   "name": "STAMFORD CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.stamfordcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3628140",
+   "name": "STOCKBRIDGE VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.stockbridgevalley.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.stockbridgevalley.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while '"
+  },
+  {
+   "id": "3628800",
+   "name": "TOWN OF WEBB UNION FREE SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.towschool.org/",
+    "https://www.towschool.org/10584_4",
+    "https://www.towschool.org/31024_3",
+    "https://www.towschool.org/43732_2",
+    "https://towschool.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Kyle Brown",
+     "title": "Athletic Director/Asst. Principal",
+     "where": "district",
+     "source": "https://www.towschool.org/31024_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Patricia Gardner",
+     "title": "CSE/CPSE Chair/504 Coordinator",
+     "where": "district",
+     "source": "https://towschool.org/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3629070",
+   "name": "TUCKAHOE COMMON SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tuckahoecommonsd.com/",
+    "https://www.tuckahoecommonsd.com/administration",
+    "https://www.tuckahoecommonsd.com/art-department",
+    "https://www.tuckahoecommonsd.com/curriculum",
+    "https://www.tuckahoecommonsd.com/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3629760",
+   "name": "WAINSCOTT COMMON SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://wainscottschool.org/",
+    "https://wainscottschool.org/about-the-school/directory/"
+   ],
+   "people": [
+    {
+     "name": "Mary Johnsen",
+     "title": "Director, Special Education",
+     "where": "district",
+     "source": "https://wainscottschool.org/about-the-school/directory/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3630450",
+   "name": "WELLS CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wellscsd.org/",
+    "https://www.wellscsd.org/district-policies/section-3-administration",
+    "https://www.wellscsd.org/district-policies/section-7-instruction",
+    "https://www.wellscsd.org/home/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3630900",
+   "name": "WEST VALLEY CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wvalley.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wvalley.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "3631200",
+   "name": "WHEELERVILLE UNION FREE SCHOOL DISTRICT",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3631350",
+   "name": "WHITESVILLE CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.whitesvillesd.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3631500",
+   "name": "WILLSBORO CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://willsborocsd.org/",
+    "https://willsborocsd.org/",
+    "https://willsborocsd.org/special-education/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Leibeck",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://willsborocsd.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3631590",
+   "name": "WINDHAM-ASHLAND-JEWETT CENTRAL SCHOOL DISTRICT",
+   "status": "found",
+   "pages": [
+    "https://www.wajcs.org/",
+    "https://www.wajcs.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Miller, Sandy",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.wajcs.org/staffdirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Savasta, AJ",
+     "title": "Director of Technology/Athletic Director",
+     "where": "district",
+     "source": "https://www.wajcs.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Taibi, Anthony",
+     "title": "Building Principal/Director of Innovative Programs",
+     "where": "Windham-Ashland-Jewett Central School",
+     "source": "https://www.wajcs.org/staffdirectory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3631740",
+   "name": "WORCESTER CENTRAL SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.worcestercs.org/",
+    "https://www.worcestercs.org/Departments.aspx",
+    "https://www.worcestercs.org/ContactUs.aspx",
+    "https://www.worcestercs.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3631830",
+   "name": "WYNANTSKILL UNION FREE SCHOOL DISTRICT",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wynantskillufsd.org/",
+    "https://www.wynantskillufsd.org/district/administration/",
+    "https://www.wynantskillufsd.org/district/special-education/",
+    "https://www.wynantskillufsd.org/contact-us/",
+    "https://www.wynantskillufsd.org/home-instruction-resources/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3631860",
+   "name": "WYOMING CENTRAL SCHOOL DISTRICT",
+   "status": "thin_page",
+   "pages": [
+    "https://www.wyomingcsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.wyomingcsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "3680140",
+   "name": "BROOME-DELAWARE-TIOGA BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.btboces.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680150",
+   "name": "CATTARAUGUS-ALLEGANY-ERIE-WYOMING BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://caboces.org/",
+    "https://caboces.org/boces-administration/",
+    "https://caboces.org/education/instructional-support-services/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680180",
+   "name": "CAYUGA-ONONDAGA BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.cayboces.org/",
+    "https://www.cayboces.org/197995_3",
+    "https://www.cayboces.org/administration",
+    "https://www.cayboces.org/guidance-and-student-services",
+    "https://www.cayboces.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Singer",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cayboces.org/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Erica Sinicropi",
+     "title": "Special Education Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.cayboces.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3680220",
+   "name": "CLINTON-ESSEX-WARREN-WASHINGTON BOCES",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cves.org/",
+    "https://www.cves.org/leadership-team/",
+    "https://www.cves.org/main/?page_id=292",
+    "https://www.cves.org/management-services-leadership/",
+    "https://www.cves.org/rise-center-for-success-leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3680260",
+   "name": "DELAWARE-CHENANGO-MADISON-OTSEGO BOCES",
+   "status": "found",
+   "pages": [
+    "https://www.dcmoboces.com/",
+    "https://www.dcmoboces.com/article/3036936",
+    "https://www.dcmoboces.com/article/3636973",
+    "https://www.dcmoboces.com/o/dcmo-boces/page/instructional-support-services"
+   ],
+   "people": [
+    {
+     "name": "Brandie Nissen",
+     "title": "Professional Learning Coordinator",
+     "where": "district",
+     "source": "https://www.dcmoboces.com/article/3036936",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

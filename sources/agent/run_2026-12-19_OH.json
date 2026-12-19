@@ -5716,6 +5716,427 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "3910145",
+   "name": "Academy for Urban Scholars High School Toledo",
+   "status": "none_listed",
+   "pages": [
+    "https://ausohio.com/",
+    "https://ausohio.com/curriculum/",
+    "https://ausohio.com/contact/",
+    "https://ausohio.com/our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3910147",
+   "name": "Empowered Tech High School",
+   "status": "none_listed",
+   "pages": [
+    "https://www.empoweredtechedu.org/",
+    "https://www.empoweredtechedu.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900012",
+   "name": "Gallia-Vinton ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.galliavintonesc.org/",
+    "https://www.galliavintonesc.org/protected/ArticleView.aspx?iid=6YABUB2&dasi=4GYAI",
+    "https://www.galliavintonesc.org/protected/ArticleView.aspx?iid=6YAGBB2&dasi=4GYAI",
+    "https://www.galliavintonesc.org/protected/EventView.aspx?id=9Y3GIY0A0Y",
+    "https://www.galliavintonesc.org/ContactUs.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900013",
+   "name": "North Point Educational Service Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.npesc.org/",
+    "https://www.npesc.org/vnews/display.v/SEC/About%20Us",
+    "https://www.npesc.org/vnews/display.v/SEC/Administration",
+    "https://www.npesc.org/vnews/display.v/SEC/Administration%7CGoverning%20Board",
+    "https://www.npesc.org/vnews/display.v/SEC/Administration%7CSuperintendent"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3900015",
+   "name": "Northwest Ohio Educational Service Center",
+   "status": "found",
+   "pages": [
+    "https://www.nwoesc.org/",
+    "https://www.nwoesc.org/AdministrativeTeam",
+    "https://www.nwoesc.org/AdministratorsConference",
+    "https://www.nwoesc.org/ProfessionalDevelopment",
+    "https://www.nwoesc.org/SpecialEducation"
+   ],
+   "people": [
+    {
+     "name": "Jill Gilliland",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.nwoesc.org/AdministrativeTeam",
+     "confidence": "high"
+    },
+    {
+     "name": "Andy Hunter",
+     "title": "Director of Curriculum, Instruction, & Professional Development",
+     "where": "district",
+     "source": "https://www.nwoesc.org/AdministrativeTeam",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Fredrick",
+     "title": "Preschool and Related Services Coordinator",
+     "where": "district",
+     "source": "https://www.nwoesc.org/SpecialEducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900063",
+   "name": "North Central Ohio ESC",
+   "status": "found",
+   "pages": [
+    "https://www.ncoesc.org/",
+    "https://www.ncoesc.org/administration",
+    "https://www.ncoesc.org/fiscal",
+    "https://www.ncoesc.org/studentservices",
+    "https://www.ncoesc.org/contact"
+   ],
+   "people": [
+    {
+     "name": "John Davoli",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Bryan Drost",
+     "title": "Executive Director of Instructional Innovation & Grants",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Brianne Fox",
+     "title": "Coordinator for Professional Development, Partnerships & Marketing",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Dr. Laura Kagy",
+     "title": "Director of Workforce Development & Innovative Pathways",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Morgan Kuhn",
+     "title": "Director of Educational and Related Services",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Pachis",
+     "title": "Early Childhood Supervisor",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high"
+    },
+    {
+     "name": "Dawn Waddell",
+     "title": "Director of Community Schools",
+     "where": "district",
+     "source": "https://www.ncoesc.org/administration",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3900092",
+   "name": "Madison-Champaign ESC",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mccesc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mccesc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "3901589",
+   "name": "Midwest Regional ESC",
+   "status": "found",
+   "pages": [
+    "https://www.mresc.org/",
+    "https://www.mresc.org/curriculum-and-instruction/",
+    "https://www.mresc.org/special-education-services/"
+   ],
+   "people": [
+    {
+     "name": "Dave Shellhaas",
+     "title": "Director of Curriculum (Science & Social Studies Specialist)",
+     "where": "district",
+     "source": "https://www.mresc.org/curriculum-and-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Robert Batty",
+     "title": "Director of Curriculum (Math Specialist)",
+     "where": "district",
+     "source": "https://www.mresc.org/curriculum-and-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Gina Rogers",
+     "title": "Director of Curriculum (ELA Specialist)",
+     "where": "district",
+     "source": "https://www.mresc.org/curriculum-and-instruction/",
+     "confidence": "high"
+    },
+    {
+     "name": "Tracy Gregg",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.mresc.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Connie Schneider",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.mresc.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Meaghen Tidwell",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.mresc.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Lori Berger",
+     "title": "Early Childhood Director",
+     "where": "district",
+     "source": "https://www.mresc.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Loy",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.mresc.org/special-education-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy McGuffey",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.mresc.org/special-education-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904593",
+   "name": "Auglaize County ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.auglaizeesc.org/",
+    "https://www.auglaizeesc.org/bci/professional-deveolpment",
+    "https://www.auglaizeesc.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904629",
+   "name": "Clermont County ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccesc.org/",
+    "https://www.ccesc.org/o/ccesc/page/cc",
+    "https://www.ccesc.org/o/ccesc/page/plc",
+    "https://www.ccesc.org/o/ccesc/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904637",
+   "name": "Southern Ohio ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.southernohioesc.org/",
+    "https://www.southernohioesc.org/Administration.aspx",
+    "https://www.southernohioesc.org/AdministrativeStaffFiscalandSupportStaff.aspx",
+    "https://www.southernohioesc.org/JoinOurTeam.aspx",
+    "https://www.southernohioesc.org/StaffDirectory.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904641",
+   "name": "Columbiana County ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccesc.k12.oh.us/",
+    "https://www.ccesc.k12.oh.us/article/1453211"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904653",
+   "name": "ESC of Northeast Ohio",
+   "status": "none_listed",
+   "pages": [
+    "http://www.escneo.org/",
+    "http://www.escneo.org/DISTRICTADMINISTRATIONANDOPERATIONS.aspx",
+    "http://www.escneo.org/LeadershipDevelopment.aspx",
+    "http://www.escneo.org/StudentWellness.aspx",
+    "http://www.escneo.org/TEACHINGLEARNINGANDLEADING.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904693",
+   "name": "ESC of Central Ohio",
+   "status": "thin_page",
+   "pages": [
+    "https://www.escco.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.escco.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "3904740",
+   "name": "Hancock County ESC",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hancockesc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904819",
+   "name": "ESC of Lake Erie West",
+   "status": "found",
+   "pages": [
+    "https://www.esclakeeriewest.org/",
+    "https://www.esclakeeriewest.org/Administration.aspx",
+    "https://www.esclakeeriewest.org/ProfessionalDevelopmentDepartment.aspx",
+    "https://www.esclakeeriewest.org/StudentServicesSpecialEducation.aspx",
+    "https://www.esclakeeriewest.org/OhioProfessionalLearningDirectory.aspx"
+   ],
+   "people": [
+    {
+     "name": "Lynn McKahan",
+     "title": "Director, State Support Team Region 1",
+     "where": "district",
+     "source": "https://www.esclakeeriewest.org/Administration.aspx",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Lisa Grant",
+     "title": "Director of Teaching, Learning & Innovation",
+     "where": "district",
+     "source": "https://www.esclakeeriewest.org/Administration.aspx",
+     "confidence": "high"
+    },
+    {
+     "name": "Lisa Grant, Ed.D.",
+     "title": "Director, Curriculum and Instructional Innovation",
+     "where": "district",
+     "source": "https://www.esclakeeriewest.org/ProfessionalDevelopmentDepartment.aspx",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904828",
+   "name": "Educational Service Center of Eastern Ohio",
+   "status": "thin_page",
+   "pages": [
+    "https://www.esceasternohio.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.esceasternohio.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "3904845",
+   "name": "ESC of Medina County",
+   "status": "found",
+   "pages": [
+    "https://www.medina-esc.org/en-US"
+   ],
+   "people": [
+    {
+     "name": "Daniel Simpson",
+     "title": "EL (English Learner) Coordinator",
+     "where": "district",
+     "source": "https://www.medina-esc.org/en-US",
+     "confidence": "high"
+    },
+    {
+     "name": "Deb Yorko",
+     "title": "Director of Pupil Services",
+     "where": "district",
+     "source": "https://www.medina-esc.org/en-US",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "3904854",
+   "name": "Mercer County Educational Service Center",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mercercountyesc.org/",
+    "https://www.mercercountyesc.org/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "3904866",
+   "name": "Montgomery County ESC",
+   "status": "thin_page",
+   "pages": [
+    "https://www.mcesc.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.mcesc.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
   }
  ]
 }

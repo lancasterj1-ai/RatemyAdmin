@@ -5123,6 +5123,404 @@
    ],
    "people": [],
    "note": "title: 'Just a moment...'; text: 'www.estl189.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "1700299",
+   "name": "Regional Office of Car/Tech Educ",
+   "status": "thin_page",
+   "pages": [
+    "https://forsale.godaddy.com/forsale/www.rocte.com?utm_source=TDFS_DASLNC&utm_medium=parkedpages&utm_campaign=x_corp_tdfs-daslnc_base&traffic_type=TDFS_DASLNC&traffic_id=daslnc&"
+   ],
+   "people": [],
+   "note": "title: 'Access Denied'; text: 'Access Denied You don\\'t have permission to access \"http://forsale.godaddy.com/forsale/www.rocte.com?\" on this server. Reference #18.cb643017.1797695180.3740157b'"
+  },
+  {
+   "id": "1700304",
+   "name": "Vermilion Voc Ed Deliver System",
+   "status": "found",
+   "pages": [
+    "https://dacc.edu/collegeexpress",
+    "https://dacc.edu/administration",
+    "https://dacc.edu/departments-offices",
+    "https://dacc.edu/ssc/trio",
+    "https://dacc.edu/campus-directory"
+   ],
+   "people": [
+    {
+     "name": "Bergman, Angie",
+     "title": "Coordinator, Literacy - Adult Education",
+     "where": "district",
+     "source": "https://dacc.edu/campus-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Bowie, Judy",
+     "title": "Director of Middle College & Department of Corrections Transfers",
+     "where": "district",
+     "source": "https://dacc.edu/campus-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Arnholt, Rachael",
+     "title": "Director, Sonography",
+     "where": "district",
+     "source": "https://dacc.edu/campus-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1700306",
+   "name": "Whiteside Regional Voc System",
+   "status": "none_listed",
+   "pages": [
+    "https://wacc.cc/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700308",
+   "name": "Three Rivers EFE System",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cteintrees.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700309",
+   "name": "Tazewell Co Area EFE RDS",
+   "status": "none_listed",
+   "pages": [
+    "https://www.efe320.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700317",
+   "name": "Northwest Educational Council for Student Success",
+   "status": "none_listed",
+   "pages": [
+    "https://necsspartnership.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1700333",
+   "name": "Chester N HSD 122",
+   "status": "none_listed",
+   "pages": [
+    "https://www.roe45.net/",
+    "https://www.roe45.net/administrator-academies.html",
+    "https://www.roe45.net/contactus.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1743967",
+   "name": "Illinois State Board of Education ROE 65",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.isbe.net/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "1724750",
+   "name": "Maroa Forsyth CUSD 2",
+   "status": "found",
+   "pages": [
+    "https://www.mfschools.net/",
+    "https://www.mfschools.net/athletics",
+    "https://www.mfschools.net/maroa-forsyth-school-district-curriculum"
+   ],
+   "people": [
+    {
+     "name": "Phil Applebee",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mfschools.net/athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1737980",
+   "name": "Stockton CUSD 206",
+   "status": "found",
+   "pages": [
+    "https://www.stocktonschools.com/en-US",
+    "https://www.stocktonschools.com/en-US/athletics-aca96e2c"
+   ],
+   "people": [
+    {
+     "name": "John Hammann",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.stocktonschools.com/en-US/athletics-aca96e2c",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1739450",
+   "name": "Tri City CUSD 1",
+   "status": "found",
+   "pages": [
+    "https://www.tricityschools.org/",
+    "https://www.tricityschools.org/transportation-department"
+   ],
+   "people": [
+    {
+     "name": "Brad Sturdy",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.tricityschools.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1719110",
+   "name": "LaGrange Highlands SD 106",
+   "status": "found",
+   "pages": [
+    "https://www.district106.net/",
+    "https://www.district106.net/modules.php?name=Middle_School&file=athletics",
+    "https://www.district106.net/modules.php?name=Administration",
+    "https://www.district106.net/modules.php?name=Administration&file=boundaries",
+    "https://www.district106.net/modules.php?name=Administration&file=directory"
+   ],
+   "people": [
+    {
+     "name": "Miss Katie Smith",
+     "title": "ATHLETIC DIRECTOR",
+     "where": "Highlands Middle",
+     "source": "https://www.district106.net/modules.php?name=Middle_School&file=athletics",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1724650",
+   "name": "Marissa CUSD 40",
+   "status": "none_listed",
+   "pages": [
+    "https://www.marissa40.org/",
+    "https://www.marissa40.org/apps/staff/",
+    "https://www.marissa40.org/apps/pages/index.jsp?uREC_ID=761226&type=d&pREC_ID=1167141",
+    "https://www.marissa40.org/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "1728920",
+   "name": "N Pekin & Marquette Hght SD 102",
+   "status": "found",
+   "pages": [
+    "https://www.dist102.org/",
+    "https://www.dist102.org/vnews/display.v/SEC/District%7COffice%20Staff",
+    "https://www.dist102.org/vnews/display.v/SEC/Georgetowne%7CCurriculum"
+   ],
+   "people": [
+    {
+     "name": "Brandon Maize",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.dist102.org/vnews/display.v/SEC/District%7COffice%20Staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Turner",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.dist102.org/vnews/display.v/SEC/District%7COffice%20Staff",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1730160",
+   "name": "Oregon CUSD 220",
+   "status": "found",
+   "pages": [
+    "https://www.ocusd.net/",
+    "https://www.ocusd.net/Staff",
+    "https://www.ocusd.net/page/illinois-state-board-of-education-special-education-resources"
+   ],
+   "people": [
+    {
+     "name": "ADAM ALBRECHT",
+     "title": "Athletic Director",
+     "where": "Oregon Junior/Senior High School",
+     "source": "https://www.ocusd.net/Staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1730930",
+   "name": "Pawnee CUSD 11",
+   "status": "found",
+   "pages": [
+    "https://www.pawneeschools.com/",
+    "https://www.pawneeschools.com/vnews/display.v/SEC/Athletics%7CForms",
+    "https://www.pawneeschools.com/vnews/display.v/SEC/District%7CSpecial%20Education",
+    "https://www.pawneeschools.com/vnews/display.v/SEC/High%20School%7CDirector%20of%20Student%20Services",
+    "https://www.pawneeschools.com/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Casara Allison",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.pawneeschools.com/vnews/display.v/SEC/High%20School%7CDirector%20of%20Student%20Services",
+     "confidence": "high"
+    },
+    {
+     "name": "Blake Lucas",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.pawneeschools.com/vnews/display.v/SEC/Athletics%7CForms",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1742720",
+   "name": "Winfield SD 34",
+   "status": "found",
+   "pages": [
+    "https://www.winfield34.org/",
+    "https://www.winfield34.org/athletics/index",
+    "https://www.winfield34.org/departments/administration/index",
+    "https://www.winfield34.org/departments/business/index",
+    "https://www.winfield34.org/departments/index"
+   ],
+   "people": [
+    {
+     "name": "Jessica Honaker",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.winfield34.org/athletics/index",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Jennifer Gendel",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.winfield34.org/departments/administration/index",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1733380",
+   "name": "Reed Custer CUSD 255U",
+   "status": "found",
+   "pages": [
+    "https://www.rc255.net/",
+    "https://www.rc255.net/apps/staff/",
+    "https://www.rc255.net/apps/pages/index.jsp?uREC_ID=4399254&type=d&pREC_ID=2621217",
+    "https://www.rc255.net/apps/pages/index.jsp?uREC_ID=3952194&type=d&pREC_ID=2541209",
+    "https://www.rc255.net/apps/pages/index.jsp?uREC_ID=4351728&type=d"
+   ],
+   "people": [
+    {
+     "name": "Meghan Domanszky",
+     "title": "R-C Director of Student Services",
+     "where": "district",
+     "source": "https://www.rc255.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Vite",
+     "title": "ELL Coordinator",
+     "where": "district",
+     "source": "https://www.rc255.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicholas Klein",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.rc255.net/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1718060",
+   "name": "Hamilton CCSD 328",
+   "status": "found",
+   "pages": [
+    "https://hhs328.com/",
+    "https://hhs328.com/email-staff/",
+    "https://hhs328.com/hamilton-schools-district-328/"
+   ],
+   "people": [
+    {
+     "name": "Haleigh Hempen-Bell",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://hhs328.com/email-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jennifer Kerfoot",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://hhs328.com/email-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "1740410",
+   "name": "Virginia CUSD 64",
+   "status": "found",
+   "pages": [
+    "https://www.virginia64.com/",
+    "https://www.virginia64.com/copy-of-district"
+   ],
+   "people": [
+    {
+     "name": "Mr. Justin Vinyard",
+     "title": "Physical Education/Athletic Director",
+     "where": "district",
+     "source": "https://www.virginia64.com/copy-of-district",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Patrick Wildman",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.virginia64.com/copy-of-district",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }

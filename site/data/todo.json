@@ -5796,6 +5796,90 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601645",
+"name": "Arroyo Vista Charter District",
+"web": "http://arroyovista.cvesd.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601649",
+"name": "Animo Mae Jemison Charter Middle District",
+"web": "http://ca.greendot.org/jemison",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601654",
+"name": "Alliance Virgil Roberts Leadership Academy District",
+"web": "http://www.avrlacademy.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601657",
+"name": "Animo Jackie Robinson High District",
+"web": "http://ca.greendot.org/jackierobinson/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601658",
+"name": "Animo Ellen Ochoa Charter Middle District",
+"web": "http://ca.greendot.org/ochoa",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601661",
+"name": "eCademy Charter at Crane District",
+"web": "http://www.turlock.k12.ca.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601664",
+"name": "Alameda Community Learning Center District",
+"web": "http://www.alamedaclc.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
@@ -10588,6 +10672,18 @@
 "lid": "1700298",
 "name": "ESL Regional Vocational System",
 "web": "http://www.estl189.com/domain/37",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "IL",
+"lid": "1700299",
+"name": "Regional Office of Car/Tech Educ",
+"web": "http://www.rocte.com",
 "why": [
 "ai"
 ],
@@ -24192,6 +24288,42 @@
 "hasSup": false
 },
 {
+"st": "NY",
+"lid": "3628140",
+"name": "STOCKBRIDGE VALLEY CENTRAL SCHOOL DISTRICT",
+"web": "http://www.stockbridgevalley.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3630900",
+"name": "WEST VALLEY CENTRAL SCHOOL DISTRICT",
+"web": "http://www.wvalley.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "NY",
+"lid": "3631860",
+"name": "WYOMING CENTRAL SCHOOL DISTRICT",
+"web": "http://www.wyomingcsd.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "OH",
 "lid": "3904380",
 "name": "Columbus City Schools District",
@@ -26684,6 +26816,54 @@
 "ai"
 ],
 "schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3900092",
+"name": "Madison-Champaign ESC",
+"web": "http://www.mccesc.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904693",
+"name": "ESC of Central Ohio",
+"web": "http://www.escco.org",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904828",
+"name": "Educational Service Center of Eastern Ohio",
+"web": "http://www.esceasternohio.org/",
+"why": [
+"ai"
+],
+"schools": 0,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "OH",
+"lid": "3904866",
+"name": "Montgomery County ESC",
+"web": "http://www.mcesc.org",
+"why": [
+"ai"
+],
+"schools": 0,
 "blockedSchools": 0,
 "hasSup": false
 },

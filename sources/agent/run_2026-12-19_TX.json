@@ -6637,6 +6637,397 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "4801477",
+   "name": "ROYAL PUBLIC SCHOOLS",
+   "status": "none_listed",
+   "pages": [
+    "https://royaltx.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://royaltx.org/leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801480",
+   "name": "TEXAS TECH UNIVERSITY K-12",
+   "status": "none_listed",
+   "pages": [
+    "https://www.depts.ttu.edu/k12/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4809060",
+   "name": "AVERY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.averyisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.averyisd.net/administration",
+    "https://www.averyisd.net/administration-2",
+    "https://www.averyisd.net/administration-3"
+   ],
+   "people": [
+    {
+     "name": "Brett Harp",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.averyisd.net/administration-3",
+     "confidence": "high"
+    },
+    {
+     "name": "April Martin",
+     "title": "Academic Advisor / English Department Head",
+     "where": "district",
+     "source": "https://www.averyisd.net/administration-3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4809090",
+   "name": "AVINGER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.avingerisd.net/",
+    "https://www.avingerisd.net/316847_2",
+    "https://www.avingerisd.net/170738_3",
+    "https://www.avingerisd.net/170741_3"
+   ],
+   "people": [
+    {
+     "name": "Loyd, Denise",
+     "title": "Special Programs and Testing Coordinator",
+     "where": "district",
+     "source": "https://www.avingerisd.net/316847_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://www.avingerisd.net/170737_3: Error; "
+  },
+  {
+   "id": "4809330",
+   "name": "BALMORHEA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bisdbears.esc18.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.bisdbears.esc18.net/administration",
+    "https://www.bisdbears.esc18.net/administration-support-staff",
+    "https://www.bisdbears.esc18.net/bechs-benchmark-5-student-supports"
+   ],
+   "people": [
+    {
+     "name": "Abelardo Garcia",
+     "title": "Athletic Director, ESL, DC",
+     "where": "district",
+     "source": "https://www.bisdbears.esc18.net/administration",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4809750",
+   "name": "BELLEVUE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.bellevueisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.bellevueisd.org/vnews/display.v/SEC/Parent/Student%20Info%7CSpecial%20Education",
+    "https://www.bellevueisd.org/vnews/display.v/SEC/Parent/Student%20Info%7CSpecial%20Education%3E%3ESPEDTex",
+    "https://www.bellevueisd.org/vnews/display.v/StaffDirectory"
+   ],
+   "people": [
+    {
+     "name": "Colby Broussard",
+     "title": "Athletic Director/Secondary Math",
+     "where": "district",
+     "source": "https://www.bellevueisd.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    },
+    {
+     "name": "Renee Ellis",
+     "title": "Campus Technician, Dual Credit Coordinator, Virtual Lab Coordinator",
+     "where": "district",
+     "source": "https://www.bellevueisd.org/vnews/display.v/StaffDirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4809980",
+   "name": "BENJAMIN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.benjaminisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.benjaminisd.net/administration",
+    "https://www.benjaminisd.net/special-education",
+    "https://www.benjaminisd.net/technology-department"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4810380",
+   "name": "BLANKET ISD",
+   "status": "found",
+   "pages": [
+    "https://www.blanketisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.blanketisd.org/administration-and-staff",
+    "https://www.blanketisd.org/departments",
+    "https://www.blanketisd.org/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Melinda Sims",
+     "title": "Director of Special Programs/Student Services",
+     "where": "district",
+     "source": "https://www.blanketisd.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Paret",
+     "title": "Special Education Director/Special Education Teacher",
+     "where": "district",
+     "source": "https://www.blanketisd.org/administration-and-staff",
+     "confidence": "high"
+    },
+    {
+     "name": "Adrian Greenfield",
+     "title": "Interim Principal/Athletic Director",
+     "where": "district",
+     "source": "https://www.blanketisd.org/administration-and-staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4810440",
+   "name": "BLOOMBURG ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bloomburgisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.bloomburgisd.net/297337_2",
+    "https://www.bloomburgisd.net/curriculum-and-instruction",
+    "https://www.bloomburgisd.net/departments"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811430",
+   "name": "BROADDUS ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.broaddusisd.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.broaddusisd.com/page/special-education",
+    "https://www.broaddusisd.com/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4811820",
+   "name": "BRYSON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.brysonisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.brysonisd.net/",
+    "https://www.brysonisd.net/vnews/display.v/ART/50ed7dcdbfd1d",
+    "https://www.brysonisd.net/vnews/display.v/SEC/Administration"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Genny Bruce",
+     "title": "Student Services Director",
+     "where": "district",
+     "source": "https://www.brysonisd.net/vnews/display.v/ART/50ed7dcdbfd1d",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4811910",
+   "name": "BUENA VISTA ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.bvisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.bvisd.net/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4812150",
+   "name": "BURKEVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.burkevilleisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.burkevilleisd.org/page/special-services-dashboard"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4813740",
+   "name": "CHEROKEE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.cherokeeisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.cherokeeisd.net/page/administration",
+    "https://www.cherokeeisd.net/page/special-programs-special-education-dyslexia-and-504",
+    "https://www.cherokeeisd.net/documents/academics/2025-instructional-plans%2Fcourse-syllabi/852790"
+   ],
+   "people": [
+    {
+     "name": "Shannon Hofmann",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.cherokeeisd.net/page/special-programs-special-education-dyslexia-and-504",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Shannon",
+     "title": "Dyslexia and 504 Coordinator",
+     "where": "district",
+     "source": "https://www.cherokeeisd.net/page/special-programs-special-education-dyslexia-and-504",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813890",
+   "name": "CHILLICOTHE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.cisd-tx.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.cisd-tx.net/215130_2",
+    "https://www.cisd-tx.net/215133_2",
+    "https://www.cisd-tx.net/215135_2"
+   ],
+   "people": [
+    {
+     "name": "Zack Ryan",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.cisd-tx.net/215133_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4813920",
+   "name": "CHILTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.chiltonisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.chiltonisd.org/page/special-education",
+    "https://www.chiltonisd.org/article/1910518"
+   ],
+   "people": [
+    {
+     "name": "Keimesha Alexander",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://www.chiltonisd.org/page/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Mr. Thompson",
+     "title": "Mentor Program Director",
+     "where": "district",
+     "source": "https://www.chiltonisd.org/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4814880",
+   "name": "COMO-PICKTON CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.cpcisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.cpcisd.net/documents/curriculum-and-instruction/24824083",
+    "https://www.cpcisd.net/page/special-education"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815360",
+   "name": "COTTON CENTER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccelks.org/en-US",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815870",
+   "name": "CROWELL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.crowellisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.crowellisd.net/special-education",
+    "https://www.crowellisd.net/329260_2"
+   ],
+   "people": [
+    {
+     "name": "Rusty Brawley",
+     "title": "Director, Access",
+     "where": "district",
+     "source": "https://www.crowellisd.net/special-education",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4815990",
+   "name": "CULBERSON COUNTY-ALLAMOORE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccaisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.ccaisd.net/administration-directory",
+    "https://www.ccaisd.net/coop-and-special-education-588",
+    "https://www.ccaisd.net/departments"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
