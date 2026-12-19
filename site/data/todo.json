@@ -6876,6 +6876,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602313",
+"name": "Excelsior Charter District",
+"web": "http://www.excelsior.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602320",
+"name": "Hollister Prep District",
+"web": "http://www.hollisterprep.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602323",
+"name": "Learning Choice Academy District",
+"web": "http://www.learningchoice.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

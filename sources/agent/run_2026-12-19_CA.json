@@ -15376,6 +15376,284 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602307",
+   "name": "Animo City of Champions Charter High District",
+   "status": "none_listed",
+   "pages": [
+    "https://greendot.org/",
+    "https://greendot.org/central-office-support/",
+    "https://greendot.org/leadership/",
+    "https://greendot.org/our-leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602308",
+   "name": "W.E.B. DuBois Public Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.agapeschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602309",
+   "name": "Inland Leaders Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.inlandleaders.com/",
+    "https://www.inlandleaders.com/administrative-team",
+    "https://www.inlandleaders.com/curriculum-and-instruction",
+    "https://www.inlandleaders.com/departments",
+    "https://www.inlandleaders.com/educational-services"
+   ],
+   "people": [
+    {
+     "name": "Steve Perry",
+     "title": "Student Services",
+     "where": "district",
+     "source": "https://www.inlandleaders.com/administrative-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602311",
+   "name": "Opportunities for Learning - Capistrano District",
+   "status": "none_listed",
+   "pages": [
+    "https://ofyoflschools.org/",
+    "https://ofyoflschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602312",
+   "name": "Rocklin Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.rocklinacademy.org/",
+    "https://www.rocklinacademy.org/apps/departments/index.jsp?show=TDE",
+    "https://www.rocklinacademy.org/apps/contact/",
+    "https://www.rocklinacademy.org/apps/staff",
+    "https://www.rocklinacademy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Stephanie Keenan",
+     "title": "Health Services Coordinator",
+     "where": "Rocklin Academy",
+     "source": "https://www.rocklinacademy.org/apps/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602313",
+   "name": "Excelsior Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.excelsior.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.excelsior.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0602314",
+   "name": "River Charter Schools Lighthouse Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://lighthousecharterschool.org/",
+    "https://lighthousecharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602315",
+   "name": "Wonderful College Prep Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.wonderfulcollegeprepacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602316",
+   "name": "California Virtual Academy @ Sonoma District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.caliva.org/\", waiting until \"domcontentloaded\"\n"
+  },
+  {
+   "id": "0602317",
+   "name": "Citrus Springs Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://springscs.org/",
+    "https://springscs.org/about-us/leadership",
+    "https://springscs.org/about-us/leadership-administrative-staff/leadership/pupil-services",
+    "https://springscs.org/contact/administration-contacts",
+    "https://springscs.org/programs/homeschool/homeschool-k-12/curriculum-warehouse"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602318",
+   "name": "Learning for Life Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://lflcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602319",
+   "name": "Magnolia Science Academy 2 District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602320",
+   "name": "Hollister Prep District",
+   "status": "thin_page",
+   "pages": [
+    "https://navigatorschools.org/hollister-prep"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'navigatorschools.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602321",
+   "name": "Aspen Meadow Public District",
+   "status": "found",
+   "pages": [
+    "https://aspenps.org/",
+    "https://aspenps.org/about/leadership/",
+    "https://aspenps.org/student-life/academics/"
+   ],
+   "people": [
+    {
+     "name": "Mrs. Xiong",
+     "title": "Senior Director of Expanded Learning and Community Programs",
+     "where": "district",
+     "source": "https://aspenps.org/about/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Mr. Lugo",
+     "title": "Community Schools Director",
+     "where": "district",
+     "source": "https://aspenps.org/about/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    },
+    {
+     "name": "Ms. Alvarez",
+     "title": "McKinney-Vento Director, Unhoused Student Liaison",
+     "where": "district",
+     "source": "https://aspenps.org/about/leadership/",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602322",
+   "name": "Stella Elementary Charter Academy District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.brightstarschools.org/seca\", waiting until \"dom"
+  },
+  {
+   "id": "0602323",
+   "name": "Learning Choice Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.learningchoice.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.learningchoice.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0602324",
+   "name": "Design Tech High District",
+   "status": "found",
+   "pages": [
+    "https://www.designtechhighschool.org/",
+    "https://www.designtechhighschool.org/leadership-team",
+    "https://www.designtechhighschool.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Ashley Wong",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.designtechhighschool.org/leadership-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602325",
+   "name": "James Jordan Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.jamesjordanms.com/",
+    "https://www.jamesjordanms.com/apps/pages/index.jsp?uREC_ID=408951&type=d",
+    "https://www.jamesjordanms.com/apps/pages/index.jsp?uREC_ID=408951&type=d&pREC_ID=1582823"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602326",
+   "name": "Entrepreneur High District",
+   "status": "found",
+   "pages": [
+    "https://ehs.realjourney.org/"
+   ],
+   "people": [
+    {
+     "name": "Patricia Mbugua",
+     "title": "Section 504 Coordinator",
+     "where": "district",
+     "source": "https://ehs.realjourney.org/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602328",
+   "name": "California Pacific Charter - San Diego District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.cal-pacs.org/\", waiting until \"domcontentloaded"
   }
  ]
 }
