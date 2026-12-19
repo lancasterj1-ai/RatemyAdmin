@@ -6636,6 +6636,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602119",
+"name": "Alliance Cindy and Bill Simon Tech Acad High DIST",
+"web": "http://simontechnology.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602122",
+"name": "Learning Choice Academy - Chula Vista District",
+"web": "http://www.learningchoice.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602126",
+"name": "Fenton Avenue Charter District",
+"web": "http://facs.fentoncharter.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

@@ -12577,6 +12577,447 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602118",
+   "name": "Five Keys Independence HS (SF Sheriff's) District",
+   "status": "found",
+   "pages": [
+    "https://www.fivekeyscharter.org/",
+    "https://www.fivekeyscharter.org/the-good-news/aaron-roses-full-circle-journey-of-transformation-leadership-and-empowerment",
+    "https://www.fivekeyscharter.org/contact-us",
+    "https://www.fivekeyscharter.org/contact-us-btm-nav",
+    "https://www.fivekeyscharter.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "CAITLIN FERGUSON",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "DR. ERICA YOUNG-JACKSON",
+     "title": "Director of Career & Technical Education (CTE)",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "DOROTHY VELASCO",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "GABRIELA FARIAS",
+     "title": "Director of Technology & Assessments",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "CHRIS FAUCHER, M.A., M.S.",
+     "title": "Assistant Director of Career Technical Education, E.A.T. Program",
+     "where": "district",
+     "source": "https://www.fivekeyscharter.org/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602119",
+   "name": "Alliance Cindy and Bill Simon Tech Acad High DIST",
+   "status": "thin_page",
+   "pages": [
+    "https://simontechnology.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'simontechnology.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0602120",
+   "name": "Bay View Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.bayview-academy.org/",
+    "https://www.bayview-academy.org/contact-us",
+    "https://www.bayview-academy.org/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Julia Kim",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.bayview-academy.org/staffdirectory",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602121",
+   "name": "Richmond Charter Academy District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602122",
+   "name": "Learning Choice Academy - Chula Vista District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.learningchoice.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.learningchoice.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0602123",
+   "name": "Aspire Alexander Twilight College Prep Acad DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602124",
+   "name": "Career Technical Education Charter District",
+   "status": "found",
+   "pages": [
+    "https://ctec.fcoe.org/",
+    "https://ctec.fcoe.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Jonathan Delano",
+     "title": "Director of Career Technical Education Charter",
+     "where": "district",
+     "source": "https://ctec.fcoe.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Christina Rodriguez",
+     "title": "CTE Coordinator",
+     "where": "district",
+     "source": "https://ctec.fcoe.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Jackson",
+     "title": "ELP Coordinator",
+     "where": "district",
+     "source": "https://ctec.fcoe.org/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602126",
+   "name": "Fenton Avenue Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://facs.fentoncharter.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'facs.fentoncharter.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the'"
+  },
+  {
+   "id": "0602127",
+   "name": "California Online Public Schools North Bay District",
+   "status": "found",
+   "pages": [
+    "https://californiaops.org/",
+    "https://californiaops.org/curriculum/",
+    "https://californiaops.org/elementary/",
+    "https://californiaops.org/high-school",
+    "https://californiaops.org/middle-school"
+   ],
+   "people": [
+    {
+     "name": "MACKENZIE DURAN",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://californiaops.org/high-school",
+     "confidence": "high"
+    },
+    {
+     "name": "JJ KELM",
+     "title": "Assistant Director of Student Services",
+     "where": "district",
+     "source": "https://californiaops.org/high-school",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602128",
+   "name": "Equitas Academy 4 District",
+   "status": "found",
+   "pages": [
+    "https://www.equitasacademy.org/eq4",
+    "https://www.equitasacademy.org/contact-equitas",
+    "https://www.equitasacademy.org/join-our-team"
+   ],
+   "people": [
+    {
+     "name": "Corrie Janssens",
+     "title": "MD of Learning Innovation",
+     "where": "Equitas Academy 4",
+     "source": "https://www.equitasacademy.org/eq4",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jessica Garcia Lua",
+     "title": "Culture Coordinator",
+     "where": "Equitas Academy 4",
+     "source": "https://www.equitasacademy.org/eq4",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Yahtziri Marcial",
+     "title": "Culture Coordinator",
+     "where": "Equitas Academy 4",
+     "source": "https://www.equitasacademy.org/eq4",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jason Tea",
+     "title": "Culture Coordinator",
+     "where": "Equitas Academy 4",
+     "source": "https://www.equitasacademy.org/eq4",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602129",
+   "name": "Greater San Diego Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.gsdacademy.com/",
+    "https://www.gsdacademy.com/apps/contact/",
+    "https://www.gsdacademy.com/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Shani Dillon",
+     "title": "Assistant Director/Assessment Coordinator, M.Ed.",
+     "where": "district",
+     "source": "https://www.gsdacademy.com/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602130",
+   "name": "Edward B. Cole Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ebcacademy.com/",
+    "https://www.ebcacademy.com/apps/pages/index.jsp?uREC_ID=157702&type=d&pREC_ID=326004",
+    "https://www.ebcacademy.com/apps/staff/departmental.jsp",
+    "https://www.ebcacademy.com/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602131",
+   "name": "Central City Value District",
+   "status": "found",
+   "pages": [
+    "https://ccvhs.valueschools.com/",
+    "https://ccvhs.valueschools.com/apps/pages/index.jsp?uREC_ID=1639308&type=d&pREC_ID=1795396",
+    "https://ccvhs.valueschools.com/apps/pages/index.jsp?uREC_ID=1639541&type=d&pREC_ID=1782017",
+    "https://ccvhs.valueschools.com/apps/pages/index.jsp?uREC_ID=1639541&type=d&pREC_ID=2108005",
+    "https://ccvhs.valueschools.com/apps/pages/index.jsp?uREC_ID=1644640&type=d&pREC_ID=1781867"
+   ],
+   "people": [
+    {
+     "name": "Karina Cruz",
+     "title": "Special Education Coordinator",
+     "where": "Central City Value High School",
+     "source": "https://ccvhs.valueschools.com/apps/pages/index.jsp?uREC_ID=1639308&type=d&pREC_ID=1795396",
+     "confidence": "high"
+    },
+    {
+     "name": "Raissa Adolphe",
+     "title": "Athletic Director, PE Teacher, Girls Volleyball & Boys Volleyball Coach",
+     "where": "Central City Value High School",
+     "source": "https://ccvhs.valueschools.com/apps/pages/index.jsp?uREC_ID=1639308&type=d&pREC_ID=1795396",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602132",
+   "name": "Olive Grove Charter - Lompoc District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.olivegrovecharter.org/",
+    "https://www.olivegrovecharter.org/contacts/special-education-2/",
+    "https://www.olivegrovecharter.org/events/governance-documents/student-services-policies/",
+    "https://www.olivegrovecharter.org/online-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602134",
+   "name": "IvyTech Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ivytechcharterschool.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602135",
+   "name": "PUC Early College Acad for Leaders and Scholars (ECALS) DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pucecals.org/",
+    "https://www.pucecals.org/apps/pages/index.jsp?uREC_ID=3843451&type=d&pREC_ID=2474851",
+    "https://www.pucecals.org/apps/pages/sped-inclusion",
+    "https://www.pucecals.org/apps/contact/",
+    "https://www.pucecals.org/apps/pages/index.jsp?uREC_ID=3843449&type=d&pREC_ID=2474843"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602136",
+   "name": "The O'Farrell Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at http://ofarrellschool.org/\nCall log:\nnavigating to \"http://ofarrellschool.org/\""
+  },
+  {
+   "id": "0602137",
+   "name": "Santa Clarita Valley International District",
+   "status": "none_listed",
+   "pages": [
+    "https://ileadsantaclarita.org/",
+    "https://ileadsantaclarita.org/curriculum-culture/project-based-learning/",
+    "https://ileadsantaclarita.org/learner-ambassadors-leadership/",
+    "https://ileadsantaclarita.org/team-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602138",
+   "name": "ACE Inspire Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://acecharter.org/",
+    "https://acecharter.org/ace-leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602140",
+   "name": "KIPP Empower Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/empower",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }
