@@ -146010,6 +146010,36 @@
 "id": "ca-0602326-mbugua-patricia-supervisor"
 },
 {
+"name": "Summer Ash",
+"title": "Director of Vocational Academies",
+"role": "supervisor",
+"school": "SAVA - Sacramento Academic and Vocational Academy - SCUSD",
+"district": "SAVA - Sacramento ACAD and Vocational Acad - SCUSD DIST",
+"schoolId": "S060234814224",
+"districtId": "0602348",
+"city": "Sacramento",
+"state": "CA",
+"source": "agent",
+"sourceUrl": "https://www.savacharterschool.org/About-Us/ABOUT-SAVA/ADMINISTRATION/index.html",
+"scrapedAt": "2026-12-19",
+"id": "ca-0602348-ash-summer-supervisor"
+},
+{
+"name": "Isabel Cueva",
+"title": "Director of Special Education",
+"role": "central_office",
+"school": "",
+"district": "Para Los Ninos Middle District",
+"schoolId": "",
+"districtId": "0602351",
+"city": "Los Angeles",
+"state": "CA",
+"source": "agent",
+"sourceUrl": "http://paralosninos.org/pln-charter-middle-school/",
+"scrapedAt": "2026-12-19",
+"id": "ca-0602351-cueva-isabel-central-office"
+},
+{
 "name": "Alysse Castro",
 "title": "Superintendent",
 "role": "superintendent",

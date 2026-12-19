@@ -15654,6 +15654,244 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.cal-pacs.org/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "0602330",
+   "name": "Pivot Charter School - North Bay District",
+   "status": "none_listed",
+   "pages": [
+    "https://pivotnorthbay.com/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602331",
+   "name": "Community Roots Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.learningcommunities.org/",
+    "https://learningcommunities.org/43592",
+    "https://learningcommunities.org/94164_3"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602333",
+   "name": "Woodward Leadership Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://woodwardleadershipacademy.com/",
+    "https://woodwardleadershipacademy.com/",
+    "https://woodwardleadershipacademy.com/about-us/",
+    "https://woodwardleadershipacademy.com/aviator-eagles/",
+    "https://woodwardleadershipacademy.com/board-agenda/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602334",
+   "name": "Roseland Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.roselandsd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.roselandsd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0602335",
+   "name": "Aspire Juanita Tate Academy Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/locations/los-angeles/aspire-tate-academy/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602337",
+   "name": "Peak to Peak Mountain Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.peaktopeakmountaincharter.org/\", waiting until "
+  },
+  {
+   "id": "0602338",
+   "name": "Northern Summit Academy Shasta District",
+   "status": "none_listed",
+   "pages": [
+    "http://www.ns-academy.org/",
+    "https://www.ns-academy.org/Leadership/Advisory-Council/index.html",
+    "https://www.ns-academy.org/Leadership/Board-Meeting/index.html",
+    "https://www.ns-academy.org/Leadership/Compliance-Documents/index.html",
+    "https://www.ns-academy.org/Leadership/From-the-Director/index.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602339",
+   "name": "HomeTech Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hometech.org/",
+    "https://www.hometech.org/page/special-education",
+    "https://www.hometech.org/page/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602340",
+   "name": "one.Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://sjcoe.org/onecharter/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'sjcoe.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website veri'"
+  },
+  {
+   "id": "0602341",
+   "name": "High Tech High Mesa District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602342",
+   "name": "Clayton Valley Charter High District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.claytonvalley.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.claytonvalley.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the '"
+  },
+  {
+   "id": "0602343",
+   "name": "Adelante Charter District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602344",
+   "name": "Animo Jefferson Charter Middle District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/jefferson"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602345",
+   "name": "Ednovate - USC Hybrid High College Prep District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ednovate.org/hybrid",
+    "https://www.ednovate.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602346",
+   "name": "Oakland Unity Middle District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.unitymiddle.org/\", waiting until \"domcontentloa"
+  },
+  {
+   "id": "0602348",
+   "name": "SAVA - Sacramento ACAD and Vocational Acad - SCUSD DIST",
+   "status": "found",
+   "pages": [
+    "https://www.savacharterschool.org/",
+    "https://www.savacharterschool.org/About-Us/ABOUT-SAVA/ADMINISTRATION/index.html",
+    "https://www.savacharterschool.org/Academics/Academic-Programs/Core-Curriculum/index.html",
+    "https://www.savacharterschool.org/About-Us/Enroll-today/Contact-Us/index.html",
+    "https://www.savacharterschool.org/__catapult_pages/015ac463-b89e-4bb9-9867-7e609b987f9b/Contact-Us.html"
+   ],
+   "people": [
+    {
+     "name": "Summer Ash",
+     "title": "Director of Vocational Academies",
+     "where": "district",
+     "source": "https://www.savacharterschool.org/About-Us/ABOUT-SAVA/ADMINISTRATION/index.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602350",
+   "name": "e3 Civic High District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.e3civichigh.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.e3civichigh.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0602351",
+   "name": "Para Los Ninos Middle District",
+   "status": "found",
+   "pages": [
+    "http://paralosninos.org/pln-charter-middle-school/",
+    "https://paralosninos.org/leadership/",
+    "http://paralosninos.org/contact/",
+    "https://paralosninos.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Isabel Cueva",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "http://paralosninos.org/pln-charter-middle-school/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602352",
+   "name": "Team Charter Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.team-charter.org/",
+    "https://www.team-charter.org/apps/pages/index.jsp?uREC_ID=2838247&type=d",
+    "https://www.team-charter.org/apps/pages/index.jsp?uREC_ID=4374941&type=d&pREC_ID=2576957"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602353",
+   "name": "Visions In Education District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.viedu.org/",
+    "https://www.viedu.org/about-visions/leveraging-technology-for-our-students/",
+    "https://www.viedu.org/support-services",
+    "https://www.viedu.org/contact-us",
+    "https://www.viedu.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

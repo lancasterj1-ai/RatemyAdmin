@@ -6912,6 +6912,78 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602334",
+"name": "Roseland Charter District",
+"web": "http://www.roselandsd.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602340",
+"name": "one.Charter District",
+"web": "http://sjcoe.org/onecharter/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602341",
+"name": "High Tech High Mesa District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602342",
+"name": "Clayton Valley Charter High District",
+"web": "http://www.claytonvalley.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602344",
+"name": "Animo Jefferson Charter Middle District",
+"web": "http://ca.greendot.org/jefferson",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602350",
+"name": "e3 Civic High District",
+"web": "http://www.e3civichigh.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
