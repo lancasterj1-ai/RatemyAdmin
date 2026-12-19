@@ -9873,6 +9873,225 @@
    "pages": [],
    "people": [],
    "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://brightstarschools.org/rkhs\", waiting until \"domcont"
+  },
+  {
+   "id": "0601947",
+   "name": "Empower Generations District",
+   "status": "none_listed",
+   "pages": [
+    "https://empowergenerations.org/",
+    "https://empowergenerations.org/contact/",
+    "https://empowergenerations.org/team-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601948",
+   "name": "Vibrant Minds Charter District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.vibrantminds.us/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0601952",
+   "name": "Today's Fresh Start-Compton District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.todaysfreshstartcharterschool.org/",
+    "https://www.todaysfreshstartcharterschool.org/contact",
+    "https://www.todaysfreshstartcharterschool.org/site_groups.aspx"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601953",
+   "name": "Valley International Preparatory High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.viphs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601954",
+   "name": "Dual Language Immersion North County District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.dlinorthcounty.org/",
+    "https://www.dlinorthcounty.org/special-education",
+    "https://www.dlinorthcounty.org/contact-us",
+    "https://www.dlinorthcounty.org/instructional-model"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601955",
+   "name": "Lashon Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://lashonacademy.org/",
+    "https://lashonacademy.org/curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601956",
+   "name": "Southern California Flex Academy District",
+   "status": "thin_page",
+   "pages": [
+    "http://scfa.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0601957",
+   "name": "KIPP San Francisco College Preparatory District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://sfcollegeprep.kippnorcal.org/\nCall log:\nnavigating to \"http://sfc"
+  },
+  {
+   "id": "0601958",
+   "name": "Libertas College Preparatory Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.libertascollegeprep.org/",
+    "https://www.libertascollegeprep.org/team"
+   ],
+   "people": [
+    {
+     "name": "Anna Carlstone Hurst",
+     "title": "DIRECTOR OF LEADERSHIP DEVELOPMENT",
+     "where": "district",
+     "source": "https://www.libertascollegeprep.org/team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601959",
+   "name": "Pacoima Charter Elementary District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pacoimacharter.org/",
+    "https://www.pacoimacharter.org/apps/departments/index.jsp?show=SEC",
+    "https://www.pacoimacharter.org/apps/pages/index.jsp?uREC_ID=196050&type=d",
+    "https://www.pacoimacharter.org/apps/pages/index.jsp?uREC_ID=196050&type=d&pREC_ID=416215",
+    "https://www.pacoimacharter.org/apps/pages/index.jsp?uREC_ID=656419&type=d&pREC_ID=1110278"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601960",
+   "name": "Animo James B. Taylor Charter Middle District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/taylor"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0601961",
+   "name": "Pacific Coast Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://pacificcoastacademy.org/",
+    "https://pacificcoastacademy.org/academics/curriculum"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601962",
+   "name": "Oxford Preparatory Academy - South Orange County District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.soc.opaschools.org/\nCall log:\nnavigating to \"http://www.soc.opaschoo"
+  },
+  {
+   "id": "0601963",
+   "name": "Venture Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ventureacademyca.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ventureacademyca.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while t'"
+  },
+  {
+   "id": "0601964",
+   "name": "iQ Academy California-Los Angeles District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://iqca.k12start.com/\", waiting until \"domcontentloade"
+  },
+  {
+   "id": "0601965",
+   "name": "Soleil Academy Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.soleilacademy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601966",
+   "name": "Excelsior Charter School Corona-Norco District",
+   "status": "thin_page",
+   "pages": [
+    "https://excelsior.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'excelsior.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0601967",
+   "name": "LPS Oakland R & D Campus District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.leadps.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.139:1797711821.935"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'leadps.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies'"
+  },
+  {
+   "id": "0601968",
+   "name": "Ednovate - East College Prep District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ednovate.org/east",
+    "https://www.ednovate.org/contact"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601969",
+   "name": "John Adams Academy - El Dorado Hills District",
+   "status": "none_listed",
+   "pages": [
+    "http://lostredirect.dnsmadeeasy.com/lostredirect.html"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }

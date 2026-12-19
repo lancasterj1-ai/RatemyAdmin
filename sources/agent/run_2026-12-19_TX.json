@@ -11767,6 +11767,503 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "4801436",
+   "name": "VILLAGE TECH SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://villagetechschools.org/",
+    "https://villagetechschools.org/staff/",
+    "https://villagetechschools.org/special/",
+    "https://villagetechschools.org/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Rachelle Anderson",
+     "title": "Radiant Instructional Coordinator",
+     "where": "district",
+     "source": "https://villagetechschools.org/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Amber Rhoden",
+     "title": "Special Services Director",
+     "where": "district",
+     "source": "https://villagetechschools.org/special/",
+     "confidence": "high"
+    },
+    {
+     "name": "Shanitra Dennis",
+     "title": "Director of Counseling",
+     "where": "district",
+     "source": "https://villagetechschools.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4801446",
+   "name": "BETA ACADEMY",
+   "status": "found",
+   "pages": [
+    "https://www.betaacademy.org/",
+    "https://www.betaacademy.org/leadership",
+    "https://www.betaacademy.org/leadership-development"
+   ],
+   "people": [
+    {
+     "name": "Esther Benitez",
+     "title": "Executive Director of Special Population",
+     "where": "district",
+     "source": "https://www.betaacademy.org/leadership",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4809690",
+   "name": "BECKVILLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.beckvilleisd.net/",
+    "https://www.beckvilleisd.net/departments/band",
+    "https://www.beckvilleisd.net/departments",
+    "https://www.beckvilleisd.net/departments/athletics"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4815480",
+   "name": "COVINGTON ISD",
+   "status": "found",
+   "pages": [
+    "https://www.covingtonisd.org/",
+    "https://www.covingtonisd.org/athletics",
+    "https://www.covingtonisd.org/144315_2",
+    "https://www.covingtonisd.org/144409_2"
+   ],
+   "people": [
+    {
+     "name": "Josh Jones",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.covingtonisd.org/athletics",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Boop",
+     "title": "Girls' Athletic Director & Head Girls' Basketball",
+     "where": "district",
+     "source": "https://www.covingtonisd.org/athletics",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Shelby Thompson",
+     "title": "Student Services Coordinator",
+     "where": "district",
+     "source": "https://www.covingtonisd.org/144409_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4822830",
+   "name": "HEARNE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.hearneisd.com/en-US",
+    "https://www.hearneisd.com/en-US/curriculum-instruction-2c2a3e52"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4823070",
+   "name": "HICO ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hico-isd.net/",
+    "https://www.hico-isd.net/apps/staff/",
+    "https://www.hico-isd.net/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Britt Hart",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.hico-isd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Rachal Wade",
+     "title": "ELAR, 504 Coordinator",
+     "where": "district",
+     "source": "https://www.hico-isd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dixie Watson",
+     "title": "Chief Academic Officer, P-TECH",
+     "where": "district",
+     "source": "https://www.hico-isd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4830720",
+   "name": "MILDRED ISD",
+   "status": "found",
+   "pages": [
+    "https://www.mildredisd.org/",
+    "https://www.mildredisd.org/apps/staff/",
+    "https://www.mildredisd.org/apps/pages/index.jsp?uREC_ID=4456341&type=d&pREC_ID=2718107",
+    "https://www.mildredisd.org/apps/pages/index.jsp?uREC_ID=4456341&type=d&pREC_ID=2718110"
+   ],
+   "people": [
+    {
+     "name": "Corrine Thompson",
+     "title": "District GT Coordinator/Teacher",
+     "where": "district",
+     "source": "https://www.mildredisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jeff Callahan",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.mildredisd.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Smetzer",
+     "title": "Secondary Assistant Principal, HS Campus Behavior Coordinator",
+     "where": "Mildred High School",
+     "source": "https://www.mildredisd.org/apps/pages/index.jsp?uREC_ID=4456341&type=d&pREC_ID=2718107",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Brian Smetzer",
+     "title": "Secondary Assistant Principal, Campus Behavior Coordinator",
+     "where": "Mildred Junior High",
+     "source": "https://www.mildredisd.org/apps/pages/index.jsp?uREC_ID=4456341&type=d&pREC_ID=2718110",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4839300",
+   "name": "SANTA GERTRUDIS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.sgisd.net/",
+    "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=928189&type=d&pREC_ID=1262544",
+    "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=925382&type=d&pREC_ID=1260751",
+    "https://www.sgisd.net/apps/departments/index.jsp?show=TDE"
+   ],
+   "people": [
+    {
+     "name": "Leonor De Los Santos",
+     "title": "Testing Coordinator/Director of Advanced Studies",
+     "where": "Santa Gertrudis School",
+     "source": "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=928189&type=d&pREC_ID=1262544",
+     "confidence": "high"
+    },
+    {
+     "name": "Arturo Lozano, IV",
+     "title": "Athletic Director",
+     "where": "Santa Gertrudis School",
+     "source": "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=928189&type=d&pREC_ID=1262544",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Fatima Garcia",
+     "title": "Director of Curriculum and Data",
+     "where": "district",
+     "source": "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=925382&type=d&pREC_ID=1260751",
+     "confidence": "high"
+    },
+    {
+     "name": "Susan Rutherford",
+     "title": "Grants and Director of Federal Programs",
+     "where": "district",
+     "source": "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=925382&type=d&pREC_ID=1260751",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Catherine Gonzalez",
+     "title": "Director of Special Education Services",
+     "where": "Santa Gertrudis School",
+     "source": "https://www.sgisd.net/apps/pages/index.jsp?uREC_ID=928189&type=d&pREC_ID=1262544",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4842420",
+   "name": "TERRELL COUNTY ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://terrell.esc18.net/",
+    "https://www.terrell.esc18.net/about-us/administration"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4808880",
+   "name": "ATLANTA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.atlisd.net/",
+    "https://www.atlisd.net/75849_2",
+    "https://www.atlisd.net/45833_2",
+    "https://www.atlisd.net/12745_1"
+   ],
+   "people": [
+    {
+     "name": "Lori Cullins",
+     "title": "Director of Instructional Programs",
+     "where": "district",
+     "source": "https://www.atlisd.net/45833_2",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4818720",
+   "name": "EUSTACE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.eustaceisd.net/",
+    "https://www.eustaceisd.net/53210_1",
+    "https://www.eustaceisd.net/154448_2",
+    "https://www.eustaceisd.net/155244_2",
+    "https://www.eustaceisd.net/162311_2"
+   ],
+   "people": [
+    {
+     "name": "Brett Powers",
+     "title": "Special Programs Director",
+     "where": "district",
+     "source": "https://www.eustaceisd.net/154448_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Natosha Spain",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.eustaceisd.net/53210_1",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4827810",
+   "name": "LLANO ISD",
+   "status": "found",
+   "pages": [
+    "https://www.llanoisd.org/",
+    "https://www.llanoisd.org/apps/staff/",
+    "http://www.llanoisd.org/apps/pages/index.jsp?uREC_ID=89260&type=d",
+    "https://www.llanoisd.org/apps/departments/"
+   ],
+   "people": [
+    {
+     "name": "Kristi Dennis",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.llanoisd.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Phillip Zwicke",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.llanoisd.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4828710",
+   "name": "MADISONVILLE CISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.madisonvillecisd.org/",
+    "https://www.madisonvillecisdathletics.org/directory",
+    "https://www.madisonvillecisd.org/186019_3",
+    "https://www.madisonvillecisd.org/curriculum-instruction"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4837170",
+   "name": "RIO HONDO ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rhisd.net/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4840650",
+   "name": "SNYDER ISD",
+   "status": "found",
+   "pages": [
+    "https://www.snyderisd.net/",
+    "https://www.snyderisd.net/o/snyder/staff",
+    "https://www.snyderisd.net/o/snyder/staff?filter=61292",
+    "https://www.snyderisd.net/page/special-education-services/"
+   ],
+   "people": [
+    {
+     "name": "SANDRA FELLOWS",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.snyderisd.net/o/snyder/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "DARON WORRELL",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.snyderisd.net/o/snyder/staff",
+     "confidence": "high"
+    },
+    {
+     "name": "ANTHONY GONZALES",
+     "title": "Athletic Director / Head Football Coach",
+     "where": "district",
+     "source": "https://www.snyderisd.net/o/snyder/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4800074",
+   "name": "PINEYWOODS COMMUNITY ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://pcacharter.net/",
+    "https://pcacharter.net/112168_1",
+    "https://pcacharter.net/193569_3",
+    "https://pcacharter.net/247206_3"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4815540",
+   "name": "CRANE ISD",
+   "status": "found",
+   "pages": [
+    "https://www.craneisd.com/",
+    "https://www.craneisd.com/page/curriculum-instruction",
+    "https://www.craneisd.com/page/special-education-department"
+   ],
+   "people": [
+    {
+     "name": "LESLIE WILSON",
+     "title": "Director of Special Programs",
+     "where": "district",
+     "source": "https://www.craneisd.com/page/special-education-department",
+     "confidence": "high"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4833840",
+   "name": "ORE CITY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.ocisd.net/",
+    "https://www.ocisd.net/apps/staff/",
+    "https://www.ocisd.net/apps/pages/index.jsp?uREC_ID=4414808&type=d&pREC_ID=2648034",
+    "https://www.ocisd.net/apps/pages/index.jsp?uREC_ID=4414808&type=d&pREC_ID=2648035"
+   ],
+   "people": [
+    {
+     "name": "Kimberly Freeman",
+     "title": "Dir Student Services",
+     "where": "district",
+     "source": "https://www.ocisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Amy McFatridge",
+     "title": "Director of Curriculum",
+     "where": "district",
+     "source": "https://www.ocisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Justin Arnold",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.ocisd.net/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4836960",
+   "name": "RICE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rice-isd.org/"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4842930",
+   "name": "TOM BEAN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tbisd.org/",
+    "https://www.tbisd.org/district-faculty-directory",
+    "https://www.tbisd.org/adminstaffdirectory",
+    "https://www.tbisd.org/curriculum-and-instruction"
+   ],
+   "people": [],
+   "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
   }
  ]
 }

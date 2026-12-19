@@ -6396,6 +6396,78 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601948",
+"name": "Vibrant Minds Charter District",
+"web": "http://www.vibrantminds.us",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601956",
+"name": "Southern California Flex Academy District",
+"web": "http://scfa.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601960",
+"name": "Animo James B. Taylor Charter Middle District",
+"web": "http://ca.greendot.org/taylor",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601963",
+"name": "Venture Academy District",
+"web": "http://www.ventureacademyca.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601966",
+"name": "Excelsior Charter School Corona-Norco District",
+"web": "http://excelsior.com/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601967",
+"name": "LPS Oakland R & D Campus District",
+"web": "http://www.leadps.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
