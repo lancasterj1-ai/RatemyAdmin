@@ -6708,6 +6708,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602173",
+"name": "Feaster (Mae L.) Charter District",
+"web": "http://feaster.cvesd.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602186",
+"name": "Citizens of the World Charter School Mar Vista District",
+"web": "http://www.cwcmarvista.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602190",
+"name": "Alliance Susan and Eric Smidt Technology High District",
+"web": "http://smidttech.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

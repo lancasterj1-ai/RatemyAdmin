@@ -13428,6 +13428,338 @@
    ],
    "people": [],
    "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0602170",
+   "name": "Connecting Waters Charter District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602171",
+   "name": "Insight @ San Joaquin District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://ca.insightschools.net/\nCall log:\nnavigating to \"http://ca.insightschools"
+  },
+  {
+   "id": "0602172",
+   "name": "KIPP Bayview Academy District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-san-francisco-bay-academy/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602173",
+   "name": "Feaster (Mae L.) Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://feaster.cvesd.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'feaster.cvesd.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the webs'"
+  },
+  {
+   "id": "0602174",
+   "name": "iLead Agua Dulce District",
+   "status": "none_listed",
+   "pages": [
+    "https://ileadaguadulce.org/",
+    "https://ileadaguadulce.org/contact-us/",
+    "https://ileadaguadulce.org/team-directory/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602175",
+   "name": "Allegiance STEAM Academy - Thrive District",
+   "status": "found",
+   "pages": [
+    "https://www.asathrive.org/",
+    "https://www.asathrive.org/centraloffice",
+    "https://asathrive.org/contact",
+    "https://www.asathrive.org/contact"
+   ],
+   "people": [
+    {
+     "name": "Stacey Lazo, Ed.D.",
+     "title": "Director of Teacher Development",
+     "where": "district",
+     "source": "https://www.asathrive.org/centraloffice",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602176",
+   "name": "Alliance Gertz-Ressler Richard Merkin 6-12 Complex District",
+   "status": "none_listed",
+   "pages": [
+    "https://alliancegertzmerkin.org/",
+    "https://alliancegertzmerkin.org/special-education-2/",
+    "https://alliancegertzmerkin.org/event-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602177",
+   "name": "Blue Oak Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://blueoakcharterschool.org/",
+    "https://blueoakcharterschool.org/contact-us-new/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602178",
+   "name": "Goethe International Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.goethecharterschool.org/",
+    "https://www.goethecharterschool.org/apps/pages/index.jsp?uREC_ID=4460988&type=d&pREC_ID=2712856",
+    "https://www.goethecharterschool.org/apps/pages/index.jsp?uREC_ID=4465500&type=d&pREC_ID=2731997",
+    "https://www.goethecharterschool.org/apps/pages/index.jsp?uREC_ID=4465500&type=d&pREC_ID=2732049",
+    "https://www.goethecharterschool.org/apps/pages/index.jsp?uREC_ID=4465500&type=d&pREC_ID=2732053"
+   ],
+   "people": [
+    {
+     "name": "Angel Truong",
+     "title": "International Baccalaureate Coordinator",
+     "where": "district",
+     "source": "https://www.goethecharterschool.org/apps/pages/index.jsp?uREC_ID=4460988&type=d&pREC_ID=2712856",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602180",
+   "name": "School of Arts and Enterprise District",
+   "status": "found",
+   "pages": [
+    "https://thesae.org/",
+    "https://thesae.org/about-us/leadership-administration-staff/",
+    "https://thesae.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Paul Treesuwan",
+     "title": "Chief Academic Officer + Director of Special Education",
+     "where": "district",
+     "source": "https://thesae.org/about-us/leadership-administration-staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kevin Gasio",
+     "title": "Chief of Staff + Director of CTE",
+     "where": "district",
+     "source": "https://thesae.org/about-us/leadership-administration-staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602181",
+   "name": "Aveson Global Leadership Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aveson.org/",
+    "https://www.aveson.org/aveson-global-leadership-academy"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602182",
+   "name": "PUC Comm CHRTR Mid & PUC Comm CHRTR Early College High DIST",
+   "status": "found",
+   "pages": [
+    "https://www.pucccms.org/",
+    "https://www.pucccms.org/apps/pages/index.jsp?uREC_ID=3843038&type=d&pREC_ID=2474760",
+    "https://www.pucccms.org/apps/pages/sped-inclusion",
+    "https://www.pucccms.org/apps/contact/",
+    "https://www.pucccms.org/apps/pages/index.jsp?uREC_ID=3843027&type=d&pREC_ID=2474743"
+   ],
+   "people": [
+    {
+     "name": "Garrett Martinez",
+     "title": "Student Services Coordinator",
+     "where": "PUC Community Charter Middle School",
+     "source": "https://www.pucccms.org/apps/pages/index.jsp?uREC_ID=3843027&type=d&pREC_ID=2474743",
+     "confidence": "high"
+    },
+    {
+     "name": "Vanessa Perez",
+     "title": "Instructional Leader",
+     "where": "PUC Community Charter Middle School",
+     "source": "https://www.pucccms.org/apps/pages/index.jsp?uREC_ID=3843027&type=d&pREC_ID=2474743",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602183",
+   "name": "Growth Public District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.growthps.org/",
+    "https://www.growthps.org/about"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602184",
+   "name": "KIPP Navigate College Prep District",
+   "status": "found",
+   "pages": [
+    "https://kippnorcal.org/school/kipp-navigate-college-prep/",
+    "https://kippnorcal.org/about-us/our-leadership/",
+    "https://kippnorcal.org/special-education-program/",
+    "https://kippnorcal.org/contact-us/",
+    "https://kippnorcal.org/work-at-kipp/"
+   ],
+   "people": [
+    {
+     "name": "Allan Plews",
+     "title": "High School Athletic Director",
+     "where": "district",
+     "source": "https://kippnorcal.org/work-at-kipp/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602185",
+   "name": "King-Chavez Community High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.sandiegoneighborhoodofschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602186",
+   "name": "Citizens of the World Charter School Mar Vista District",
+   "status": "thin_page",
+   "pages": [
+    "https://cwclosangeles.org/.well-known/sgcaptcha/?r=%2Fmarvista&y=ipr:3.42.157.131:1797716065.202"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'cwclosangeles.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and enable '"
+  },
+  {
+   "id": "0602187",
+   "name": "Animo Compton Charter District",
+   "status": "found",
+   "pages": [
+    "https://greendot.org/",
+    "https://greendot.org/central-office-support/",
+    "https://greendot.org/leadership/",
+    "https://greendot.org/our-leadership/"
+   ],
+   "people": [
+    {
+     "name": "Janneth Johnson Smith",
+     "title": "Senior Director of Counseling and College Persistence",
+     "where": "district",
+     "source": "https://greendot.org/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kris Terry",
+     "title": "Senior Director of African American Student Achievement and Equity",
+     "where": "district",
+     "source": "https://greendot.org/our-leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Leona Matthews",
+     "title": "Senior Director of Literacy and ELD Programs",
+     "where": "district",
+     "source": "https://greendot.org/our-leadership/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Susana Campo",
+     "title": "Senior Director of Special Education & Psychological Services",
+     "where": "district",
+     "source": "https://greendot.org/our-leadership/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602188",
+   "name": "Paseo Grande Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://paseogrande.elev8schools.org/",
+    "https://paseogrande.elev8schools.org/curriculum/6-8-middle-school-programs/",
+    "https://paseogrande.elev8schools.org/curriculum/9-12-high-school-programs/",
+    "https://paseogrande.elev8schools.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602190",
+   "name": "Alliance Susan and Eric Smidt Technology High District",
+   "status": "thin_page",
+   "pages": [
+    "https://smidttech.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'smidttech.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website '"
+  },
+  {
+   "id": "0602191",
+   "name": "Rocketship Los Suenos Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rocketshipschools.org/en/schools/los-suenos-academy/",
+    "https://www.rocketshipschools.org/en/about/leadership/",
+    "https://www.rocketshipschools.org/parent-leadership/",
+    "https://www.rocketshipschools.org/en/contact-us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
