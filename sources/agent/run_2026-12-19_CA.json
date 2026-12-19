@@ -9597,6 +9597,282 @@
     }
    ],
    "note": ""
+  },
+  {
+   "id": "0601921",
+   "name": "Voices College-Bound Lang Acad @ W. Contra Costa Co District",
+   "status": "none_listed",
+   "pages": [
+    "https://voicesacademies.org/",
+    "https://voicesacademies.org/leadership-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601923",
+   "name": "N.E.W. Academy of Science and Arts District",
+   "status": "thin_page",
+   "pages": [
+    "https://newnasa.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'newnasa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0601924",
+   "name": "Olivet Elementary Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.pousd.org/",
+    "https://www.pousd.org/departments.html",
+    "https://www.pousd.org/student-support-services.html",
+    "https://www.pousd.org/contact-us.html",
+    "https://www.pousd.org/district-office-staff.html"
+   ],
+   "people": [
+    {
+     "name": "Tracy Whitaker",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.pousd.org/student-support-services.html",
+     "confidence": "high"
+    },
+    {
+     "name": "Olga Venegas",
+     "title": "Director of Innovative Learning",
+     "where": "district",
+     "source": "https://www.pousd.org/district-office-staff.html",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601925",
+   "name": "Anahuacalmecac International Univ Prep of N. America DIST",
+   "status": "none_listed",
+   "pages": [
+    "https://www.anawakalmekak.org/",
+    "https://www.anawakalmekak.org/Contact-Us",
+    "https://www.anawakalmekak.org/staff-directory"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601926",
+   "name": "Alliance Dr. Olga Mohan High District",
+   "status": "thin_page",
+   "pages": [
+    "https://mohanhs.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'mohanhs.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website ve'"
+  },
+  {
+   "id": "0601929",
+   "name": "JCS - Mountain Oaks District",
+   "status": "thin_page",
+   "pages": [
+    "http://mountainoaks.jcs-inc.org/"
+   ],
+   "people": [],
+   "note": "title: 'One moment, please...'; text: 'Please wait while your request is being verified...'"
+  },
+  {
+   "id": "0601931",
+   "name": "Ridgecrest Elem Acad for Language Music and Sci District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rcrealms.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601932",
+   "name": "Latino College Preparatory Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.sjlcpa.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.sjlcpa.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website'"
+  },
+  {
+   "id": "0601933",
+   "name": "Primary Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.tracylc.net/",
+    "https://www.tracylc.net/60735_1",
+    "https://www.tracylc.net/specialeducation",
+    "https://tracylc.net/contactus",
+    "https://tracylc.net/staffdirectory"
+   ],
+   "people": [
+    {
+     "name": "Renu Singh",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tracylc.net/specialeducation",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601934",
+   "name": "Alliance Judy Ivie Burton Technology Academy High District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.burtontech.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.burtontech.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the web'"
+  },
+  {
+   "id": "0601935",
+   "name": "Mojave River Academy - National Trails District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mojave.net/\nCall log:\nnavigating to \"http://www.mojave.net/\", waitin"
+  },
+  {
+   "id": "0601936",
+   "name": "Novato Charter District",
+   "status": "thin_page",
+   "pages": [
+    "http://novatocharterschool.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.47:1797710856.758"
+   ],
+   "people": [],
+   "note": "title: 'Robot Challenge Screen'; text: 'novatocharterschool.org Checking the site connection security This page requires cookies to be enabled in your browser settings. Please check this setting and e'"
+  },
+  {
+   "id": "0601938",
+   "name": "Trivium Charter School Voyage District",
+   "status": "thin_page",
+   "pages": [
+    "https://triviumcharter.org/"
+   ],
+   "people": [],
+   "note": "title: 'Checking your browser...'; text: \"Confirm you are human We need to check you're not a robot before you can enter this site. I am human I am human I am human I am human I am human I am human I am\""
+  },
+  {
+   "id": "0601939",
+   "name": "Arts in Action Community Middle District",
+   "status": "found",
+   "pages": [
+    "https://www.artsinactioncharter.org/",
+    "https://www.artsinactioncharter.org/apps/pages/index.jsp?uREC_ID=477369&type=d&pREC_ID=1029114",
+    "https://www.artsinactioncharter.org/apps/pages/index.jsp?uREC_ID=502094&type=d&pREC_ID=1072997",
+    "https://www.artsinactioncharter.org/apps/contact/",
+    "https://www.artsinactioncharter.org/apps/staff"
+   ],
+   "people": [
+    {
+     "name": "Melvin Marroquin",
+     "title": "Director of Accessible Education",
+     "where": "district",
+     "source": "https://www.artsinactioncharter.org/apps/pages/index.jsp?uREC_ID=477369&type=d&pREC_ID=1029114",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601940",
+   "name": "Altus Schools East County District",
+   "status": "thin_page",
+   "pages": [
+    "https://altuseastcounty.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'altuseastcounty.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the we'"
+  },
+  {
+   "id": "0601941",
+   "name": "Ipakanni Early College Charter District",
+   "status": "found",
+   "pages": [
+    "https://www.ipakanni.com/",
+    "https://www.ipakanni.com/contact-us"
+   ],
+   "people": [
+    {
+     "name": "Billy Bowers",
+     "title": "School Site Supervisor",
+     "where": "Ipakanni Early College Charter High School",
+     "source": "https://www.ipakanni.com/contact-us",
+     "confidence": "medium",
+     "checked": "2026-12-19"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601942",
+   "name": "Northcoast Preparatory and Performing Arts Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://northcoastprep.org/",
+    "https://northcoastprep.org/academic-curriculum/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601944",
+   "name": "Equitas Academy #3 Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.equitasacademy.org/eq3",
+    "https://www.equitasacademy.org/contact-equitas",
+    "https://www.equitasacademy.org/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0601945",
+   "name": "Palmdale Aerospace Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.tpaa.org/",
+    "https://www.tpaa.org/",
+    "https://www.tpaa.org/special-education/",
+    "https://www.tpaa.org/student-services/"
+   ],
+   "people": [
+    {
+     "name": "Julie Fawcette",
+     "title": "Elementary School Principal, Director of Special Education",
+     "where": "district",
+     "source": "https://www.tpaa.org/special-education/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Christopher Riley",
+     "title": "Director of Student Services/HR Support",
+     "where": "district",
+     "source": "https://www.tpaa.org/student-services/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0601946",
+   "name": "Rise Kohyang High District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://brightstarschools.org/rkhs\", waiting until \"domcont"
   }
  ]
 }

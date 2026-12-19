@@ -11285,6 +11285,488 @@
     }
    ],
    "note": "skip https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx: Error; "
+  },
+  {
+   "id": "4800012",
+   "name": "CHISUM ISD",
+   "status": "found",
+   "pages": [
+    "https://www.chisumisd.org/",
+    "https://www.chisumisd.org/39570_3",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.chisumisd.org/16934_1",
+    "https://www.chisumisd.org/37822_3"
+   ],
+   "people": [
+    {
+     "name": "Zach Millsap",
+     "title": "Boys' Athletic Director",
+     "where": "district",
+     "source": "https://www.chisumisd.org/39570_3",
+     "confidence": "high"
+    },
+    {
+     "name": "Laura Nickerson",
+     "title": "Girls' Athletic Director",
+     "where": "district",
+     "source": "https://www.chisumisd.org/39570_3",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800076",
+   "name": "PRIORITY CHARTER SCHOOLS",
+   "status": "found",
+   "pages": [
+    "https://www.prioritycharterschools.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.prioritycharterschools.org/o/pcs/page/curriculum-and-instruction",
+    "https://www.prioritycharterschools.org/o/pcs/page/special-programs",
+    "https://www.prioritycharterschools.org/page/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Lori Hensley",
+     "title": "Executive Director of Special Programs",
+     "where": "district",
+     "source": "https://www.prioritycharterschools.org/o/pcs/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4807950",
+   "name": "ALPINE ISD",
+   "status": "found",
+   "pages": [
+    "https://alpine.esc18.net/",
+    "https://alpine.esc18.net/staff-directory",
+    "https://alpine.esc18.net/588-coop"
+   ],
+   "people": [
+    {
+     "name": "Jerry Dominguez",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://alpine.esc18.net/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Stessa Miles",
+     "title": "Director of Early Learning Excellence",
+     "where": "district",
+     "source": "https://alpine.esc18.net/staff-directory",
+     "confidence": "high"
+    },
+    {
+     "name": "Jodi Pearson",
+     "title": "Director",
+     "where": "district",
+     "source": "https://alpine.esc18.net/staff-directory",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Mesinda Llanez",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://alpine.esc18.net/588-coop",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4808730",
+   "name": "ARP ISD",
+   "status": "found",
+   "pages": [
+    "https://www.arpisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx"
+   ],
+   "people": [
+    {
+     "name": "Melanie Rivers",
+     "title": "Director of Academic Support & Grant Programs",
+     "where": "district",
+     "source": "https://www.arpisd.org/",
+     "confidence": "high"
+    },
+    {
+     "name": "Wes Schminkey",
+     "title": "Athletic Director",
+     "where": "Arp Independent School District High School",
+     "source": "https://www.arpisd.org/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4815300",
+   "name": "CORRIGAN-CAMDEN ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ccisdtx.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.ccisdtx.com/12512_1",
+    "https://www.ccisdtx.com/43725_2",
+    "https://www.ccisdtx.com/44009_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4815690",
+   "name": "CROCKETT COUNTY CONSOLIDATED CSD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ozonaschools.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.ozonaschools.net/o/crockett-county-ccsd/page/registration-instructions"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4816570",
+   "name": "DEKALB ISD",
+   "status": "found",
+   "pages": [
+    "https://www.dekalbisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.dekalbisd.net/116808_2",
+    "https://www.dekalbisd.net/59166_2",
+    "https://www.dekalbisd.net/41319_3"
+   ],
+   "people": [
+    {
+     "name": "Hill, Michael",
+     "title": "Girls Athletic Director",
+     "where": "district",
+     "source": "https://www.dekalbisd.net/59166_2",
+     "confidence": "high"
+    },
+    {
+     "name": "Zeringue, Troy",
+     "title": "Boys Athletic Director",
+     "where": "district",
+     "source": "https://www.dekalbisd.net/59166_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4817100",
+   "name": "DILLEY ISD",
+   "status": "found",
+   "pages": [
+    "https://www.dilleyisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://dilleyisd.net/o/district/page/special-programs",
+    "https://www.dilleyisd.net/o/district/page/dilley-isd-library",
+    "https://www.dilleyisd.net/o/district/page/nurses-corner"
+   ],
+   "people": [
+    {
+     "name": "Jannell Jasso",
+     "title": "Special Programs Coordinator",
+     "where": "district",
+     "source": "https://dilleyisd.net/o/district/page/special-programs",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4817160",
+   "name": "DIMMITT ISD",
+   "status": "found",
+   "pages": [
+    "https://www.dimmittisd.net/",
+    "https://www.dimmittisd.net/306875_2",
+    "https://www.dimmittisd.net/administration",
+    "https://www.dimmittisd.net/athletics-department",
+    "https://www.dimmittisd.net/curriculum-and-instruction"
+   ],
+   "people": [
+    {
+     "name": "Dr. Angelica Okamoto",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.dimmittisd.net/306875_2",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4821030",
+   "name": "GOLIAD ISD",
+   "status": "found",
+   "pages": [
+    "https://www.goliadisd.org/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.goliadisd.org/50143?articleID=89229",
+    "https://www.goliadisd.org/departments",
+    "https://www.goliadisd.org/special-education"
+   ],
+   "people": [
+    {
+     "name": "Genevieve Buckert",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.goliadisd.org/special-education",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4822590",
+   "name": "HARPER ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harperisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.harperisd.net/15651_1",
+    "https://www.harperisd.net/51814_2",
+    "https://www.harperisd.net/51849_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4823460",
+   "name": "HONEY GROVE ISD",
+   "status": "found",
+   "pages": [
+    "https://honeygroveisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://honeygroveisd.net/192101_3",
+    "https://honeygroveisd.net/192230_3",
+    "https://honeygroveisd.net/322346_2"
+   ],
+   "people": [
+    {
+     "name": "Paige Banker",
+     "title": "Technology / Yearbook Sponsor / UIL Coordinator / Beta Sponsor",
+     "where": "High School",
+     "source": "https://honeygroveisd.net/192101_3",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4823490",
+   "name": "HOOKS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.hooksisd.net/",
+    "https://www.hooksisd.net/page/article/192",
+    "https://www.hooksisd.net/page/admin_home",
+    "https://www.hooksisd.net/page/contact2"
+   ],
+   "people": [
+    {
+     "name": "Taylor Clements",
+     "title": "Director of Technology & Instructional Services",
+     "where": "district",
+     "source": "https://www.hooksisd.net/page/admin_home",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jennifer DeAnda",
+     "title": "Director of Federal & Special Programs",
+     "where": "district",
+     "source": "https://www.hooksisd.net/page/admin_home",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4826100",
+   "name": "LA GRANGE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.lgisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.lgisd.net/page/how-to-reach-us",
+    "https://www.lgisd.net/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4827270",
+   "name": "LEVERETTS CHAPEL ISD",
+   "status": "found",
+   "pages": [
+    "https://www.leverettschapelisd.net/",
+    "https://www.leverettschapelisd.net/apps/staff/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.leverettschapelisd.net/apps/departments/index.jsp?show=SEC",
+    "https://www.leverettschapelisd.net/apps/pages/index.jsp?uREC_ID=4459667&type=d&pREC_ID=2723787"
+   ],
+   "people": [
+    {
+     "name": "Brenda Smith",
+     "title": "ESL Coordinator",
+     "where": "district",
+     "source": "https://www.leverettschapelisd.net/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Keith Hughes",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.leverettschapelisd.net/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4834230",
+   "name": "PANHANDLE ISD",
+   "status": "none_listed",
+   "pages": [
+    "https://www.panhandleisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.panhandleisd.net/documents/departments/business-office/annual-statement-of-revenues%2C-expenditures%2C-and-fund-balance/700359",
+    "https://www.panhandleisd.net/documents/departments/business-office/budgets/697451",
+    "https://www.panhandleisd.net/documents/departments/business-office/conflict-of-interest/700399"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4843320",
+   "name": "TULIA ISD",
+   "status": "found",
+   "pages": [
+    "https://www.tuliaisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.tuliaisd.net/article/2593238",
+    "https://www.tuliaisd.net/page/special-education",
+    "https://www.tuliaisd.net/staff?filter_ids=143398"
+   ],
+   "people": [
+    {
+     "name": "JANAE DALE",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.tuliaisd.net/staff?filter_ids=143398",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4844470",
+   "name": "BRAZOS ISD",
+   "status": "found",
+   "pages": [
+    "https://www.brazosisd.net/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.brazosisd.net/",
+    "https://www.brazosisd.net/page/SpecialPrograms",
+    "https://www.brazosisd.net/page/admin"
+   ],
+   "people": [
+    {
+     "name": "Katie Allison",
+     "title": "Director of Specialized Services",
+     "where": "district",
+     "source": "https://www.brazosisd.net/page/SpecialPrograms",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Snedaker",
+     "title": "Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.brazosisd.net/page/admin",
+     "confidence": "high"
+    },
+    {
+     "name": "Katie Allison",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://www.brazosisd.net/page/admin",
+     "confidence": "high"
+    },
+    {
+     "name": "Patrick Oliver",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.brazosisd.net/page/admin",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "4800204",
+   "name": "INSPIRED VISION ACADEMY",
+   "status": "none_listed",
+   "pages": [
+    "https://www.apluscharterschools.org/",
+    "https://www.apluscharterschools.org/95196_2",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://www.apluscharterschools.org/135978_2",
+    "https://www.apluscharterschools.org/136023_2"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "4801428",
+   "name": "LEGACY PREPARATORY",
+   "status": "found",
+   "pages": [
+    "https://legacypreparatory.com/",
+    "https://tealprod.tea.state.tx.us/Tea.AskTed.Web/Forms/DownloadFile2.aspx",
+    "https://legacypreparatory.com/site-utilities/staff-login",
+    "https://legacypreparatory.com/academic-educational-programs/athletics-department",
+    "https://legacypreparatory.com/academic-educational-programs/special-education-programs"
+   ],
+   "people": [
+    {
+     "name": "Athena Bivens",
+     "title": "Special Education Director",
+     "where": "district",
+     "source": "https://legacypreparatory.com/site-utilities/staff-login",
+     "confidence": "high"
+    },
+    {
+     "name": "Maria Fernandez",
+     "title": "Executive Director of Curriculum",
+     "where": "district",
+     "source": "https://legacypreparatory.com/site-utilities/staff-login",
+     "confidence": "high"
+    },
+    {
+     "name": "Mary Kahama",
+     "title": "Federal Programs Director",
+     "where": "district",
+     "source": "https://legacypreparatory.com/site-utilities/staff-login",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
   }
  ]
 }

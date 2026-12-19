@@ -6300,6 +6300,102 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0601923",
+"name": "N.E.W. Academy of Science and Arts District",
+"web": "http://newnasa.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601926",
+"name": "Alliance Dr. Olga Mohan High District",
+"web": "http://mohanhs.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601929",
+"name": "JCS - Mountain Oaks District",
+"web": "http://mountainoaks.jcs-inc.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601932",
+"name": "Latino College Preparatory Academy District",
+"web": "http://www.sjlcpa.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601934",
+"name": "Alliance Judy Ivie Burton Technology Academy High District",
+"web": "http://www.burtontech.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601936",
+"name": "Novato Charter District",
+"web": "http://novatocharterschool.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601938",
+"name": "Trivium Charter School Voyage District",
+"web": "http://triviumcharter.org/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0601940",
+"name": "Altus Schools East County District",
+"web": "http://www.grossmontsecondarycharter.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",
