@@ -6768,6 +6768,42 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602219",
+"name": "Animo Watts College Preparatory Academy District",
+"web": "http://ca.greendot.org/watts",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602232",
+"name": "High Tech Middle Mesa District",
+"web": "http://www.hightechhigh.org",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602235",
+"name": "Oscar De La Hoya Animo Charter High District",
+"web": "http://ca.greendot.org/odlh/",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

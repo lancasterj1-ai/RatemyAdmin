@@ -14032,6 +14032,386 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602215",
+   "name": "Da Vinci RISE High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.davincischools.org/",
+    "https://www.davincischools.org/people/join-our-team/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602216",
+   "name": "Harvest Ridge Cooperative Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.harvestridgeschool.org/",
+    "https://www.harvestridgeschool.org/classroom-hybrid-instruction.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602217",
+   "name": "ACE Empower Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://acecharter.org/",
+    "https://acecharter.org/ace-leadership/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602218",
+   "name": "PREPA TEC - Los Angeles District",
+   "status": "found",
+   "pages": [
+    "https://www.prepatecmiddleschool.org/",
+    "https://www.prepatecmiddleschool.org/apps/pages/index.jsp?uREC_ID=3425838&type=d&pREC_ID=2386006",
+    "https://www.prepatecmiddleschool.org/apps/pages/index.jsp?uREC_ID=3474640&type=d&pREC_ID=2409416",
+    "https://www.prepatecmiddleschool.org/apps/pages/index.jsp?uREC_ID=3474640&type=d&pREC_ID=2713588",
+    "https://www.prepatecmiddleschool.org/apps/pages/index.jsp?uREC_ID=3474640&type=d&pREC_ID=2391029"
+   ],
+   "people": [
+    {
+     "name": "Marissa Rascon",
+     "title": "Director of EXL & Homeless and Foster Youth Liaison",
+     "where": "district",
+     "source": "https://www.prepatecmiddleschool.org/apps/pages/index.jsp?uREC_ID=3474640&type=d&pREC_ID=2713588",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Maria Valenzuela",
+     "title": "Bus Coordinator / Child Welfare and Attendance",
+     "where": "district",
+     "source": "https://www.prepatecmiddleschool.org/apps/pages/index.jsp?uREC_ID=3474640&type=d&pREC_ID=2713588",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602219",
+   "name": "Animo Watts College Preparatory Academy District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/watts"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602220",
+   "name": "Alta Vista Elementary",
+   "status": "found",
+   "pages": [
+    "https://www.altavistaesd.org/",
+    "https://www.altavistaesd.org/staff"
+   ],
+   "people": [
+    {
+     "name": "Joseph Weyant",
+     "title": "Learning Director",
+     "where": "district",
+     "source": "https://www.altavistaesd.org/staff",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602221",
+   "name": "Alpha: Blanca Alvarado District",
+   "status": "found",
+   "pages": [
+    "https://www.alphapublicschools.org/",
+    "https://www.alphapublicschools.org/school-leadership/",
+    "https://www.alphapublicschools.org/special-education/",
+    "https://www.alphapublicschools.org/contact-us/",
+    "https://www.alphapublicschools.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Russell Michaud",
+     "title": "Managing Director of Special Education",
+     "where": "district",
+     "source": "https://www.alphapublicschools.org/special-education/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602222",
+   "name": "Summit Public School: Tahoma District",
+   "status": "found",
+   "pages": [
+    "https://summitps.org/our-schools/summit-tahoma-san-jose/",
+    "https://summitps.org/our-schools/summit-tahoma-san-jose/summit-tahoma-curriculum/",
+    "https://summitps.org/who-we-are/summit-leadership/",
+    "https://summitps.org/join-our-team/",
+    "https://summitps.org/our-schools/summit-tahoma-san-jose/contact-summit-tahoma/"
+   ],
+   "people": [
+    {
+     "name": "Dina Le",
+     "title": "Director of Postsecondary Pathways",
+     "where": "district",
+     "source": "https://summitps.org/who-we-are/summit-leadership/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602225",
+   "name": "Sherman Thomas STEM Academy District",
+   "status": "none_listed",
+   "pages": [
+    "http://stcsca.org/sherman-thomas-stem-academy/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602226",
+   "name": "Ocean Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://oceancs.org/",
+    "https://oceancs.org/https-oceancs-org-curriculum-program-sidebar/curriculum-tk-8/",
+    "https://oceancs.org/https-oceancs-org-curriculum-program-sidebar/eight-grade/",
+    "https://oceancs.org/https-oceancs-org-curriculum-program-sidebar/fifth-grade/",
+    "https://oceancs.org/https-oceancs-org-curriculum-program-sidebar/first-grade/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602227",
+   "name": "AIMS College Prep High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.aimsk12.org/",
+    "https://www.aimsk12.org/our-leadership",
+    "https://www.aimsk12.org/special-education-sped-2",
+    "https://www.aimsk12.org/424094_2",
+    "https://www.aimsk12.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602228",
+   "name": "Synergy Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.synergycharteracademy.org/",
+    "https://www.synergycharteracademy.org/apps/contact",
+    "https://www.synergycharteracademy.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Jennifer Saravia",
+     "title": "ELOP Coordinator",
+     "where": "Synergy Charter Academy",
+     "source": "https://www.synergycharteracademy.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602230",
+   "name": "YouthBuild Charter School of California District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.youthbuildcharter.org/",
+    "https://www.youthbuildcharter.org/apps/pages/index.jsp?uREC_ID=2031898&type=d&pREC_ID=2108772",
+    "https://www.youthbuildcharter.org/apps/pages/index.jsp?uREC_ID=2031908&type=d&pREC_ID=2790005",
+    "https://www.youthbuildcharter.org/apps/pages/index.jsp?uREC_ID=4403058&type=d&pREC_ID=2628359",
+    "https://www.youthbuildcharter.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602231",
+   "name": "Equitas Collegiate High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.equitasacademy.org/echs",
+    "https://www.equitasacademy.org/contact-equitas",
+    "https://www.equitasacademy.org/join-our-team"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602232",
+   "name": "High Tech Middle Mesa District",
+   "status": "thin_page",
+   "pages": [
+    "http://www.hightechhigh.org/?ki-cf-botcl=1"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.hightechhigh.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602233",
+   "name": "University Preparatory Academy Charter District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "Error: Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), "
+  },
+  {
+   "id": "0602234",
+   "name": "Ross Valley Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://rossvalleycharter.org/",
+    "https://rossvalleycharter.org/community/arts-integration/",
+    "https://rossvalleycharter.org/why-rvc/student-support/",
+    "https://rossvalleycharter.org/about-rvc/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602235",
+   "name": "Oscar De La Hoya Animo Charter High District",
+   "status": "thin_page",
+   "pages": [
+    "https://ca.greendot.org/odlh/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'ca.greendot.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602236",
+   "name": "Mission Preparatory District",
+   "status": "found",
+   "pages": [
+    "https://missionpreparatory.com/",
+    "https://missionpreparatory.com/our-school",
+    "https://missionpreparatory.com/our-team"
+   ],
+   "people": [
+    {
+     "name": "Carl Carpenter",
+     "title": "Physical Education Teacher & Athletic Director",
+     "where": "district",
+     "source": "https://missionpreparatory.com/our-school",
+     "confidence": "high"
+    },
+    {
+     "name": "John Quinn",
+     "title": "Restorative Justice Coordinator Lead",
+     "where": "district",
+     "source": "https://missionpreparatory.com/our-school",
+     "confidence": "high"
+    },
+    {
+     "name": "Miusotic Zaragoza",
+     "title": "Restorative Justice Coordinator",
+     "where": "district",
+     "source": "https://missionpreparatory.com/our-school",
+     "confidence": "high"
+    },
+    {
+     "name": "Tarika Chappell",
+     "title": "Director of Wellness & Culture",
+     "where": "district",
+     "source": "https://missionpreparatory.com/our-school",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Iri Medina",
+     "title": "ELT Site Coordinator",
+     "where": "district",
+     "source": "https://missionpreparatory.com/our-school",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602237",
+   "name": "Camino Nuevo Charter Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.caminonuevo.org/apps/pages/index.jsp?urec_id=3531021&type=d&prec_id=2397841&",
+    "https://www.caminonuevo.org/apps/pages/index.jsp?uREC_ID=1998795&type=d",
+    "https://www.caminonuevo.org/apps/pages/index.jsp?uREC_ID=259901&type=d&pREC_ID=590165",
+    "https://www.caminonuevo.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Bryan Fuentes",
+     "title": "Special Education Compliance Coordinator",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/pages/index.jsp?urec_id=3531021&type=d&prec_id=2397841&",
+     "confidence": "high"
+    },
+    {
+     "name": "Jazmin Romero",
+     "title": "Student and Family Coordinator",
+     "where": "CNCA Burlington",
+     "source": "https://www.caminonuevo.org/apps/pages/index.jsp?urec_id=3531021&type=d&prec_id=2397841&",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Alexandra Barillas",
+     "title": "Director of Mental Health",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Jessica Hsieh",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Harry Shin",
+     "title": "Director of Mathematics",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Colleen Trejo",
+     "title": "Senior Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.caminonuevo.org/apps/staff/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
   }
  ]
 }
