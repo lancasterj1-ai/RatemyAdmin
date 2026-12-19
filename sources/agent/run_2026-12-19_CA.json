@@ -15892,6 +15892,461 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602354",
+   "name": "California Pacific Charter- Los Angeles District",
+   "status": "unreachable",
+   "pages": [],
+   "people": [],
+   "note": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"http://www.cal-pacs.org/\", waiting until \"domcontentloaded"
+  },
+  {
+   "id": "0602356",
+   "name": "Lighthouse Community Charter High District",
+   "status": "found",
+   "pages": [
+    "https://lighthousecharter.org/",
+    "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+    "https://lighthousecharter.org/join-our-team/"
+   ],
+   "people": [
+    {
+     "name": "Oscar Bermeo",
+     "title": "K-12 Expanded Learning & Culture Program Coordinator",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Akil Danjuma",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dezaree Doroliat",
+     "title": "Director of Student Services and Community Schools",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Nicole Green",
+     "title": "Work Based Learning Coordinator",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathleen Liljeberg",
+     "title": "Director of Assessments & Performance Management",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Olivia Holesinger",
+     "title": "District MTSS Coordinator",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Mayra Santoyo",
+     "title": "Dual Enrollment Coordinator",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Verma",
+     "title": "Director of Secondary Academics",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Joshua Weintraub",
+     "title": "Senior Director of College & Career Readiness",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Erin Wesseldine",
+     "title": "Senior Director of Special Education & Special Programs",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Ha-Yovel Yisrael",
+     "title": "District MTSS Coordinator",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Sabunmi Woods",
+     "title": "K-12 Culture & Expanded Learning Team Program Coordinator",
+     "where": "district",
+     "source": "https://lighthousecharter.org/about-us/leadership-staff-board-od-directors/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602357",
+   "name": "Connect Community Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.connectrwc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602358",
+   "name": "Manzanita Middle District",
+   "status": "none_listed",
+   "pages": [
+    "https://manzy.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602359",
+   "name": "Options for Youth-Victor Valley Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://ofyoflschools.org/",
+    "https://ofyoflschools.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602361",
+   "name": "Academia Moderna District",
+   "status": "found",
+   "pages": [
+    "https://www.academiamoderna.org/",
+    "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3417895&type=d&pREC_ID=2384931",
+    "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3708515&type=d",
+    "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3708515&type=d&pREC_ID=2712660",
+    "https://www.academiamoderna.org/apps/contact"
+   ],
+   "people": [
+    {
+     "name": "Tanya Esqueda",
+     "title": "Director of Curriculum and Instruction",
+     "where": "district",
+     "source": "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3708515&type=d",
+     "confidence": "high"
+    },
+    {
+     "name": "Marissa Rascon",
+     "title": "Director of EXL",
+     "where": "district",
+     "source": "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3708515&type=d&pREC_ID=2712660",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Jonah Miller",
+     "title": "Student Services & Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3708515&type=d&pREC_ID=2712660",
+     "confidence": "high"
+    },
+    {
+     "name": "Taylor Evans",
+     "title": "Director of Student Services",
+     "where": "district",
+     "source": "https://www.academiamoderna.org/apps/pages/index.jsp?uREC_ID=3708515&type=d&pREC_ID=2712660",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602362",
+   "name": "Alliance Patti And Peter Neuwirth Leadership Acad DIST",
+   "status": "thin_page",
+   "pages": [
+    "https://www.neuwirthleadership.org/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.neuwirthleadership.org Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while'"
+  },
+  {
+   "id": "0602363",
+   "name": "Great Valley Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.greatvalleyacademy.com/home/Homepage-en.html",
+    "https://www.greatvalleyacademy.com/pages/Contact-Us.html"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602364",
+   "name": "Darnall Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://darnallcharter.org/",
+    "https://darnallcharter.org/academics"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602365",
+   "name": "Mountain Home Charter (Alternative) District",
+   "status": "found",
+   "pages": [
+    "https://www.mountainhomecharter.org/",
+    "https://www.mountainhomecharter.org/contact",
+    "https://www.mountainhomecharter.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Brook Hirata",
+     "title": "Digital Curriculum Coordinator",
+     "where": "district",
+     "source": "https://www.mountainhomecharter.org/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Angela Moons",
+     "title": "SPED Coordinator/RSP Teacher",
+     "where": "district",
+     "source": "https://www.mountainhomecharter.org/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602366",
+   "name": "JCS - Pine Valley District",
+   "status": "none_listed",
+   "pages": [
+    "https://pinevalley.jcs-inc.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602367",
+   "name": "Aspire APEX Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602368",
+   "name": "ICEF Vista Elementary Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.icefps.org/",
+    "https://www.icefps.org/curriculum.html",
+    "https://www.icefps.org/senior-leadership.html",
+    "https://www.icefps.org/specialeducation.html"
+   ],
+   "people": [
+    {
+     "name": "Dr. Taylor Moore",
+     "title": "Director of Special Education",
+     "where": "district",
+     "source": "https://www.icefps.org/specialeducation.html",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602369",
+   "name": "KIPP Sol Academy District",
+   "status": "found",
+   "pages": [
+    "https://www.kippsocal.org/sol/index",
+    "https://www.kippsocal.org/mental-health-support-services/",
+    "https://www.kippsocal.org/mental-health-support-services/special-education",
+    "https://www.kippsocal.org/about/our-team",
+    "https://www.kippsocal.org/questions"
+   ],
+   "people": [
+    {
+     "name": "Amanda Zybala",
+     "title": "Co-Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kim Dammann",
+     "title": "Managing Director of Student Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/mental-health-support-services/special-education",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Kinoshita",
+     "title": "Director of Instructional Pathways",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Tessa Mizokami",
+     "title": "Director of Literacy",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Stephanie Nu\u00f1ez",
+     "title": "Director of Mental Health & Support Services",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Krystal Vega-Washington",
+     "title": "Director of Teaching & Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high"
+    },
+    {
+     "name": "Adriana Rodriguez",
+     "title": "Director of Leadership Development",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Janeethe Yarahuan",
+     "title": "Director of Expanded Learning",
+     "where": "district",
+     "source": "https://www.kippsocal.org/about/our-team",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602371",
+   "name": "Heritage Peak Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://pacificcharters.org/",
+    "https://pacificcharters.org/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602372",
+   "name": "Imagine Schools Riverside County District",
+   "status": "found",
+   "pages": [
+    "https://www.imagineschools.org/",
+    "https://www.imagineschools.org/our-community/imagine-schools-leadership-team/",
+    "https://www.imagineschools.org/contact-us/"
+   ],
+   "people": [
+    {
+     "name": "Karen Gayle",
+     "title": "National Director of Curriculum & Instruction",
+     "where": "district",
+     "source": "https://www.imagineschools.org/our-community/imagine-schools-leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Alex Fernandez",
+     "title": "Assessment Director",
+     "where": "district",
+     "source": "https://www.imagineschools.org/our-community/imagine-schools-leadership-team/",
+     "confidence": "high"
+    },
+    {
+     "name": "Dr. Julia Brady",
+     "title": "National Director of Character Development",
+     "where": "district",
+     "source": "https://www.imagineschools.org/our-community/imagine-schools-leadership-team/",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602374",
+   "name": "Health Sciences High and Middle College District",
+   "status": "none_listed",
+   "pages": [
+    "https://hshmc.org/",
+    "https://hshmc.org/our-curriculum/",
+    "http://hshmc.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602375",
+   "name": "Empower Language Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://empowercharter.org/",
+    "https://empowercharter.org/special-education/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602376",
+   "name": "Aspire Benjamin Holt College Preparatory Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602377",
+   "name": "Marconi Learning Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://marconilearning.org/",
+    "https://marconilearning.org/special-education/",
+    "https://marconilearning.org/contact-us",
+    "https://marconilearning.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
