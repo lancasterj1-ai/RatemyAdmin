@@ -6744,6 +6744,30 @@
 "hasSup": false
 },
 {
+"st": "CA",
+"lid": "0602206",
+"name": "Granada Hills Charter District",
+"web": "http://www.ghctk12.com",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
+"st": "CA",
+"lid": "0602211",
+"name": "Helix High District",
+"web": "http://www.helixcharter.net",
+"why": [
+"ai"
+],
+"schools": 1,
+"blockedSchools": 0,
+"hasSup": false
+},
+{
 "st": "CO",
 "lid": "0804800",
 "name": "Jefferson County School District No. R-1",

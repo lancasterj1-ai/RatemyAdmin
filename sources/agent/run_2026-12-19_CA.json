@@ -13760,6 +13760,278 @@
    ],
    "people": [],
    "note": ""
+  },
+  {
+   "id": "0602192",
+   "name": "East Bay Innovation Academy District",
+   "status": "none_listed",
+   "pages": [
+    "http://eastbayia.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602193",
+   "name": "Ventura Charter School of Arts and Global Education District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.venturacharterschool.org/",
+    "https://venturacharterschool.org/curriculum-home",
+    "https://www.venturacharterschool.org/31805_1",
+    "http://venturacharterschool.org/105481_2",
+    "https://venturacharterschool.org/contact-us"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602194",
+   "name": "Magnolia Science Academy 3 District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602196",
+   "name": "Aspire Slauson Academy Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602197",
+   "name": "Santa Ynez Valley Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.syvcs.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602200",
+   "name": "Intellectual Virtues Academy of Long Beach District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.ivalongbeach.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602201",
+   "name": "Grove District",
+   "status": "found",
+   "pages": [
+    "https://www.thegroveschool.org/",
+    "https://www.thegroveschool.org/departments",
+    "https://www.thegroveschool.org/contact-us",
+    "https://www.thegroveschool.org/our-team"
+   ],
+   "people": [
+    {
+     "name": "Paul Chavez",
+     "title": "Physical Education/Athletic Director",
+     "where": "The Grove School",
+     "source": "https://www.thegroveschool.org/our-team",
+     "confidence": "high"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602202",
+   "name": "TEACH Academy of Technologies District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.teachps.org/teach-academy-of-technologies",
+    "https://www.teachps.org/our-team",
+    "https://www.teachps.org/tat-staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602203",
+   "name": "North County Trade Tech High District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.tradetechhigh.org/",
+    "https://www.tradetechhigh.org/apps/departments/",
+    "https://www.tradetechhigh.org/apps/departments/index.jsp?show=CLU",
+    "https://www.tradetechhigh.org/apps/staff/departmental.jsp",
+    "https://www.tradetechhigh.org/apps/contact/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602204",
+   "name": "River Montessori Elementary Charter District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.rivermontessoricharter.org/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602205",
+   "name": "Magnolia Science Academy 6 District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602206",
+   "name": "Granada Hills Charter District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.ghctk12.com/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.ghctk12.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the websit'"
+  },
+  {
+   "id": "0602207",
+   "name": "Elite Academic Academy - Lucerne District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.eliteacademic.com/",
+    "https://www.eliteacademic.com/",
+    "https://www.eliteacademic.com/board-leadership/",
+    "https://www.eliteacademic.com/counseling-department/",
+    "https://www.eliteacademic.com/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602208",
+   "name": "Oakland Charter Academy District",
+   "status": "blocked",
+   "pages": [],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602209",
+   "name": "Mojave River Academy - Oro Grande District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.mojaveriver.net/",
+    "https://www.mojaveriver.net/apps/contact/",
+    "https://www.mojaveriver.net/apps/staff"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602210",
+   "name": "Kinetic Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.kineticacademy.org/",
+    "https://www.kineticacademy.org/contact-us/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602211",
+   "name": "Helix High District",
+   "status": "thin_page",
+   "pages": [
+    "https://www.helixcharter.net/"
+   ],
+   "people": [],
+   "note": "title: 'Just a moment...'; text: 'www.helixcharter.net Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the w'"
+  },
+  {
+   "id": "0602212",
+   "name": "Aspire Lionel Wilson College Preparatory Academy District",
+   "status": "none_listed",
+   "pages": [
+    "https://aspirepublicschools.org/",
+    "https://aspirepublicschools.org/discover_aspire/aspire-wide-leadership-team/",
+    "https://aspirepublicschools.org/discover_aspire/instructional-approach/"
+   ],
+   "people": [],
+   "note": ""
+  },
+  {
+   "id": "0602213",
+   "name": "WISH Community District",
+   "status": "found",
+   "pages": [
+    "https://www.wishcharter.org/",
+    "https://www.wishcharter.org/apps/pages/index.jsp?uREC_ID=852928&type=d&pREC_ID=2095932",
+    "https://www.wishcharter.org/apps/pages/index.jsp?uREC_ID=852928&type=d&pREC_ID=2362323",
+    "https://www.wishcharter.org/apps/pages/index.jsp?uREC_ID=1007882&type=d&pREC_ID=1318573",
+    "https://www.wishcharter.org/apps/staff/"
+   ],
+   "people": [
+    {
+     "name": "Rachel Woodward",
+     "title": "Director of Special Services",
+     "where": "district",
+     "source": "https://www.wishcharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Sarah Brady",
+     "title": "Special Education Coordinator",
+     "where": "district",
+     "source": "https://www.wishcharter.org/apps/staff/",
+     "confidence": "high"
+    },
+    {
+     "name": "Kathleen Norsworthy",
+     "title": "ISP Coordinator",
+     "where": "district",
+     "source": "https://www.wishcharter.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Trisha Lee",
+     "title": "504 Coordinator",
+     "where": "district",
+     "source": "https://www.wishcharter.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    },
+    {
+     "name": "Casey Wilson",
+     "title": "Athletic Director",
+     "where": "district",
+     "source": "https://www.wishcharter.org/apps/staff/",
+     "confidence": "high",
+     "checked": "2026-12-19",
+     "verified": "name and title found together on the page"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "0602214",
+   "name": "Pivot Charter School Riverside District",
+   "status": "none_listed",
+   "pages": [
+    "https://www.pivotriverside.com/"
+   ],
+   "people": [],
+   "note": ""
   }
  ]
 }
